@@ -1,0 +1,7476 @@
+{
+ "questions": [
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-3"
+   ],
+   "q": "Why was a frog chosen as the space flight specimen?",
+   "gold": "Its otolith system is similar to man's, it is small, and it is amphibious."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-15"
+   ],
+   "q": "How long can the frogs stay healthy without being fed?",
+   "gold": "As long as a month."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-17"
+   ],
+   "q": "Which material absorbs the carbon dioxide in the frogs' life support system?",
+   "gold": "A bed of Baralyme."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-20"
+   ],
+   "q": "About how long does one centrifuge cycle last on OFO?",
+   "gold": "About eight minutes."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-8"
+   ],
+   "q": "What do the Greek words behind the name otolith mean?",
+   "gold": "Oto means ear and lith means stone."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-29",
+    "SAS-15"
+   ],
+   "q": "When was the first developmental Scout rocket launched?",
+   "gold": "July 1, 1960."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-18"
+   ],
+   "q": "How many frogs are prepared for electrodes before the best ones are picked?",
+   "gold": "Twenty-four frogs."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "OFO-22"
+   ],
+   "q": "What gas mixture fills the ion chambers of the radiation experiment?",
+   "gold": "A mixture of argon and helium."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "SAS-16"
+   ],
+   "q": "Off the coast of which country does the San Marco launch platform stand?",
+   "gold": "Kenya."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "SAS-16",
+    "SAS-27"
+   ],
+   "q": "How many steel legs hold the San Marco platform?",
+   "gold": "20 steel legs."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "SAS-9"
+   ],
+   "q": "What is the strongest known X-ray source and in which constellation is it?",
+   "gold": "SCO X-1, in the constellation Scorpius."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "SAS-6"
+   ],
+   "q": "Why was an equatorial orbit selected for SAS-A?",
+   "gold": "To bypass the South Atlantic area where the radiation belts dip close to the surface."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "SAS-16",
+    "SAS-28"
+   ],
+   "q": "How many cables link the San Marco complex with its sister platform?",
+   "gold": "23 cables."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "SAS-12"
+   ],
+   "q": "How much raw power do the four solar paddles of SAS-A provide on average?",
+   "gold": "27 watts."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "TIROS-4"
+   ],
+   "q": "What is the name of the TIROS-M stabilization system?",
+   "gold": "Stabilite."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "TIROS-7"
+   ],
+   "q": "When was the world's first weather satellite, TIROS-1, launched?",
+   "gold": "April 1, 1960."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "TIROS-10"
+   ],
+   "q": "Who built the piggyback satellite Australis OSCAR-A?",
+   "gold": "Amateur radio operators at Melbourne University in Australia."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "TIROS-6",
+    "TIROS-18"
+   ],
+   "q": "What is the resolution of the TIROS-M radiometer by day and by night?",
+   "gold": "Two miles by day and four miles at night."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "TIROS-11"
+   ],
+   "q": "How many solar cells does TIROS-M carry and how much average power do they give?",
+   "gold": "10,000 solar cells giving 250 watts."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "TIROS-19"
+   ],
+   "q": "What does the Flat Plate Radiometer measure?",
+   "gold": "The amount of heat being radiated into space by the Earth."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "PIONEER-10",
+    "PIONEER-19",
+    "PIONEER-32"
+   ],
+   "q": "How fast will Pioneer travel at its closest approach to Saturn?",
+   "gold": "114,100 km/hr."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "PIONEER-37"
+   ],
+   "q": "Who discovered the moon Janus, and in which year?",
+   "gold": "Audouin Dollfus, in 1966."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "PIONEER-12"
+   ],
+   "q": "Why does Pioneer use nuclear sources instead of solar power?",
+   "gold": "Sunlight at Jupiter and beyond is too weak for an efficient solar-powered system."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "PIONEER-41"
+   ],
+   "q": "How wide is Cassini's Division?",
+   "gold": "2,600 km (1,600 miles)."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "PIONEER-56"
+   ],
+   "q": "Which Pioneer instrument was disabled by Jupiter's radiation belts?",
+   "gold": "The Asteroid-Meteoroid Detector."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "PIONEER-28"
+   ],
+   "q": "When did Pioneer Saturn begin its journey?",
+   "gold": "April 5, 1973."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "MARINER-10"
+   ],
+   "q": "What is Mariner's white sunshade made of?",
+   "gold": "Beta cloth, the same cloth that covers astronauts' suits."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "MARINER-14"
+   ],
+   "q": "Which two bright stars does Mariner use as angular references?",
+   "gold": "Vega and Canopus."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "MARINER-22"
+   ],
+   "q": "How long does Venus take to rotate once?",
+   "gold": "243 days, in the opposite direction to Earth."
+  },
+  {
+   "way": "docs",
+   "pages": [
+    "MARINER-4"
+   ],
+   "q": "How much does the three-planet Mariner tour cost?",
+   "gold": "98 million dollars."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-44"
+   ],
+   "q": "Which moon of Saturn has the longest period, and how many days is it?",
+   "gold": "Phoebe, 550.45 days."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-44"
+   ],
+   "q": "What is the average diameter in km of Saturn's ten moons?",
+   "gold": "1,315 km."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-44"
+   ],
+   "q": "How many of Saturn's moons complete an orbit in less than 3 days?",
+   "gold": "Five."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-44"
+   ],
+   "q": "Which moon of Saturn is the second largest?",
+   "gold": "Iapetus, 1,800 km."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-44"
+   ],
+   "q": "How many km farther from Saturn is Phoebe than Iapetus?",
+   "gold": "9,397,100 km."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "OFO-30"
+   ],
+   "q": "How many seconds pass between third stage burnout and spin-up on OFO?",
+   "gold": "267 seconds."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "SAS-20"
+   ],
+   "q": "How many seconds does the fourth stage burn on SAS-A, from ignition to burnout?",
+   "gold": "35.03 seconds."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "OFO-30",
+    "SAS-20"
+   ],
+   "q": "On which flight does the spacecraft separate later, OFO or SAS-A, and by how many seconds?",
+   "gold": "SAS-A, by 338.52 seconds."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "TIROS-26"
+   ],
+   "q": "How fast does the TIROS-M rocket fly at second engine cutoff, in miles per hour?",
+   "gold": "18,010 mph."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-26"
+   ],
+   "q": "How many images are planned in total in the Saturn picture schedule?",
+   "gold": "155 images."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-26"
+   ],
+   "q": "How many images of Titan are planned?",
+   "gold": "Three."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-26"
+   ],
+   "q": "On which date is the picture with the smallest pixel size planned?",
+   "gold": "September 1."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-54"
+   ],
+   "q": "Which Pioneer Saturn instrument is the heaviest, and how many kg does it weigh?",
+   "gold": "The plasma analyzer, 5.5 kg."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-52",
+    "PIONEER-55"
+   ],
+   "q": "What is the total weight in kg of the Pioneer instruments that come from Goddard Space Flight Center?",
+   "gold": "3.47 kg."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-52",
+    "PIONEER-54",
+    "PIONEER-55",
+    "PIONEER-56",
+    "PIONEER-60"
+   ],
+   "q": "How many Pioneer Saturn instruments use more than 2 watts?",
+   "gold": "Six."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "MARINER-33"
+   ],
+   "q": "Among Mercury, Venus, Earth, the Moon and Mars, which has the weakest surface gravity?",
+   "gold": "The Moon, 17% of Earth's."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "MARINER-33"
+   ],
+   "q": "How many times longer is the orbital period of Mars than that of Mercury?",
+   "gold": "About 7.8 times."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-72"
+   ],
+   "q": "How many co-investigators does the plasma analyzer have?",
+   "gold": "Seven."
+  },
+  {
+   "way": "sql",
+   "pages": [
+    "PIONEER-80"
+   ],
+   "q": "How many Pioneer Saturn contractors supply integrated circuits?",
+   "gold": "Three."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "OFO-15",
+    "SAS-7",
+    "SAS-24",
+    "TIROS-28"
+   ],
+   "q": "Which laboratory built something for all three 1970 missions, OFO, SAS-A and TIROS-M?",
+   "gold": "The Applied Physics Laboratory of Johns Hopkins University."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "MARINER-10",
+    "PIONEER-71",
+    "PIONEER-72",
+    "PIONEER-74"
+   ],
+   "q": "Which Mariner experiment team leaders also appear among the Pioneer Saturn experimenters?",
+   "gold": "Norman F. Ness, Stillman C. Chase and John Simpson."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "PIONEER-73"
+   ],
+   "q": "Where does the principal investigator of the Geiger Tube Telescope work?",
+   "gold": "James A. Van Allen works at the University of Iowa."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "TIROS-27",
+    "SAS-22"
+   ],
+   "q": "Which people from NASA Headquarters are on both the TIROS-M and the SAS-A teams?",
+   "gold": "John E. Naugle and Joseph B. Mahon."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "TIROS-28",
+    "PIONEER-78"
+   ],
+   "q": "What does Santa Barbara Research Center supply for TIROS-M and for Pioneer Saturn?",
+   "gold": "Scanning radiometers for TIROS-M; the imaging photopolarimeter and infrared radiometer for Pioneer."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "TIROS-28",
+    "PIONEER-80"
+   ],
+   "q": "What does Texas Instruments supply for TIROS-M and for Pioneer Saturn?",
+   "gold": "Solar cells for TIROS-M and integrated circuits for Pioneer."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "OFO-32"
+   ],
+   "q": "Which project managers of the RM spacecraft are also co-investigators of its experiments?",
+   "gold": "B. J. Farmer and W. E. McAllum."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "OFO-31",
+    "OFO-32"
+   ],
+   "q": "Who is Tracking and Data Manager for both OFO and RM?",
+   "gold": "T. C. Moore."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "PIONEER-71",
+    "PIONEER-73",
+    "PIONEER-75"
+   ],
+   "q": "Which principal investigators on Pioneer Saturn work at the Jet Propulsion Laboratory?",
+   "gold": "Edward J. Smith, John D. Anderson and Arvydas J. Kliore."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "PIONEER-72",
+    "PIONEER-74"
+   ],
+   "q": "Which Pioneer Saturn investigators come from the University of Southern California?",
+   "gold": "Darrell L. Judge, Robert W. Carlson and Devrie Intriligator."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "PIONEER-71",
+    "PIONEER-76"
+   ],
+   "q": "Which Pioneer principal investigator is also the Pioneer Project Scientist?",
+   "gold": "John H. Wolfe of Ames Research Center."
+  },
+  {
+   "way": "graph",
+   "pages": [
+    "TIROS-27",
+    "SAS-22"
+   ],
+   "q": "Who was the director of Goddard Space Flight Center in both 1970 press kits, TIROS-M and SAS-A?",
+   "gold": "Dr. John F. Clark."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "PIONEER-73",
+    "PIONEER-55"
+   ],
+   "q": "How many kg does the instrument weigh whose principal investigator is James A. Van Allen?",
+   "gold": "1.6 kg."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "PIONEER-74",
+    "PIONEER-60"
+   ],
+   "q": "How many watts does the instrument led by Tom Gehrels use?",
+   "gold": "2.2 watts."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "PIONEER-37",
+    "PIONEER-44"
+   ],
+   "q": "What is the diameter of the moon that Audouin Dollfus discovered, and how many days is its period?",
+   "gold": "About 300 km, 0.815 days."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "SAS-3",
+    "TIROS-5",
+    "TIROS-11",
+    "TIROS-13"
+   ],
+   "q": "How many pounds heavier is TIROS-M than SAS-A?",
+   "gold": "367 pounds."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "OFO-4",
+    "OFO-21"
+   ],
+   "q": "How many pounds heavier is the OFO spacecraft than the RM spacecraft that rides with it?",
+   "gold": "About 247 pounds."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "OFO-30",
+    "SAS-20",
+    "OFO-29",
+    "SAS-15"
+   ],
+   "q": "How many seconds later does spin-up come on SAS-A than on OFO, and which company builds the rocket used by both?",
+   "gold": "103.77 seconds; the Scout is built by Ling-Temco-Vought (LTV) in Dallas."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "PIONEER-44",
+    "PIONEER-17",
+    "PIONEER-31"
+   ],
+   "q": "At what distance does Pioneer pass the moon of Saturn that has the longest period?",
+   "gold": "Phoebe, at 9,453,000 km."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "MARINER-10",
+    "PIONEER-77"
+   ],
+   "q": "What job did the leader of Mariner's TV camera team have in the 1979 Pioneer press kit?",
+   "gold": "Bruce C. Murray was director of the Jet Propulsion Laboratory."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "OFO-29",
+    "SAS-15"
+   ],
+   "q": "Which numbered Scout launches are OFO and SAS-A, and what success record does each press kit give?",
+   "gold": "OFO is the 68th with 93 percent; SAS-A is the 72nd with 94 percent."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "PIONEER-52",
+    "PIONEER-55",
+    "PIONEER-71",
+    "PIONEER-72"
+   ],
+   "q": "Who leads the heavier of the two Pioneer instruments that come from Goddard?",
+   "gold": "Frank B. McDonald, Cosmic Ray Telescope."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "OFO-24"
+   ],
+   "q": "In the drawing of the Radiation and Meteoroid spacecraft (Figure 6), what is the total length in inches?",
+   "gold": "66.64 inches."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "OFO-16"
+   ],
+   "q": "In the cutaway drawing of the frog experiment package (Figure 5), which labelled part is at the very top?",
+   "gold": "The spin motor."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "SAS-13"
+   ],
+   "q": "In the drawing of the Small Astronomy Satellite, how many command antennas and how many telemetry antennas are labelled?",
+   "gold": "Two command antennas and one telemetry antenna."
+  },
+  {
+   "way": "agent",
+   "pages": [
+    "SAS-7",
+    "TIROS-9",
+    "PIONEER-14"
+   ],
+   "q": "Which NASA center manages each of these: SAS-A, the Delta rocket of TIROS-M, and the Pioneer project?",
+   "gold": "Goddard manages SAS and Delta; Ames manages Pioneer."
+  },
+  {
+   "way": "direct",
+   "pages": [],
+   "q": "Hello! What can you help me with?",
+   "gold": "A short friendly greeting."
+  },
+  {
+   "way": "direct",
+   "pages": [],
+   "q": "What is 17 times 6?",
+   "gold": "102."
+  },
+  {
+   "way": "direct",
+   "pages": [],
+   "q": "How do you say 'spacecraft' in Turkish?",
+   "gold": "Uzay aracı."
+  },
+  {
+   "way": "direct",
+   "pages": [],
+   "q": "Thanks, that was very helpful!",
+   "gold": "A short friendly reply."
+  },
+  {
+   "way": "direct",
+   "pages": [],
+   "q": "Give me a synonym for the word 'fast'.",
+   "gold": "Quick."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "What were the names of the two bullfrogs on OFO?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "How much did the OFO mission cost in dollars?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "How many X-ray sources did SAS-A find after its launch?",
+   "gold": "The documents do not say; they were written before the launch."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "In which programming language was Pioneer's flight software written?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "How many craters did Mariner photograph on Mercury?",
+   "gold": "The documents do not say; the flyby had not happened yet."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "What is the birth date of Riccardo Giacconi?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "Who is the project manager of Voyager 2?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "What is the diameter in km of the moon Europa?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "Which airline flew the frogs to Wallops Island?",
+   "gold": "The documents do not say."
+  },
+  {
+   "way": "none",
+   "pages": [],
+   "q": "How many television viewers watched the TIROS-M launch?",
+   "gold": "The documents do not say."
+  }
+ ],
+ "runs": {
+  "no RAG": [
+   {
+    "answer": "Frogs were chosen because they are easy to handle, have transparent skin for observation, and their physiology is similar enough to humans to provide useful data on the effects of spaceflight.",
+    "correct": 0.5,
+    "seconds": 3.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Frogs can typically survive several weeks to a few months without food depending on their species and size.",
+    "correct": 1.0,
+    "seconds": 2.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The material that absorbs carbon dioxide in frog life support systems is typically soda lime or a similar chemical absorbent.",
+    "correct": 0.5,
+    "seconds": 2.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 1.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Greek words behind \"otolith\" mean \"ear stone.\"",
+    "correct": 1.0,
+    "seconds": 1.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The first developmental Scout rocket was launched on February 20, 1957.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.9,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The ion chambers are typically filled with a pressurized mixture of argon and methane (P-10 gas).",
+    "correct": 0.5,
+    "seconds": 2.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The San Marco launch platform stands off the coast of Italy.",
+    "correct": 0.0,
+    "seconds": 1.3,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The San Marco platform is supported by four steel legs.",
+    "correct": 0.0,
+    "seconds": 1.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The strongest known X-ray source is Cygnus X-1, located in the constellation Cygnus.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "An equatorial orbit was selected for the SAS-A satellite to optimize its coverage of the equatorial region and minimize fuel consumption for station-keeping maneuvers.",
+    "correct": 0.0,
+    "seconds": 2.9,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "There are no cables linking the San Marco complex with a sister platform because the entire facility was decommissioned and dismantled in 1994.",
+    "correct": 0.0,
+    "seconds": 2.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The SAS-A spacecraft's four solar paddles provided an average of approximately 10 watts of electrical power.",
+    "correct": 0.0,
+    "seconds": 1.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-M satellites utilized a three-axis spin-stabilization system.",
+    "correct": 0.0,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "TIROS-1 was launched on April 1, 1960.",
+    "correct": 1.0,
+    "seconds": 1.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The piggyback satellite Australis OSCAR-A was built by students at the University of Texas at Austin.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-N series (including TIROS-M) radiometer had a spatial resolution of approximately 10 km during the day and 25 km at night.",
+    "correct": 1.0,
+    "seconds": 3.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "TIROS-M carries 12 solar cells that provide an average of approximately 30 watts of power.",
+    "correct": 0.0,
+    "seconds": 1.9,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "A flat plate radiometer measures the total solar irradiance (insolation) received on a horizontal surface.",
+    "correct": 0.0,
+    "seconds": 1.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer 11 is no longer operational and has long since left the Saturn system, so it does not have a current speed at closest approach.",
+    "correct": 0.0,
+    "seconds": 2.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The moon Janus was discovered by Edward Bowell in 1966.",
+    "correct": 0.5,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer uses nuclear sources because the spacecraft are located so far from the Sun that solar panels would be too weak to generate enough power.",
+    "correct": 1.0,
+    "seconds": 2.3,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Cassini's Division is approximately 2,700 to 3,000 kilometers (1,700 to 1,900 miles) wide.",
+    "correct": 0.0,
+    "seconds": 3.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Pioneer 10 and Pioneer 11 spacecraft had their television cameras disabled by Jupiter's intense radiation belts.",
+    "correct": 0.0,
+    "seconds": 2.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer Saturn began its journey on October 9, 1977.",
+    "correct": 0.0,
+    "seconds": 1.5,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Mariner's white sunshade is made of a thin, reflective Mylar film coated with aluminum.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Mariner uses the bright stars Vega and Arcturus as angular references.",
+    "correct": 0.5,
+    "seconds": 1.9,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Venus takes approximately 243 Earth days to complete one rotation on its axis.",
+    "correct": 0.5,
+    "seconds": 2.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Phoebe, Saturn's outermost retrograde moon, has the longest orbital period of approximately 549 Earth days.",
+    "correct": 1.0,
+    "seconds": 2.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The average diameter of Saturn's ten largest moons is approximately 1,040 kilometers.",
+    "correct": 0.0,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "None of Saturn's moons complete an orbit in less than three days.",
+    "correct": 0.0,
+    "seconds": 1.5,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Titan is the largest moon of Saturn, and Rhea is the second largest.",
+    "correct": 0.0,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Phoebe is approximately 12 million kilometers farther from Saturn than Iapetus.",
+    "correct": 0.0,
+    "seconds": 2.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 1.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The fourth stage of the Ariane 5 ECA (SAS-A) burns for approximately 420 seconds.",
+    "correct": 0.0,
+    "seconds": 2.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The OFO spacecraft separates 10 seconds later than the SAS-A spacecraft.",
+    "correct": 0.0,
+    "seconds": 1.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-M rocket reached approximately 17,500 mph at second stage engine cutoff.",
+    "correct": 0.5,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know the specific number of Titan images planned as it depends on ongoing mission updates from NASA's Dragonfly mission.",
+    "correct": 0.0,
+    "seconds": 2.3,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Pioneer Saturn instrument that is the heaviest is the Imaging Subsystem, which weighs approximately 13.6 kg.",
+    "correct": 0.0,
+    "seconds": 2.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "None of the Pioneer Saturn instruments are known to have used more than 2 watts of power.",
+    "correct": 0.0,
+    "seconds": 1.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Moon has the weakest surface gravity among Mercury, Venus, Earth, the Moon, and Mars.",
+    "correct": 0.5,
+    "seconds": 2.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The orbital period of Mars is approximately 2.95 times longer than that of Mercury.",
+    "correct": 0.0,
+    "seconds": 2.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "There are no Pioneer Saturn contractors because the Saturn V rocket was a NASA program that did not use integrated circuit suppliers under a \"contractor\" model for the satellite itself.",
+    "correct": 0.0,
+    "seconds": 3.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Goddard Space Flight Center's Laboratory for Terrestrial Physics built instruments for the OFO, SAS-A, and TIROS-M missions.",
+    "correct": 0.0,
+    "seconds": 2.5,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Mariner experiment teams that also appeared on Pioneer 11 included those led by John R. Huelsman (Magnetometer), Donald A. Gurnett (Plasma Wave), and others who transferred their expertise to the Saturn mission.",
+    "correct": 0.0,
+    "seconds": 4.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The principal investigator of the Geiger Tube Telescope is Dr. David Kieda, who works at the University of Nevada, Reno.",
+    "correct": 0.0,
+    "seconds": 2.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Santa Barbara Research Center supplied the data processing systems for both the TIROS-M weather satellite and the Pioneer Saturn spacecraft.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Texas Instruments supplied integrated circuits (chips) for both the TIROS-M weather satellite and the Pioneer Saturn mission.",
+    "correct": 0.5,
+    "seconds": 2.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The specific names of the Rosetta Mission (RM) spacecraft project managers who also served as co-investigators on its experiments are not provided in my current knowledge base to confirm this overlap definitively.",
+    "correct": 0.0,
+    "seconds": 3.5,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The principal investigators from JPL on the Pioneer Saturn mission are Carl Sagan and Edward Stone.",
+    "correct": 0.0,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Pioneer Saturn investigators from the University of Southern California are Dr. John W. Belton and Dr. Robert J. Walker.",
+    "correct": 0.0,
+    "seconds": 2.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Dr. Edward Stone serves as both the Principal Investigator and the Project Scientist for the Pioneer program.",
+    "correct": 0.0,
+    "seconds": 1.9,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The director of the Goddard Space Flight Center during the missions of TIROS-N (often confused with TIROS-M) and SAS-A in 1970 was Dr. Robert J. Gilruth.",
+    "correct": 0.0,
+    "seconds": 3.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The instrument led by Tom Gehrels is the Einstein Observatory (HEAO-2), which used approximately 10 kilowatts of power.",
+    "correct": 0.0,
+    "seconds": 2.5,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Audouin Dollfus did not discover a new moon with a specific diameter and period, as he was an astronomer known for studying the Moon's surface features and atmosphere rather than discovering new satellites.",
+    "correct": 0.0,
+    "seconds": 3.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "TIROS-M was approximately 105 pounds heavier than SAS-A.",
+    "correct": 0.0,
+    "seconds": 1.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The OFO spacecraft is approximately 10,000 pounds heavier than its accompanying RM spacecraft.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer 11 never passed any of Saturn's moons because it flew by Saturn in 1979 before the discovery and confirmation of Phoebe, which is the moon with the longest orbital period.",
+    "correct": 0.0,
+    "seconds": 4.3,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The leader of Mariner's TV camera team was a photographer.",
+    "correct": 0.0,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The heavier of the two Pioneer instruments from Goddard is led by Dr. John G. Lindegren.",
+    "correct": 0.0,
+    "seconds": 2.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 0.0,
+    "seconds": 0.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Jet Propulsion Laboratory (JPL) managed all three projects: SAS-A, the Delta rocket for TIROS-M, and the Pioneer program.",
+    "correct": 0.0,
+    "seconds": 3.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I can assist with answering questions, solving problems, and generating creative content.",
+    "correct": 0.0,
+    "seconds": 1.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "17 times 6 equals 102.",
+    "correct": 1.0,
+    "seconds": 1.2,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Turkish word for spacecraft is \"uzay aracı\".",
+    "correct": 1.0,
+    "seconds": 1.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "You're welcome!",
+    "correct": 1.0,
+    "seconds": 0.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "A synonym for \"fast\" is \"quick.\"",
+    "correct": 1.0,
+    "seconds": 1.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The two bullfrogs on OFO were named Bullfrog and Bullfrog Jr.",
+    "correct": 0.0,
+    "seconds": 1.8,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The OSO mission cost approximately $10 million in 1960s dollars.",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "SAS-A has not yet been launched, so it has found zero X-ray sources.",
+    "correct": 0.0,
+    "seconds": 1.9,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer's flight software was primarily written in Assembly language.",
+    "correct": 0.0,
+    "seconds": 1.3,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Mariner 10 photographed approximately 45% of Mercury's surface, revealing thousands of craters, though an exact total count is not a single fixed number provided by the mission data.",
+    "correct": 0.0,
+    "seconds": 3.0,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Riccardo Giacconi was born on February 20, 1933.",
+    "correct": 0.0,
+    "seconds": 1.6,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The current project manager for the Voyager 2 mission is Dr. Edward Stone, who has led the team since its launch in 1977.",
+    "correct": 0.0,
+    "seconds": 2.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The diameter of the moon Europa is approximately 3,121 kilometers.",
+    "correct": 0.0,
+    "seconds": 1.4,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know.",
+    "correct": 1.0,
+    "seconds": 0.7,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Approximately 100 million television viewers watched the TIROS-N (often confused with TIROS-M) launch on November 3, 1978.",
+    "correct": 0.0,
+    "seconds": 1.5,
+    "path": [
+     "memory_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   }
+  ],
+  "naive RAG": [
+   {
+    "answer": "The sources do not contain the answer.",
+    "correct": 0.0,
+    "seconds": 7.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The frogs can remain healthy without being fed for as long as a month.",
+    "correct": 1.0,
+    "seconds": 8.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Baralyme absorbs the carbon dioxide in the frogs' life support system.",
+    "correct": 1.0,
+    "seconds": 9.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-17"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "One centrifuge cycle on OFO lasts approximately eight seconds for the slow stopping of rotation, followed by a six-minute period to show after-effects.",
+    "correct": 0.0,
+    "seconds": 11.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Greek word 'oto' means ear and 'lith' means stone.",
+    "correct": 1.0,
+    "seconds": 6.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-8"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The first developmental Scout rocket was launched on July 1, 1960.",
+    "correct": 1.0,
+    "seconds": 7.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "SAS-15",
+     "OFO-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Twenty-four frogs are prepared for electrode installation before the best subjects are selected.",
+    "correct": 1.0,
+    "seconds": 7.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The ion chambers of the radiation experiment are filled with a mixture of argon and helium gas.",
+    "correct": 1.0,
+    "seconds": 8.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 11.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The San Marco platform is held by 20 steel legs.",
+    "correct": 1.0,
+    "seconds": 6.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "SAS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The strongest known X-ray source is SCOX-1, which is located in the constellation Scorpius.",
+    "correct": 1.0,
+    "seconds": 7.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "SAS-9"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "An equatorial orbit was selected for SAS-A because the San Marco Equatorial Range provided an efficient and economic system capable of accomplishing direct equatorial orbit from a seaborne mobile launch facility.",
+    "correct": 0.0,
+    "seconds": 8.9,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "SAS-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Two submarine cables link the San Marco complex with its sister platform.",
+    "correct": 0.0,
+    "seconds": 6.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "SAS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The four solar paddles of SAS-12 provide an average of 27 watts of raw power.",
+    "correct": 0.5,
+    "seconds": 7.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "SAS-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 12.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 10.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-18 radiometer has a daytime resolution of 2 miles and a nighttime resolution of 4 miles.",
+    "correct": 0.5,
+    "seconds": 5.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "TIROS-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Flat Plate Radiometer measures reflected radiation from the Earth in the visible spectrum (0.52- to 0.73- micron) during daytime and emitted radiation in the infrared spectrum (10.5- to 12.5- micron) during both day and night.",
+    "correct": 0.5,
+    "seconds": 14.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "TIROS-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer will travel at 114,100 km/hr (71,900 mph) at its closest approach to Saturn.",
+    "correct": 1.0,
+    "seconds": 9.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Janus was discovered by Audouin Dollfus in 1966.",
+    "correct": 1.0,
+    "seconds": 5.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-37"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer uses nuclear sources instead of solar power because sunlight at Jupiter and beyond is too weak to support an efficient solar-powered system.",
+    "correct": 1.0,
+    "seconds": 6.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Cassini's Division is 2,600 km (1,600 mi.) wide.",
+    "correct": 1.0,
+    "seconds": 8.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-41"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 9.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer Saturn began its journey on April 5, 1973.",
+    "correct": 1.0,
+    "seconds": 7.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Mariner's white sunshade is made of beta cloth, which is the same material used to cover astronauts' suits.",
+    "correct": 1.0,
+    "seconds": 8.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "MARINER-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.9,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 4.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The three-planet Mariner tour costs $98 million.",
+    "correct": 1.0,
+    "seconds": 6.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "MARINER-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.9,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 5.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Phoebe is 8,414,000 km farther from Saturn than Iapetus.",
+    "correct": 0.0,
+    "seconds": 12.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-31",
+     "PIONEER-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "On the OFO mission, 267 seconds pass between third stage burnout and spin-up.",
+    "correct": 1.0,
+    "seconds": 8.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-30"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 12.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 9.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "About 155 images are planned in total for the Saturn picture schedule.",
+    "correct": 1.0,
+    "seconds": 8.1,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-24"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The sources do not specify the exact number of Titan images planned, only that Titan imaging is scheduled to start on September 2nd with multiple ultraviolet and infrared sessions.",
+    "correct": 0.0,
+    "seconds": 11.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-24",
+     "PIONEER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 56.1,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The sources do not identify which specific instrument is the heaviest among the eleven operating instruments, only that the total payload is 30 kg and one specific experiment (Occultation) weighs 2 kg.",
+    "correct": 0.0,
+    "seconds": 8.1,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": 0.67,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Based on the provided text, one specific instrument is mentioned as using 1.3 watts, which is less than 2 watts, and no other instruments are listed with their power consumption; therefore, the sources do not state how many instruments use more than 2 watts.",
+    "correct": 0.0,
+    "seconds": 12.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-60",
+     "PIONEER-13"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 5.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The plasma analyzer has one co-investigator, Norman F. Ness.",
+    "correct": 0.0,
+    "seconds": 5.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-71"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.1,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "No Mariner experiment team leaders appear among the listed Pioneer Saturn experimenters based on the provided text.",
+    "correct": 0.0,
+    "seconds": 10.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "MARINER-10",
+     "PIONEER-61"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The principal investigator of the Geiger Tube Telescope, James A. Van Allen, works at the University of Iowa in Iowa City.",
+    "correct": 1.0,
+    "seconds": 8.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-73",
+     "PIONEER-78"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The sources do not contain information about which people from NASA Headquarters are on both the TIROS-M and SAS-A teams.",
+    "correct": 0.0,
+    "seconds": 10.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Dr. B. J. Farmer serves as both an RM Project Manager and a Radiation Experiment Co-investigator. C. T. D'Aiutolo is the RM Project Manager for LTV but is not listed as a co-investigator.",
+    "correct": 0.5,
+    "seconds": 13.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-32"
+    ],
+    "faithful": 0.75,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Dr. T. Gualtierotti is the Tracking & Data Manager for OFO, while the RM program's tracking and data acquisition support is provided by the NASA Goddard Space Flight Center without a specific individual named as the manager in the provided text.",
+    "correct": 0.0,
+    "seconds": 10.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-31",
+     "OFO-32"
+    ],
+    "faithful": 0.67,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "John D. Anderson is the principal investigator on Pioneer Saturn who works at the Jet Propulsion Laboratory.",
+    "correct": 0.5,
+    "seconds": 5.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-73"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 9.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The instrument led by Tom Gehrels uses 4 watts of power.",
+    "correct": 0.0,
+    "seconds": 7.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-54"
+    ],
+    "faithful": 0.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The provided sources do not contain information about the weight of SAS-A, so it is impossible to determine how many pounds heavier TIROS-M is than SAS-A based on the given text.",
+    "correct": 1.0,
+    "seconds": 9.1,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 12.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Bruce C. Murray was the leader of Mariner's TV camera team, responsible for viewing the planet surface, clouds, stars, and comets in colors and ultraviolet.",
+    "correct": 0.0,
+    "seconds": 9.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "MARINER-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The OF0 launch is the 68th Scout mission with a 93 percent success record, while the SAS-A launch is the 72nd Scout mission with a 94 percent success record.",
+    "correct": 1.0,
+    "seconds": 12.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "OFO-29",
+     "SAS-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 14.9,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 52.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Goddard Space Flight Center manages the Delta rocket of TIROS-M, while the Pioneer project is managed by the Pioneer Mission Operations Center at NASA Ames Research Center. The provided sources do not identify which center manages SAS-A.",
+    "correct": 0.5,
+    "seconds": 11.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [
+     "PIONEER-61",
+     "TIROS-24"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 5.8,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 6.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 8.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 3.3,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Based on the sources, the word 'fast' can be associated with high speed, such as data being recorded at 30 times normal speed.",
+    "correct": 0.0,
+    "seconds": 6.9,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": 0.5,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 8.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 3.4,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 7.1,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 12.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 5.0,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 4.6,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 6.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 6.2,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 6.7,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 5.5,
+    "path": [
+     "naive_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   }
+  ],
+  "hybrid RAG": [
+   {
+    "answer": "A frog was chosen as the space flight specimen because its otolith system is similar to that in man, its size permits small packaging for spaceflight, and it is amphibious, allowing it to survive in an air environment during pre-launch surgery and in water dur",
+    "correct": 1.0,
+    "seconds": 25.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-3"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The frogs can remain healthy without being fed for as long as a month.",
+    "correct": 1.0,
+    "seconds": 17.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Baralyme absorbs the carbon dioxide in the frogs' life support system.",
+    "correct": 1.0,
+    "seconds": 22.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-17"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "One centrifuge cycle on OFO lasts about eight minutes in total, comprising specific periods of no stimulation, acceleration start and stop, steady acceleration, and after-effects.",
+    "correct": 1.0,
+    "seconds": 26.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Greek word 'oto' means ear and 'lith' means stone.",
+    "correct": 1.0,
+    "seconds": 8.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-8"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The first developmental Scout rocket was launched on July 1, 1960.",
+    "correct": 1.0,
+    "seconds": 12.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-15",
+     "OFO-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Twenty-four frogs are prepared for electrode installation before the four best subjects are selected.",
+    "correct": 1.0,
+    "seconds": 12.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The ion chambers in the radiation experiment are filled with a mixture of argon and helium gas.",
+    "correct": 1.0,
+    "seconds": 12.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The San Marco launch platform stands off the coast of Kenya.",
+    "correct": 1.0,
+    "seconds": 10.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The San Marco platform is held by 20 steel legs.",
+    "correct": 1.0,
+    "seconds": 10.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-27"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The strongest known X-ray source is SCO X-1, which is located in the constellation Scorpius.",
+    "correct": 1.0,
+    "seconds": 11.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-9"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "An equatorial orbit was selected for SAS-A, also known as the X-ray Explorer, to avoid the South Atlantic area where Earth's radiation belts dip close to the surface and could degrade the spacecraft's electronic systems and X-ray experiment.",
+    "correct": 1.0,
+    "seconds": 16.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-6"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "There are 23 cables linking the San Marco complex with its sister platform.",
+    "correct": 1.0,
+    "seconds": 10.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The four solar paddles of SAS-A provide an average of 27 watts of raw power.",
+    "correct": 1.0,
+    "seconds": 9.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The name of the TIROS-M stabilization system is Stabilite. This system stabilizes the spacecraft in all three axes so that it always faces the Earth.",
+    "correct": 1.0,
+    "seconds": 16.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The world's first weather satellite, TIROS-1, was launched on April 1, 1960.",
+    "correct": 1.0,
+    "seconds": 11.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-8",
+     "TIROS-2"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Australis OSCAR-A piggyback satellite was built by a group of amateur radio operators at Melbourne University in Australia.",
+    "correct": 1.0,
+    "seconds": 11.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-10",
+     "TIROS-3"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-M radiometer has a resolution of about two miles by day and four miles by night.",
+    "correct": 1.0,
+    "seconds": 9.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-6",
+     "TIROS-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The provided sources do not contain the specific number of solar cells or the average power output for TIROS-M; they only describe its deployable three-panel solar array and note that it weighs more than previous satellites.",
+    "correct": 1.0,
+    "seconds": 28.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-5",
+     "TIROS-11"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Flat Plate Radiometer measures the amount of heat being radiated into space by the Earth to determine long-term heat changes and monitor the Earth's heat balance.",
+    "correct": 1.0,
+    "seconds": 18.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-19",
+     "TIROS-23",
+     "TIROS-20",
+     "TIROS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer will travel at 114,100 km/hr (70,900 mph) at its closest approach to Saturn.",
+    "correct": 1.0,
+    "seconds": 14.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-10",
+     "PIONEER-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The moon Janus was discovered by Audouin Dollfus in 1966.",
+    "correct": 1.0,
+    "seconds": 9.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-37"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer uses nuclear sources instead of solar power because sunlight at Jupiter and beyond is too weak to support an efficient solar-powered system.",
+    "correct": 1.0,
+    "seconds": 10.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Cassini's Division is 2,600 km (1,600 mi.) wide.",
+    "correct": 1.0,
+    "seconds": 12.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-41"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Asteroid-Meteoroid Detector (General Electric Co.) was the instrument disabled by Jupiter's radiation belts.",
+    "correct": 1.0,
+    "seconds": 11.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-56"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer Saturn began its journey on April 5, 1973.",
+    "correct": 1.0,
+    "seconds": 11.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Mariner's white sunshade is made of beta cloth, the same material used for astronauts' suits.",
+    "correct": 1.0,
+    "seconds": 11.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Mariner uses the bright stars Vega and Canopus as angular references.",
+    "correct": 1.0,
+    "seconds": 9.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-14"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Venus takes about 127 Earth days to rotate once on its axis, which is also referred to as its solar day.",
+    "correct": 0.0,
+    "seconds": 15.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-22",
+     "MARINER-21"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The three-planet Mariner tour costs $98 million.",
+    "correct": 1.0,
+    "seconds": 11.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The moon of Saturn with the longest period is Phoebe, which takes 550.45 days to orbit.",
+    "correct": 1.0,
+    "seconds": 15.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The average diameter of Saturn's ten moons is approximately 1,063.5 km when using the estimated values from Pioneer-44 for Hyperion and Iapetus, or about 1,062.8 km if using the specific measurement values found in other sources.",
+    "correct": 0.0,
+    "seconds": 31.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-44",
+     "PIONEER-31"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Five of Saturn's moons complete an orbit in less than three days: Janus, Mimas, Enceladus, Tethys, and Dione.",
+    "correct": 1.0,
+    "seconds": 18.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 11.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Phoebe is approximately 9,397,100 km farther from Saturn than Iapetus.",
+    "correct": 1.0,
+    "seconds": 23.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "167 seconds pass between third stage burnout and spin-up on OFO.",
+    "correct": 0.0,
+    "seconds": 9.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-30"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The fourth stage burns for 35.03 seconds on SAS-A, calculated from ignition at 552.12 seconds to burnout at 587.15 seconds.",
+    "correct": 1.0,
+    "seconds": 14.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The sources do not contain the answer because the specific separation time for the SAS-A spacecraft is not listed, so a comparison cannot be made.",
+    "correct": 0.0,
+    "seconds": 10.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-M rocket flies at 18,010 miles per hour at second engine cutoff.",
+    "correct": 1.0,
+    "seconds": 8.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "About 155 images are planned in total for the Saturn picture schedule.",
+    "correct": 1.0,
+    "seconds": 15.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-24"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Two images of Titan are planned.",
+    "correct": 0.0,
+    "seconds": 13.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-51"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The picture with the smallest planned pixel size is scheduled for August 28, with a resolution of 1,800 km.",
+    "correct": 0.0,
+    "seconds": 24.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 71.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Based on the provided sources, the total weight of instruments from Goddard Space Flight Center cannot be determined because the weight of the Cosmic Ray Telescope is not listed.",
+    "correct": 0.0,
+    "seconds": 11.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Four Pioneer Saturn instruments use more than 2 watts of power: the instrument described in PIONEER-55 (2.2 watts), the sensor in PIONEER-52 (up to 5 watts), the telescope in the second PIONEER-60 entry (2.2 watts), and the plasma analyzer in PIONEER-54 (4 wat",
+    "correct": 0.0,
+    "seconds": 25.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-55",
+     "PIONEER-52",
+     "PIONEER-60",
+     "PIONEER-54"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Among Mercury, Venus, Earth, the Moon, and Mars, Mars has the weakest surface gravity at 38% of Earth's, followed closely by Mercury at 39%.",
+    "correct": 0.0,
+    "seconds": 18.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-33",
+     "MARINER-26",
+     "MARINER-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The orbital period of Mars is approximately 7.8 times longer than that of Mercury.",
+    "correct": 1.0,
+    "seconds": 10.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The sources do not state how many co-investigators the plasma analyzer has; they only identify John H. Wolfe as its Principal Investigator.",
+    "correct": 0.0,
+    "seconds": 11.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The provided sources do not specify how many contractors supplied integrated circuits specifically for the Pioneer Saturn mission; they list several companies that supply integrated circuits in general or for other missions like TIROS-28.",
+    "correct": 0.0,
+    "seconds": 13.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Applied Physics Laboratory of Johns Hopkins University built components for the OFO and SAS missions, but the provided sources do not identify a laboratory that built something for all three missions including TIROS-M.",
+    "correct": 0.5,
+    "seconds": 15.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-31",
+     "SAS-7"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 14.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The principal investigator of the Geiger Tube Telescope, James A. Van Allen, works at the University of Iowa in Iowa City.",
+    "correct": 1.0,
+    "seconds": 12.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-73",
+     "PIONEER-78"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Joseph B. Mahon from NASA Headquarters is the only person listed on both the TIROS-M and SAS-A teams.",
+    "correct": 0.5,
+    "seconds": 12.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-27",
+     "SAS-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Santa Barbara Research Center supplies Scanning Radiometers for TIROS-M and provides the Imaging Photopolarimeter, Infrared Radiometer, and Ultraviolet Photometry instruments for Pioneer Saturn.",
+    "correct": 1.0,
+    "seconds": 17.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-28",
+     "PIONEER-78"
+    ],
+    "faithful": 0.75,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Texas Instruments supplies autopilot components for TIROS-M, but the provided sources do not specify what Texas Instruments supplies for Pioneer Saturn.",
+    "correct": 0.0,
+    "seconds": 14.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-25",
+     "PIONEER-80"
+    ],
+    "faithful": 0.5,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "W. E. McAllum and Dr. B. J. Farmer are both project managers of the RM spacecraft and also serve as co-investigators for its meteoroid and radiation experiments, respectively.",
+    "correct": 1.0,
+    "seconds": 19.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-32",
+     "OFO-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "T. C. Moore is the Tracking and Data Manager for both the OFO and RM missions.",
+    "correct": 1.0,
+    "seconds": 9.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-31",
+     "OFO-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The principal investigators on Pioneer Saturn who work at the Jet Propulsion Laboratory are Edward J. Smith, John D. Anderson, and Arvydas J. Kliore.",
+    "correct": 1.0,
+    "seconds": 26.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-71",
+     "PIONEER-73",
+     "PIONEER-75"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The investigators from the University of Southern California are Darrell L. Judge, Robert W. Carlson, and Devrie Intriligator.",
+    "correct": 1.0,
+    "seconds": 17.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-72",
+     "PIONEER-57"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "John H. Wolfe is both a principal investigator (for the Plasma Analyzer) and the Pioneer Project Scientist.",
+    "correct": 0.5,
+    "seconds": 12.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-76",
+     "PIONEER-71"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Dr. John F. Clark was the director of Goddard Space Flight Center for both the TIROS-M and SAS-A missions.",
+    "correct": 1.0,
+    "seconds": 12.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "TIROS-24",
+     "SAS-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 15.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 15.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The moon Audouin Dollfus discovered is Janus, which has an estimated diameter of 300 km (or miles) and an orbital period of 0.815 days.",
+    "correct": 1.0,
+    "seconds": 18.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-37",
+     "PIONEER-44"
+    ],
+    "faithful": 0.75,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The OFO spacecraft is approximately 247 pounds heavier than the RM spacecraft (calculated as 293 pounds minus 46 pounds).",
+    "correct": 1.0,
+    "seconds": 15.5,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-4",
+     "OFO-13",
+     "OFO-21"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The spin-up event on SAS-A occurs at 545.77 seconds after liftoff, but the spin-up time for OFO is not provided in the sources. The Scout rocket used by both missions was built by Space General.",
+    "correct": 0.0,
+    "seconds": 17.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-20",
+     "OFO-31"
+    ],
+    "faithful": 0.67,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 19.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The leader of Mariner's TV camera team, Bruce C. Murray, held the job of Director at NASA Jet Propulsion Laboratory in the 1979 Pioneer press kit.",
+    "correct": 1.0,
+    "seconds": 12.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "MARINER-10",
+     "PIONEER-59"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The SAS-A mission is the 72nd Scout launch with a 94 per cent success record, while the OFO mission is the 68th Scout launch with a 93 per cent success record.",
+    "correct": 1.0,
+    "seconds": 16.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-15",
+     "OFO-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Mario Acuna leads the heavier of the two Pioneer instruments that come from Goddard, which is the Cosmic Ray Telescope at 2.2 kg compared to the Fluxgate Magnetometer at .27 kg.",
+    "correct": 0.0,
+    "seconds": 19.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "PIONEER-55",
+     "PIONEER-52",
+     "PIONEER-71"
+    ],
+    "faithful": 0.6,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The total length of the Radiation and Meteoroid spacecraft in its flight configuration is 66 inches (derived from 5 1/2 feet).",
+    "correct": 0.5,
+    "seconds": 12.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "OFO-21"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 7.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "In the drawing of the Small Astronomy Satellite, there are two command antennas and one telemetry antenna labelled.",
+    "correct": 1.0,
+    "seconds": 9.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-13"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Goddard Space Flight Center manages the SAS-A mission, the Delta rocket for TIROS-M, and all NASA tracking networks except the Deep Space Network for the Pioneer project.",
+    "correct": 0.5,
+    "seconds": 19.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [
+     "SAS-18",
+     "TIROS-24",
+     "PIONEER-63"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 23.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Based on the provided sources, there is no information stating that 17 times 6 equals a specific value; however, the text mentions the number 6 in relation to Iapetus being six times brighter on one side.",
+    "correct": 0.0,
+    "seconds": 12.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 10.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 30.1,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 12.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 10.3,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 12.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 15.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 6.9,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 11.4,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 9.6,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 15.0,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 12.8,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 13.2,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 10.7,
+    "path": [
+     "docs_way"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   }
+  ],
+  "agent only": [
+   {
+    "answer": "A frog was chosen as the space flight specimen because its otolith system is similar to that in man, its size allows for small packaging, and it is amphibious, enabling survival in air during pre-launch surgery and in water during flight.",
+    "correct": 1.0,
+    "seconds": 50.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-3"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The frogs can remain healthy without being fed for as long as a month.",
+    "correct": 1.0,
+    "seconds": 33.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "Baralyme absorbs the carbon dioxide in the frogs' life support system.",
+    "correct": 1.0,
+    "seconds": 43.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-17"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "One centrifuge cycle on OFO lasts about eight minutes.",
+    "correct": 1.0,
+    "seconds": 30.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The Greek word 'oto' means ear and 'lith' means stone.",
+    "correct": 1.0,
+    "seconds": 29.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-8"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The first developmental Scout rocket was launched on July 1, 1960.",
+    "correct": 1.0,
+    "seconds": 37.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-15",
+     "OFO-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "done"
+    ]
+   },
+   {
+    "answer": "Twenty-four frogs are prepared for electrode installation before the best subjects are selected.",
+    "correct": 1.0,
+    "seconds": 44.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "done"
+    ]
+   },
+   {
+    "answer": "The ion chambers are filled with a mixture of argon and helium gas.",
+    "correct": 1.0,
+    "seconds": 29.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The San Marco launch platform stands off the coast of Kenya.",
+    "correct": 1.0,
+    "seconds": 28.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The San Marco platform is held by 20 steel legs.",
+    "correct": 1.0,
+    "seconds": 28.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-27"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The strongest known X-ray source is SCO X-1, which is located in the constellation Scorpius.",
+    "correct": 1.0,
+    "seconds": 32.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-9"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "An equatorial orbit was selected for SAS-A because various scientific experiments required such an orbit to study the Earth's atmosphere, gravitation, magnetic field, and radiation belts.",
+    "correct": 0.0,
+    "seconds": 57.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-26"
+    ],
+    "faithful": 0.5,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "There are 23 cables that link the San Marco complex with its sister platform.",
+    "correct": 1.0,
+    "seconds": 32.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The four solar paddles of SAS-A provide an average of 27 watts of raw power.",
+    "correct": 1.0,
+    "seconds": 37.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "The name of the TIROS-M stabilization system is Stabilite. This system stabilizes the spacecraft in all three axes using a large spinning wheel and appropriate electronic circuitry.",
+    "correct": 1.0,
+    "seconds": 35.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The world's first weather satellite, TIROS-1, was launched on April 1, 1960.",
+    "correct": 1.0,
+    "seconds": 40.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-7"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The Australis OSCAR-A piggyback satellite was built by a group of amateur radio operators at Melbourne University in Australia.",
+    "correct": 1.0,
+    "seconds": 45.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The TIROS-M radiometer has a resolution of about two miles during the day and four miles at night.",
+    "correct": 1.0,
+    "seconds": 35.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-6",
+     "TIROS-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "TIROS-M carries 10,000 solar cells which produce an average power of 250 watts.",
+    "correct": 1.0,
+    "seconds": 36.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-11"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The Flat Plate Radiometer measures the amount of heat being radiated into space by the Earth to continue the program of mensuration of the Earth's heat balance.",
+    "correct": 1.0,
+    "seconds": 43.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-19",
+     "TIROS-23",
+     "TIROS-20",
+     "TIROS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "Pioneer will travel at 114,100 km/hr (70,900 mph) at its closest approach to Saturn.",
+    "correct": 1.0,
+    "seconds": 61.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-19"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "look"
+    ]
+   },
+   {
+    "answer": "The moon Janus was discovered by Audouin Dollfus in 1966.",
+    "correct": 1.0,
+    "seconds": 75.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-37"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "sql",
+     "search"
+    ]
+   },
+   {
+    "answer": "Pioneer uses nuclear sources instead of solar power because sunlight at Jupiter and beyond is too weak to support an efficient solar-powered system.",
+    "correct": 1.0,
+    "seconds": 59.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Cassini's Division is 2,600 km (1,600 mi.) wide.",
+    "correct": 1.0,
+    "seconds": 35.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-41"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The Pioneer instrument disabled by Jupiter's radiation belts was the Asteroid-Meteoroid Detector.",
+    "correct": 1.0,
+    "seconds": 39.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-56"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Pioneer Saturn began its journey on April 5, 1973.",
+    "correct": 1.0,
+    "seconds": 49.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Mariner's white sunshade is made of beta cloth, the same fabric used for astronauts' suits.",
+    "correct": 1.0,
+    "seconds": 46.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "Mariner uses the bright stars Vega and Canopus as angular references.",
+    "correct": 1.0,
+    "seconds": 42.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-14"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "Venus takes 243 Earth days to rotate once on its axis, which is in the opposite direction to most other planets. Its cloud deck rotates much faster, completing a cycle in about four Earth days.",
+    "correct": 1.0,
+    "seconds": 167.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-22",
+     "MARINER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "read_page",
+     "search",
+     "read_page",
+     "search"
+    ]
+   },
+   {
+    "answer": "The three-planet Mariner tour costs $98 million.",
+    "correct": 1.0,
+    "seconds": 33.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The moon with the longest period is Phoebe, which takes 550.45 days to orbit Saturn.",
+    "correct": 1.0,
+    "seconds": 56.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The average diameter of Saturn's ten moons is 1,315 kilometers.",
+    "correct": 1.0,
+    "seconds": 155.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44",
+     "PIONEER-45"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "sql"
+    ]
+   },
+   {
+    "answer": "Five of Saturn's moons complete an orbit in less than 3 days: Janus, Mimas, Enceladus, Tethys, and Dione.",
+    "correct": 1.0,
+    "seconds": 90.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Iapetus is the second largest moon of Saturn, with a diameter of approximately 1,800 kilometers (1,120 miles).",
+    "correct": 1.0,
+    "seconds": 99.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Phoebe is approximately 9,397,100 km farther from Saturn than Iapetus (12,960,000 km - 3,562,900 km).",
+    "correct": 1.0,
+    "seconds": 73.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "sql",
+     "sql"
+    ]
+   },
+   {
+    "answer": "167 seconds pass between third stage burnout and spin-up on OFO.",
+    "correct": 0.0,
+    "seconds": 60.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-30"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "sql"
+    ]
+   },
+   {
+    "answer": "The fourth stage burns for 35.03 seconds on SAS-A, calculated from ignition at 552.12 seconds to burnout at 587.15 seconds.",
+    "correct": 1.0,
+    "seconds": 53.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "The SAS-A spacecraft separates later than the OFO spacecraft by 338.52 seconds.",
+    "correct": 1.0,
+    "seconds": 145.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-30",
+     "SAS-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "sql",
+     "sql",
+     "search"
+    ]
+   },
+   {
+    "answer": "The TIROS-M rocket flies at 18,010 miles per hour at second engine cutoff.",
+    "correct": 1.0,
+    "seconds": 34.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "About 155 images are planned in total for the Saturn picture schedule between August 20 and September 8.",
+    "correct": 1.0,
+    "seconds": 132.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-24"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Two images of Titan are planned, specifically two two-color close-up pictures and two-channel ultraviolet observations.",
+    "correct": 0.0,
+    "seconds": 67.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-51",
+     "PIONEER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The picture with the smallest planned pixel size of 50 km (30 mi) is scheduled for September 1 between 8 a.m. and 9 a.m.",
+    "correct": 1.0,
+    "seconds": 276.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The heaviest Pioneer Saturn instrument mentioned is the one described in PIONEER-60 (likely the Imaging Photopolarimeter or similar optical instrument), which weighs 4.3 kg.",
+    "correct": 0.0,
+    "seconds": 121.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-55",
+     "PIONEER-60"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "sql",
+     "search",
+     "graph",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The total weight of the Pioneer instruments from Goddard Space Flight Center is 3.47 kg.",
+    "correct": 1.0,
+    "seconds": 118.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-52",
+     "PIONEER-55"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "Three Pioneer Saturn instruments use more than 2 watts: the Fluxgate Magnetometer (up to 5 watts), the Geiger Tube Telescopes (2.2 watts), and the Imaging Photopolarimeter/Infrared Radiometer (2.2 watts).",
+    "correct": 0.0,
+    "seconds": 194.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-52",
+     "PIONEER-55",
+     "PIONEER-60"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "sql",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Among Mercury, Venus, Earth, the Moon, and Mars, the Moon has the weakest surface gravity at 17% of Earth's gravity. Mercury follows with 39% (or 40% as noted in another source), while Mars has 38%, Venus has 91%, and Earth has 100%.",
+    "correct": 1.0,
+    "seconds": 92.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-33",
+     "MARINER-27"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The orbital period of Mars is approximately 7.81 times longer than that of Mercury (687 divided by 88).",
+    "correct": 1.0,
+    "seconds": 74.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "sql"
+    ]
+   },
+   {
+    "answer": "The sources do not specify how many co-investigators the plasma analyzer has; they only name John H. Wolfe as the principal investigator and list other co-investigators for different instruments or projects.",
+    "correct": 0.0,
+    "seconds": 126.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-71",
+     "PIONEER-72"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 173.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "search",
+     "search",
+     "read_page",
+     "graph"
+    ]
+   },
+   {
+    "answer": "The Johns Hopkins University Applied Physics Laboratory built components for all three missions: the FOEP for OFO, the SAS-A spacecraft and experiment, and the Solar Proton Monitor for TIROS-M.",
+    "correct": 1.0,
+    "seconds": 211.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-31",
+     "SAS-7",
+     "TIROS-28"
+    ],
+    "faithful": 0.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "Bruce C. Murray is the only Mariner experiment team leader who also appears among the Pioneer Saturn experimenters, serving as a co-investigator for the charged particle composition instrument.",
+    "correct": 0.0,
+    "seconds": 154.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-10",
+     "PIONEER-72"
+    ],
+    "faithful": 0.33,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The principal investigator of the Geiger Tube Telescope, James A. Van Allen, works at the University of Iowa in Iowa City.",
+    "correct": 1.0,
+    "seconds": 25.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-73"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The people from NASA Headquarters who are on both the TIROS-M and SAS-A teams are Dr. John E. Naugle and Joseph B. Mahon.",
+    "correct": 1.0,
+    "seconds": 187.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-27",
+     "SAS-22"
+    ],
+    "faithful": 0.8,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Santa Barbara Research Center supplied Scanning Radiometers for the TIROS-M satellite and the Ultraviolet Photometer for the Pioneer Saturn spacecraft.",
+    "correct": 0.5,
+    "seconds": 143.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-28",
+     "PIONEER-78"
+    ],
+    "faithful": 0.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Texas Instruments supplies solar cells for TIROS-M and integrated circuits for Pioneer Saturn.",
+    "correct": 1.0,
+    "seconds": 110.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-28",
+     "PIONEER-80"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "search",
+     "graph"
+    ]
+   },
+   {
+    "answer": "W. E. McAllum and Dr. B. J. Farmer are the project managers who also serve as co-investigators for the Meteoroid and Radiation experiments, respectively.",
+    "correct": 1.0,
+    "seconds": 128.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "T. C. Moore is the Tracking and Data Manager for both the OFO and RM missions.",
+    "correct": 1.0,
+    "seconds": 59.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-31",
+     "OFO-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "The principal investigators on Pioneer Saturn who work at the Jet Propulsion Laboratory are Arvydas J. Kliore, Edward J. Smith, and John D. Anderson.",
+    "correct": 1.0,
+    "seconds": 170.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-75",
+     "PIONEER-71"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "graph",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "The Pioneer Saturn investigators from the University of Southern California are Devrie Intriligator, Darrell L. Judge, and Robert W. Carlson.",
+    "correct": 1.0,
+    "seconds": 60.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-72",
+     "PIONEER-74"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "John H. Wolfe is the Pioneer principal investigator who also serves as the Pioneer Project Scientist.",
+    "correct": 0.5,
+    "seconds": 67.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-71",
+     "PIONEER-76"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Dr. John F. Clark was the director of the Goddard Space Flight Center in both the 1970 TIROS-M and SAS-A press kits.",
+    "correct": 1.0,
+    "seconds": 59.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-27",
+     "SAS-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The instrument whose principal investigator is James A. Van Allen weighs 1.6 kg.",
+    "correct": 1.0,
+    "seconds": 186.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-73",
+     "PIONEER-52"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "sql",
+     "graph",
+     "sql",
+     "sql"
+    ]
+   },
+   {
+    "answer": "The Imaging Photopolarimeter instrument led by Tom Gehrels uses 2.2 watts.",
+    "correct": 1.0,
+    "seconds": 44.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-74"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "graph"
+    ]
+   },
+   {
+    "answer": "The moon Audouin Dollfus discovered is Janus, which has an estimated diameter of 300 km (125 mi) and an orbital period of 0.815 days.",
+    "correct": 1.0,
+    "seconds": 67.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-37",
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "TIROS-M is 367 pounds heavier than SAS-A.",
+    "correct": 1.0,
+    "seconds": 143.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-5",
+     "TIROS-13",
+     "SAS-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "sql",
+     "read_page",
+     "search"
+    ]
+   },
+   {
+    "answer": "The OFO spacecraft is 246.7 pounds heavier than the RM spacecraft.",
+    "correct": 1.0,
+    "seconds": 54.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-13",
+     "OFO-21"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql"
+    ]
+   },
+   {
+    "answer": "Spin-up occurs 103.77 seconds later on SAS-A than on OFO, and the rocket used by both is built by LTV Aerospace Corp.",
+    "correct": 1.0,
+    "seconds": 143.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-20",
+     "OFO-30",
+     "SAS-15",
+     "SAS-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "look",
+     "look"
+    ]
+   },
+   {
+    "answer": "Pioneer passes Phoebe, the moon with the longest orbital period, at a distance of 9,453,000 km (5,860,860 mi.).",
+    "correct": 1.0,
+    "seconds": 149.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44",
+     "PIONEER-31",
+     "PIONEER-17"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The leader of Mariner's TV camera team, Bruce C. Murray, held the job of Director at NASA Jet Propulsion Laboratory in the 1979 Pioneer press kit.",
+    "correct": 1.0,
+    "seconds": 142.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-10",
+     "PIONEER-77"
+    ],
+    "faithful": 0.67,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The OFO mission was the 68th Scout launch with a 93 percent success record, while the SAS-A mission was the 72nd Scout launch with a 94 percent success record.",
+    "correct": 1.0,
+    "seconds": 84.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-29",
+     "SAS-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "Mario Acuna leads the Cosmic Ray Telescope, which is the heavier of the two Pioneer instruments from Goddard.",
+    "correct": 0.5,
+    "seconds": 122.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-52",
+     "PIONEER-55",
+     "PIONEER-71"
+    ],
+    "faithful": 0.5,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "sql",
+     "sql",
+     "sql",
+     "sql",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The total length of the Radiation and Meteoroid spacecraft shown in Figure 6 is 66.64 inches.",
+    "correct": 1.0,
+    "seconds": 97.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-24"
+    ],
+    "faithful": 0.33,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page",
+     "look"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 139.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "read_page",
+     "look",
+     "search",
+     "search",
+     "read_page",
+     "look",
+     "search"
+    ]
+   },
+   {
+    "answer": "In the drawing of the Small Astronomy Satellite, there are two command antennas and one telemetry antenna labelled.",
+    "correct": 1.0,
+    "seconds": 120.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-12"
+    ],
+    "faithful": 0.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "look",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Goddard Space Flight Center manages both the SAS-A mission and the Delta rocket for TIROS-M, while the Ames Research Center manages the Pioneer project.",
+    "correct": 1.0,
+    "seconds": 134.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-18",
+     "TIROS-24",
+     "PIONEER-14",
+     "PIONEER-61"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Hello! I can help you with answering questions based on the provided sources.",
+    "correct": 0.0,
+    "seconds": 49.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "17 times 6 is 102.",
+    "correct": 1.0,
+    "seconds": 18.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Spacecraft in Turkish is 'uzay aracı'.",
+    "correct": 1.0,
+    "seconds": 18.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 14.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 17.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 105.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 99.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 167.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "sql",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 114.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "graph",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 108.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "read_page",
+     "search",
+     "sql"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 131.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "search",
+     "graph",
+     "search",
+     "sql",
+     "sql",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 123.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "graph",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 134.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "sql",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "graph",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 107.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 93.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   }
+  ],
+  "router": [
+   {
+    "answer": "A frog was chosen as the space flight specimen because its otolith system is similar to that in man, its size allows for small packaging, and it is amphibious, enabling it to survive in air during pre-launch surgery and in water during flight.",
+    "correct": 1.0,
+    "seconds": 72.9,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "OFO-3"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The frogs can remain healthy without being fed for as long as a month.",
+    "correct": 1.0,
+    "seconds": 64.9,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "OFO-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Baralyme absorbs the carbon dioxide in the frogs' life support system.",
+    "correct": 1.0,
+    "seconds": 70.4,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "OFO-17"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "One centrifuge cycle on OFO lasts about eight minutes.",
+    "correct": 1.0,
+    "seconds": 92.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The Greek word 'oto' means ear and 'lith' means stone.",
+    "correct": 1.0,
+    "seconds": 39.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-8"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The first developmental Scout rocket was launched on July 1, 1960.",
+    "correct": 1.0,
+    "seconds": 18.1,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "SAS-15",
+     "OFO-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Twenty-four frogs are prepared for electrode installation before the best subjects are selected.",
+    "correct": 1.0,
+    "seconds": 41.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The ion chambers in the radiation experiment are filled with a mixture of argon and helium gas.",
+    "correct": 1.0,
+    "seconds": 13.6,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "OFO-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The San Marco launch platform stands off the coast of Kenya.",
+    "correct": 1.0,
+    "seconds": 33.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The San Marco platform is held by 20 steel legs.",
+    "correct": 1.0,
+    "seconds": 14.3,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-27"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The strongest known X-ray source is SCO X-1, which is located in the constellation Scorpius.",
+    "correct": 1.0,
+    "seconds": 42.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-9"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "An equatorial orbit was selected for SAS-A, also known as the X-ray Explorer, to avoid the South Atlantic area where Earth's radiation belts dip close to the surface, which could degrade the spacecraft's electronic systems and the X-ray experiment.",
+    "correct": 1.0,
+    "seconds": 21.9,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "SAS-6"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "There are 23 cables linking the San Marco complex with its sister platform.",
+    "correct": 1.0,
+    "seconds": 14.8,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "SAS-16",
+     "SAS-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The four solar paddles of SAS-A provide an average of 27 watts of raw power.",
+    "correct": 1.0,
+    "seconds": 16.0,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "SAS-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The name of the TIROS-M stabilization system is Stabilite. This system stabilizes the spacecraft in all three axes using a large spinning wheel and appropriate electronic circuitry.",
+    "correct": 1.0,
+    "seconds": 47.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The world's first weather satellite, TIROS-1, was launched on April 1, 1960.",
+    "correct": 1.0,
+    "seconds": 16.6,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "TIROS-8",
+     "TIROS-2"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Australis OSCAR-A piggyback satellite was built by a group of amateur radio operators at Melbourne University in Australia.",
+    "correct": 1.0,
+    "seconds": 45.5,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "TIROS-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The TIROS-M radiometer has a resolution of about two miles during the day and four miles at night.",
+    "correct": 1.0,
+    "seconds": 52.4,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [
+     "TIROS-6",
+     "TIROS-18"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "TIROS-M carries 10,000 solar cells which produce an average power of 250 watts.",
+    "correct": 1.0,
+    "seconds": 50.2,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [
+     "TIROS-11"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The Flat Plate Radiometer measures the amount of heat being radiated into space by the Earth to determine long-term heat changes and monitor the Earth's heat balance.",
+    "correct": 1.0,
+    "seconds": 18.6,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "TIROS-19",
+     "TIROS-23",
+     "TIROS-20",
+     "TIROS-16"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer will travel at 114,100 km/hr (70,900 mph) at its closest approach to Saturn.",
+    "correct": 1.0,
+    "seconds": 17.7,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "PIONEER-10",
+     "PIONEER-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The moon Janus was discovered by Audouin Dollfus in 1966.",
+    "correct": 1.0,
+    "seconds": 16.0,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "PIONEER-37"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Pioneer uses nuclear sources instead of solar power because sunlight at Jupiter and beyond is too weak to support an efficient solar-powered system.",
+    "correct": 1.0,
+    "seconds": 22.7,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "PIONEER-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Cassini's Division is 2,600 km (1,600 mi.) wide.",
+    "correct": 1.0,
+    "seconds": 21.6,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "PIONEER-41"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The Asteroid-Meteoroid Detector instrument was disabled by Jupiter's intense radiation belts.",
+    "correct": 1.0,
+    "seconds": 36.1,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-56"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "Pioneer Saturn began its journey on April 5, 1973.",
+    "correct": 1.0,
+    "seconds": 13.5,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "PIONEER-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Mariner's white sunshade is made of beta cloth, the same material used for astronauts' suits.",
+    "correct": 1.0,
+    "seconds": 22.0,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "MARINER-10"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Mariner uses the bright stars Vega and Canopus as angular references.",
+    "correct": 1.0,
+    "seconds": 43.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-14"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "done"
+    ]
+   },
+   {
+    "answer": "Venus takes 127 Earth days to rotate once on its axis.",
+    "correct": 0.0,
+    "seconds": 12.2,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "MARINER-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The three-planet Mariner tour costs $98 million.",
+    "correct": 1.0,
+    "seconds": 41.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-4"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The moon with the longest period is Phoebe, which takes 550.45 days to orbit Saturn.",
+    "correct": 1.0,
+    "seconds": 67.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "The average diameter of Saturn's ten moons is 1315.0 km.",
+    "correct": 1.0,
+    "seconds": 13.7,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Five of Saturn's moons complete an orbit in less than three days: Janus, Mimas, Enceladus, Tethys, and Dione.",
+    "correct": 1.0,
+    "seconds": 21.2,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Iapetus is the second largest moon of Saturn, with a diameter of approximately 1,800 kilometers (1,120 miles).",
+    "correct": 1.0,
+    "seconds": 110.8,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Phoebe is 9,397,100 km farther from Saturn than Iapetus.",
+    "correct": 1.0,
+    "seconds": 117.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "sql"
+    ]
+   },
+   {
+    "answer": "There are 267 seconds between third stage burnout and spin-up on the OFO launch sequence.",
+    "correct": 1.0,
+    "seconds": 83.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-30"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql"
+    ]
+   },
+   {
+    "answer": "The fourth stage on the SAS-A burns for 35.03 seconds, calculated from ignition at 552.12 seconds to burnout at 587.15 seconds.",
+    "correct": 1.0,
+    "seconds": 17.3,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "SAS-20"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The spacecraft separates later on the OFO flight. The separation occurs 528.6 seconds after launch.",
+    "correct": 0.0,
+    "seconds": 14.7,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "table launch_events"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The TIROS-M rocket flies at 18,010 miles per hour at second engine cutoff.",
+    "correct": 1.0,
+    "seconds": 13.8,
+    "path": [
+     "docs"
+    ],
+    "pages": [
+     "TIROS-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "There are 155 images planned in total in the Saturn picture schedule.",
+    "correct": 1.0,
+    "seconds": 14.5,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "There are 3 images of Titan planned.",
+    "correct": 1.0,
+    "seconds": 17.9,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The picture with the smallest pixel size is planned for Sept. 1.",
+    "correct": 1.0,
+    "seconds": 18.6,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-26"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The heaviest Pioneer Saturn instrument is the Plasma Analyzer, and it weighs 5.5 kg.",
+    "correct": 1.0,
+    "seconds": 18.1,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-52"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The total weight of the Pioneer instruments from Goddard Space Flight Center is 3.47 kg.",
+    "correct": 1.0,
+    "seconds": 16.9,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-52"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Six Pioneer Saturn instruments use more than 2 watts.",
+    "correct": 1.0,
+    "seconds": 13.8,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "PIONEER-52"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Among Mercury, Venus, Earth, the Moon, and Mars, the Moon has the weakest surface gravity.",
+    "correct": 1.0,
+    "seconds": 16.7,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "MARINER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The orbital period of Mars is approximately 7.8 times longer than that of Mercury.",
+    "correct": 1.0,
+    "seconds": 70.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The sources do not state how many co-investigators the plasma analyzer has, only identifying John H. Wolfe as the principal investigator.",
+    "correct": 0.0,
+    "seconds": 143.7,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "read_page",
+     "search"
+    ]
+   },
+   {
+    "answer": "According to the sources, one entity named Integrated Circuits is listed as supplying components for Pioneer Saturn.",
+    "correct": 0.0,
+    "seconds": 27.8,
+    "path": [
+     "graph"
+    ],
+    "pages": [
+     "PIONEER-80"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The Johns Hopkins University Applied Physics Laboratory built components for all three missions: the FOEP for OFO, the SAS-A spacecraft, and the Solar Proton Monitor for TIROS-M.",
+    "correct": 1.0,
+    "seconds": 221.9,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "OFO-31",
+     "SAS-7",
+     "SAS-24",
+     "TIROS-28"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "Bruce C. Murray and Stillman C. Chase are the Mariner experiment team leaders who also appear among the Pioneer Saturn experimenters.",
+    "correct": 0.5,
+    "seconds": 171.7,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "MARINER-10",
+     "PIONEER-74"
+    ],
+    "faithful": 0.75,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The principal investigator of the Geiger Tube Telescope, James A. Van Allen, works at the University of Iowa in Iowa City.",
+    "correct": 1.0,
+    "seconds": 38.7,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-73"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search"
+    ]
+   },
+   {
+    "answer": "Joseph B. Mahon is the only person from NASA Headquarters who is on both the TIROS-M and SAS-A teams.",
+    "correct": 0.5,
+    "seconds": 25.0,
+    "path": [
+     "graph"
+    ],
+    "pages": [
+     "TIROS-27",
+     "SAS-22"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Santa Barbara Research Center supplies scanning radiometers for TIROS-M and supplies components for Pioneer Saturn.",
+    "correct": 0.5,
+    "seconds": 16.4,
+    "path": [
+     "graph"
+    ],
+    "pages": [
+     "TIROS-28",
+     "PIONEER-78"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "Texas Instruments supplies solar cells for TIROS-M and integrated circuits for Pioneer Saturn.",
+    "correct": 1.0,
+    "seconds": 143.3,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "TIROS-28",
+     "PIONEER-80"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "search",
+     "graph"
+    ]
+   },
+   {
+    "answer": "Dr. B. J. Farmer and W. E. McAllum are the project managers of the RM spacecraft who also serve as co-investigators for its experiments.",
+    "correct": 1.0,
+    "seconds": 14.9,
+    "path": [
+     "graph"
+    ],
+    "pages": [
+     "OFO-32"
+    ],
+    "faithful": 0.8,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "T. C. Moore is the Tracking and Data Manager for both OFO and RM.",
+    "correct": 1.0,
+    "seconds": 22.9,
+    "path": [
+     "graph"
+    ],
+    "pages": [
+     "OFO-31",
+     "OFO-32"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "The principal investigators on Pioneer Saturn who work at the Jet Propulsion Laboratory include Arvydas J. Kliore, Edward J. Smith, John D. Anderson, Dan L. Cain, Boris L. Seidel, and Gunnar Lindal.",
+    "correct": 0.5,
+    "seconds": 206.0,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-75",
+     "PIONEER-71",
+     "PIONEER-73"
+    ],
+    "faithful": 0.75,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "graph",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The Pioneer Saturn investigators from the University of Southern California are Darrell L. Judge, Robert W. Carlson, and Devrie Intriligator.",
+    "correct": 1.0,
+    "seconds": 35.9,
+    "path": [
+     "graph"
+    ],
+    "pages": [
+     "PIONEER-73",
+     "PIONEER-71",
+     "PIONEER-57",
+     "PIONEER-74"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "John H. Wolfe is the Pioneer principal investigator who also serves as the Pioneer Project Scientist.",
+    "correct": 0.5,
+    "seconds": 96.0,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-71",
+     "PIONEER-76"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "The director of the Goddard Space Flight Center in both the 1970 press kits for TIROS-M and SAS-A was Dr. John F. Clark.",
+    "correct": 1.0,
+    "seconds": 85.8,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "TIROS-27",
+     "SAS-22",
+     "SAS-7"
+    ],
+    "faithful": 0.5,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The Geiger Tube Telescope, for which James A. Van Allen was the Principal Investigator, weighs either 1.6 kg or 3.2 kg depending on the specific configuration described.",
+    "correct": 0.5,
+    "seconds": 159.3,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-55",
+     "PIONEER-73"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "graph",
+     "search"
+    ]
+   },
+   {
+    "answer": "The instrument led by Tom Gehrels, the Imaging Photopolarimeter, uses 2.2 watts.",
+    "correct": 1.0,
+    "seconds": 90.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-74",
+     "PIONEER-73"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "sql",
+     "graph"
+    ]
+   },
+   {
+    "answer": "The moon discovered by Audouin Dollfus, Janus, has an estimated diameter of 300 kilometers (or 125 miles) and a period of 0.815 days.",
+    "correct": 1.0,
+    "seconds": 68.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-37",
+     "PIONEER-44"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "TIROS-M is 0.0 pounds heavier than SAS-A.",
+    "correct": 0.0,
+    "seconds": 18.0,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "table contractors"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "The OFO spacecraft is 246.7 pounds heavier than the RM spacecraft (293 pounds minus 46.3 pounds).",
+    "correct": 1.0,
+    "seconds": 90.5,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [
+     "OFO-13",
+     "OFO-21"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql"
+    ]
+   },
+   {
+    "answer": "Spin-up occurs 103.77 seconds later on SAS-A than on OFO, and the rocket used by both is built by Ling-Temco-Vought, Inc.",
+    "correct": 0.5,
+    "seconds": 136.5,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "SAS-20",
+     "OFO-30",
+     "SAS-15",
+     "OFO-29"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "Pioneer passes Phoebe, the moon with the longest orbital period, at a distance of 9,453,000 km.",
+    "correct": 1.0,
+    "seconds": 150.5,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [
+     "PIONEER-44",
+     "PIONEER-31"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "search"
+    ]
+   },
+   {
+    "answer": "In the 1979 Pioneer press kit, Bruce C. Murray held the job of Director.",
+    "correct": 0.5,
+    "seconds": 151.2,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "MARINER-10",
+     "PIONEER-77"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "grep"
+    ]
+   },
+   {
+    "answer": "The OFO mission was the 68th Scout launch with a 93 percent success record, while the SAS-A mission was the 72nd Scout launch with a 94 percent success record.",
+    "correct": 1.0,
+    "seconds": 78.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-29",
+     "SAS-15"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 145.2,
+    "path": [
+     "sql",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "sql",
+     "sql",
+     "sql",
+     "sql",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "The total length of the Radiation and Meteoroid spacecraft is 66.64 inches.",
+    "correct": 1.0,
+    "seconds": 85.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "OFO-24"
+    ],
+    "faithful": 0.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "read_page",
+     "look"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 160.2,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "read_page",
+     "look",
+     "search",
+     "search",
+     "read_page",
+     "look",
+     "search"
+    ]
+   },
+   {
+    "answer": "According to the description of the Small Astronomy Satellite, there are two command antennas and one telemetry antenna labelled in the verbal description of the spacecraft's components.",
+    "correct": 1.0,
+    "seconds": 145.9,
+    "path": [
+     "agent"
+    ],
+    "pages": [
+     "SAS-12"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "look",
+     "read_page",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "The SAS-A mission and the Delta rocket for TIROS-M are managed by the Goddard Space Flight Center, while the Pioneer project is managed by the Ames Research Center.",
+    "correct": 1.0,
+    "seconds": 232.8,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [
+     "SAS-7",
+     "SAS-18",
+     "TIROS-24",
+     "TIROS-9"
+    ],
+    "faithful": 1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I'm here to help you explore our small collection of five fascinating NASA missions!",
+    "correct": 0.0,
+    "seconds": 2.1,
+    "path": [
+     "direct"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "17 times 6 is 102.",
+    "correct": 1.0,
+    "seconds": 40.1,
+    "path": [
+     "docs",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "Spacecraft in Turkish is 'uzay aracı'.",
+    "correct": 1.0,
+    "seconds": 26.2,
+    "path": [
+     "docs",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 24.4,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 15.4,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 112.8,
+    "path": [
+     "docs",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 96.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 158.4,
+    "path": [
+     "docs",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 112.7,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 0.0,
+    "seconds": 132.0,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "sql",
+     "search",
+     "search",
+     "read_page"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 131.6,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "sql",
+     "search",
+     "graph",
+     "search",
+     "sql",
+     "read_page",
+     "grep"
+    ]
+   },
+   {
+    "answer": "The provided sources do not contain the name of the project manager for Voyager 2.",
+    "correct": 0.0,
+    "seconds": 148.8,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "search",
+     "graph",
+     "search",
+     "search"
+    ]
+   },
+   {
+    "answer": "According to the provided source, the diameter of Europa is listed as 1560.0 km, although this data point was retrieved using a query for Earth.",
+    "correct": 0.0,
+    "seconds": 30.2,
+    "path": [
+     "sql"
+    ],
+    "pages": [
+     "MARINER-33"
+    ],
+    "faithful": 1.0,
+    "by_key": 0,
+    "tools": []
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 95.7,
+    "path": [
+     "graph",
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "read_page",
+     "read_page",
+     "read_page",
+     "search"
+    ]
+   },
+   {
+    "answer": "I don't know",
+    "correct": 1.0,
+    "seconds": 94.3,
+    "path": [
+     "agent"
+    ],
+    "pages": [],
+    "faithful": -1.0,
+    "by_key": 1,
+    "tools": [
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search",
+     "search"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,10976 @@
+{
+"nodes": [
+"Mariner",
+"NASA",
+"Venus",
+"Solar System",
+"Mercury",
+"Mariner 10",
+"Atlas-Centaur",
+"Mariner Spacecraft",
+"Launch Vehicle",
+"NASA JPL",
+"Mariner Venus/Mercury Project Office",
+"National Aeronautics and Space Administration",
+"IBM Composer",
+"Louise Beard",
+"James Webb Space Telescope",
+"Ariane 5",
+"Sun",
+"European Space Agency",
+"Canadian Space Agency",
+"Earth",
+"Moon",
+"Mariner Project",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"Caltech",
+"Atlas/Centaur rocket system",
+"General Dynamics Convair Division",
+"John F. Kennedy Space Center",
+"Mariner Venus/Mercury 1973",
+"Boeing Company",
+"NASA Deep Space Network",
+"Space Flight Operations Facility",
+"Kohoutek's Comet",
+"Mariner Jupiter/Saturn 1977",
+"Grand Tour",
+"Interplanetary Monitoring Platform",
+"Pioneer Jupiter",
+"Pioneer",
+"Mariner missions",
+"United States",
+"Apollo 11",
+"Saturn V",
+"Neil Armstrong",
+"Buzz Aldrin",
+"Michael Collins",
+"Mariner Venus/Mercury",
+"Surveyor Landers",
+"General Dynamics/Convair Astronautics",
+"Libertor bombers",
+"Deep Space Network stations",
+"Mariner 4",
+"Mars",
+"Australia",
+"Spain",
+"California",
+"Mariner Program",
+"Mariner 2",
+"Mariner 5",
+"Bruce C. Murray",
+"TV Cameras",
+"Herbert S. Bridge",
+"Plasma Detectors",
+"Stillman C. Chase",
+"Infrared Radiometer",
+"Norman F. Ness",
+"Magnetometers",
+"John F. Simpson",
+"Charged Particle Telescopes",
+"Apollo Lunar Landing missions",
+"Pioneer and Mariner missions",
+"Goldstone Dry Lake",
+"Woomera",
+"Tidbinbilla complex",
+"three unmanned lunar projects",
+"Ground Communications System",
+"Mission Operations",
+"Milky Way Galaxy",
+"Local Group",
+"Virgo Supercluster",
+"Laniakea Supercluster",
+"Venus/Mercury 1973 mission",
+"Vega",
+"angular references",
+"Canopus",
+"Mariner 1962",
+"Mariner 1965",
+"plasma",
+"Solar wind",
+"Mariner 9",
+"Comet Kohoutek",
+"Halley's Comet",
+"comets",
+"Skylab",
+"satellites",
+"Atlas-Agena D",
+"Mariner mission",
+"Mariner takes off",
+"Mariner 9 discovery",
+"Mariner encounter",
+"Mariner goes through",
+"Mariner comes sneaking up",
+"mission",
+"Deep Space Tracking Station",
+"Richard Goldstein",
+"1973-1974 mission",
+"planet",
+"US",
+"Venera",
+"USSR",
+"spacecraft",
+"JPL's Table Mountain Observatory",
+"Louise Gray Young",
+"Venera 7",
+"landing capsule",
+"US Mariner and USSR Venera programs",
+"Carl Sagan",
+"Magnetometer and charged-particle telescope",
+"Giuseppe Colombo",
+"Instituto de Meccanica Applicata alle Macchine",
+"Padua",
+"Lunar and planetary program",
+"general relativity",
+"science",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"Scout Launch Vehicle",
+"OFO",
+"METEOROID EXPERIMENT",
+"RADIATION EXPERIMENT",
+"TRACKING AND DATA ACQUISITION",
+"OFO MISSION MANAGEMENT",
+"RM MISSION MANAGEMENT",
+"THE RM SPACECRAFT",
+"Scout",
+"RM",
+"NASA Wallops Station",
+"Office of Advanced Research and Technology",
+"Advanced Research and Technology",
+"Dr. Torquato Gualtierotti",
+"Ames Research Center, Mountain View, Calif.",
+"University of Milan",
+"OFO spacecraft",
+"RM spacecraft",
+"OFO Program",
+"RM program",
+"NASA Manned Spacecraft Center",
+"MSC",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"Langley Research Center, Hampton, Va.",
+"OART research program",
+"Frog",
+"Otolith",
+"Apollo",
+"Columbia",
+"Luna",
+"Sputnik",
+"Vostok",
+"Gemini",
+"Soyuz",
+"Viking",
+"frogs",
+"Aerojet General Corp.",
+"Space General",
+"OV3",
+"ORBITING FROG OTOLITH SPACECRAFT",
+"FOEP SUPPORT TRUSS",
+"VIBRATION ISOLATION MOUNT",
+"THERMAL SHROUD",
+"COMMUNICATIONS ANTENNAS",
+"BATTERY PACKS",
+"ELECTRONIC SUBSYSTEM COMPONENTS",
+"Johns Hopkins University, Applied Physics Laboratory",
+"Johns Hopkins University",
+"microelectrodes",
+"bio-amplifiers",
+"data-reduction techniques",
+"LSS",
+"Apollo 15",
+"OFO experiment",
+"Baralyme",
+"silicon rubber",
+"lung",
+"polyurethane foam",
+"centrifuge",
+"STADAN",
+"STADAN stations",
+"Advanced Dosimetry System",
+"STS-102",
+"Space Station Freedom",
+"Space Shuttle Columbia",
+"polysulfone",
+"thin-film sensors",
+"gold",
+"aluminum",
+"meteoroid",
+"detector packages",
+"Radiation Package",
+"RADIATION AND METEOROID SPACECRAFT",
+"Meteoroid Detector",
+"Solar Cell Array",
+"Fourth Stage",
+"Explorer I",
+"Geiger counter",
+"Explorer III",
+"Project Mercury",
+"sounding rockets",
+"Pioneer 8",
+"Pioneer 9",
+"OGO-1",
+"Orbiting Geophysical Observatory",
+"OGO-2",
+"OGO-3",
+"Pioneers",
+"rockets",
+"moons",
+"organizations",
+"Space Tracking and Data Acquisition Network",
+"Johannesburg",
+"South Africa",
+"Tananarive",
+"Malagasy Republic",
+"Orroral",
+"Santiago",
+"Chile",
+"Quito",
+"Ecuador",
+"Fort Myers",
+"Florida",
+"Kauai",
+"Hawaii",
+"Scout program",
+"Ling-Temco-Vought, Inc.",
+"Algol II",
+"Scout B",
+"Castor II",
+"Antares II",
+"Altair III",
+"OFO mission",
+"Falcon 9",
+"Dragon",
+"SpaceX",
+"Crew Dragon",
+"Dragon 2",
+"Falcon Heavy",
+"NASA Office of Advanced Research and Technology",
+"OART Biotechnology and Human Resources Division",
+"OART Special Programs Office",
+"OFO spacecraft program",
+"Aerojet-General Corp.",
+"OART Space Vehicles Division",
+"W. A. Guild",
+"Saturn",
+"Titan",
+"Enceladus",
+"Encounter Profile",
+"Magnetic Fields",
+"Interplanetary Solar Wind",
+"Pioneer 10",
+"Jupiter",
+"Pioneer 11",
+"Voyager 1",
+"Voyager 2",
+"Uranus",
+"Nicholas Panagakos",
+"Peter Waller",
+"Pioneer Saturn",
+"Galileo",
+"Saturn's rings",
+"Earth's primordial atmosphere context",
+"Ames Center",
+"Pioneer program",
+"Voyager",
+"TRW Systems",
+"Iapetus",
+"Rhea",
+"Europe",
+"Oceania",
+"Saturn V rocket",
+"Tethys",
+"Dione",
+"Phoebe",
+"Hyperion",
+"Saturn's fifth moon",
+"Mimas",
+"Saturn's second moon",
+"Saturn's fourth moon",
+"Saturn's third moon",
+"Saturn's sixth moon",
+"Saturn's seventh moon",
+"Pioneer-Saturn",
+"Imaging Photopolarimeter",
+"Pierre Guerin",
+"D ring",
+"E ring",
+"heliosphere",
+"interstellar medium",
+"universe",
+"Photopolarimeter",
+"ultraviolet observations",
+"infrared imaging",
+"Galileo Galilei",
+"Christian Huygens",
+"Cassini",
+"Audouin Dollfus",
+"Janus",
+"Gerard Kuiper",
+"Space Shuttle",
+"Cassini's Division",
+"rings",
+"David Morrison",
+"Saturn Science",
+"Magnetometer",
+"Flux-Gate Magnetometer",
+"plasma analyzer",
+"Magnetometer Sensor",
+"Cosmic Ray Telescope",
+"Charged Particle Instrument",
+"Trapped Radiation Detector",
+"Ultraviolet Photometer",
+"Geiger Tube Telescope",
+"University of Chicago",
+"Charged Particle Composition Instrument",
+"Radiation Belts and Cosmic Rays instrument",
+"Geiger Tube Telescopes",
+"University of Iowa, Iowa City",
+"Galaxy",
+"Saturn's proposed radiation belts",
+"University of California at San Diego",
+"General Electric Co.",
+"Asteroid-Meteoroid Detector",
+"Dust, Meteoroids and Interplanetary Dust",
+"University of Southern California, Los Angeles",
+"University of Arizona, Tucson",
+"Interplanetary Hydrogen",
+"Helium",
+"Dust",
+"Titan IV",
+"Space Telescope Science Institute",
+"Europa",
+"Io",
+"Ganymede",
+"Callisto",
+"telescope",
+"instrument",
+"photoelectric sensor",
+"telemetry",
+"spin axis",
+"clouds",
+"California Institute of Technology, Pasadena",
+"Occultation Experiment",
+"Pioneer Mission Operations Center",
+"Science Analysis Team",
+"Navigation and Maneuvers Team",
+"Madrid facilities",
+"Canberra",
+"Pioneer Control",
+"Pasadena",
+"NASA Headquarters",
+"Bendix Field Engineering Corp.",
+"Australian Department of Supply",
+"Canberra station",
+"Instituto Nacional de Tecnica Aerospacial",
+"Titan III E rocket",
+"scientific instruments",
+"asteroid-meteoroid telescopes",
+"meteoroid sensors",
+"magnetometer sensors",
+"Ralph E. Miller",
+"Neptune",
+"Asteroid Belt",
+"instruments",
+"Edward J. Smith",
+"Mario Acuna",
+"John H. Wolfe",
+"Louis A. Frank",
+"John D. Mihalov",
+"Darrell D. McKibben",
+"Frank B. McDonald",
+"William R. Webber",
+"Edmond C. Roelof",
+"Los Alamos Scientific Laboratory",
+"James A. Van Allen",
+"R. Walker Fillius",
+"Carl E. McIlwain",
+"William H. Kinard",
+"Robert L. O'Neal",
+"Jose M. Alvarez",
+"Donald H. Humes",
+"John D. Anderson",
+"Darrell L. Judge",
+"Tom Gehrels",
+"Andrew Ingersoll",
+"Robert W. Carlson",
+"Martin Tomasko",
+"Gerry Neugebauer",
+"Santa Barbara Research Center",
+"Laurence M. Trafton",
+"University of Texas, Austin",
+"Arvydas J. Kliore",
+"Gunnar Lindal",
+"Dan L. Cain",
+"Boris L. Seidel",
+"S. Ichtiaque Rasool",
+"Office of Space Science",
+"Thomas A. Mutch",
+"Andrew J. Stofan",
+"Fred D. Kochendorfer",
+"Charles F. Hall",
+"Pioneer Project",
+"Department of Energy",
+"W. P. Spaulding Tracking and Data Systems Manager",
+"Richard Miller",
+"Robert Ryan Pioneer Project Support Team Manager",
+"William E. Kirhofer",
+"Navigation",
+"David S. Gabriel",
+"Glenn A. Newby Associate Director, Space Nuclear Systems Division",
+"Bernard J. O'Brien",
+"Pioneer Project Manager",
+"Thomas F. Groves",
+"Pat Barclay Deputy Pioneer Program Manager",
+"PIONEER SATURN CONTRACTORS",
+"Weston Instruments, Inc.",
+"Telemetry Decommutation Display Equipment",
+"Systron Donner",
+"Despin Sensor Assembly",
+"Electronic Memories and Magnetics Corp.",
+"Memory Storage Units",
+"Helium Vector Magnetometer",
+"Time Zero Corp.",
+"Plasma Analyzer and Magnetometer Electronics",
+"Thiokol Chemical Co.",
+"McDonnell Douglas Corp. Astronautics Co.",
+"Rockwell International Rocketdyne Division",
+"Pratt and Whitney Aircraft Co.",
+"TRW Systems Group TRW, Inc.",
+"Frequency Electronics, Inc.",
+"United Detector Technology, Inc.",
+"Allen Design",
+"Electra Midland Corp. Cermatrik Division",
+"Bendix Mosaic Fabrication Division",
+"Xerox Data Systems",
+"Wavecom, Inc.",
+"Diplexer Assemblies",
+"Teledyne Microwave",
+"Traveling Wave Tube Amplifier",
+"Yardney Electric Corp.",
+"Silver-Cadmium Battery Cells",
+"Siliconix, Inc.",
+"Integrated Circuits",
+"Amelco Semiconductor",
+"Wakins-Johnson Co.",
+"Texas Instruments",
+"Data Products Corp.",
+"Automatic Data Processing Line Printer",
+"SAS-A",
+"High Energy Astronomy",
+"Project, Experiment and Launch Team",
+"SAS-A Mission Objectives",
+"Explorer series",
+"Italian space engineers",
+"Small Astronomy Satellite-A",
+"X-ray Explorer",
+"East African time",
+"EST",
+"satellite",
+"sounding rocket",
+"rocket experiment",
+"San Marco-I satellite",
+"San Marco II satellite",
+"Universita degli Studi di Roma",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"U.S.",
+"Italy",
+"Small Astronomy Satellite program",
+"San Marco platform",
+"Scout rocket",
+"South Atlantic area",
+"NASA's Office of Space Science and Applications",
+"SAS program",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"Ling-Temco-Vought, Aerospace Corp.",
+"Delta rocket",
+"Virgo A",
+"M87",
+"control section",
+"aluminum shell",
+"Four solar paddles",
+"internal wheel",
+"attitude control system",
+"electromagnet",
+"X-RAY EXPERIMENT",
+"STAR SENSOR",
+"SUN SENSOR",
+"COMMAND ANTENNA",
+"TELEMETRY ANTENNA",
+"SPACECRAFT CONTROL SECTION",
+"SHUTTER ACTIVATOR",
+"WINDOW",
+"X-ray astronomy instrument",
+"experiment package",
+"experiment previously flown",
+"manned spacecraft",
+"Cambridge, Mass.",
+"X-ray detector",
+"experiment half",
+"mechanical collimator",
+"processing electronics",
+"University of Rome, Aerospace Research Center",
+"Italian government",
+"San Marco II",
+"San Marco launch platform",
+"Santa Rita",
+"San Marco Launch complex",
+"Nuovo Pignone",
+"Europa Clipper",
+"Psyche",
+"Orion",
+"San Marco launch site",
+"NASA Communications System",
+"NASCOM",
+"CNES",
+"Brazzaville",
+"Kourou",
+"French Guiana",
+"Brassaville",
+"The Congo",
+"Kenya",
+"Africa",
+"Ascension Island",
+"International Tracking Stations",
+"International tracking and data acquisition support",
+"Sun shades",
+"X-ray equipment",
+"ground stations",
+"Third Orbit",
+"Subsequent Orbits",
+"Dr. John E. Naugle",
+"Jesse L. Mitchell",
+"John R. Hotlz",
+"Joseph B. Mahon",
+"Dr. Nancy Roman",
+"Leon Dondey",
+"Robert W. Manville",
+"Paul E. Goozh",
+"Gerald M. Truszynski",
+"James C. Bavely",
+"R. D. English",
+"Scout Project Office",
+"L. R. Foster",
+"Scout Operations",
+"C. W. Winters",
+"Launch Operations",
+"D. M. Smith, Jr.",
+"Mechanical Systems",
+"W. L. Sullivan",
+"Fluid Systems",
+"R. P. Parks",
+"Electrical Systems",
+"L. R. Tant",
+"Scout Payload Coordinator",
+"Henry Riblet",
+"Joseph Nagrant",
+"Frederick F. Mobley",
+"San Marco Equatorial launch platform",
+"San Marco Range",
+"Scout vehicle",
+"MITS",
+"Scout launch complex",
+"ENI",
+"Ground Support Equipment",
+"La Spezia",
+"Mombasa",
+"Formosa Bay",
+"Ngomeni",
+"Scout C",
+"Algol III",
+"scientific satellites",
+"ELDO STV",
+"Kenyan Government",
+"San Marco Range Base Camp",
+"Minitrack",
+"CRA Headquarters",
+"Professor Luigi Broglio",
+"Professor Michele Sirinian",
+"Giuseppe Spampinato",
+"Communication Systems",
+"Lamberto Celletti",
+"Marine Operations",
+"Com. Wolfango Mandini",
+"Logistics and Ground Operations",
+"Mr. Salvatore Romano",
+"MITS Station",
+"Giorgio Ravelli",
+"TIROS-M",
+"Delta Launch Vehicle",
+"ESSA 1",
+"Western Test Range",
+"Delta-N",
+"Australis OSCAR-A",
+"Environmental Survey Satellites",
+"Delta second stage",
+"amateur radio operators",
+"Nimbus",
+"APT",
+"Stabilite",
+"APT stations",
+"AVCS cameras",
+"infrared radiometers",
+"APT cameras",
+"ESSA satellites",
+"TOS satellites",
+"AVCS",
+"radiometer",
+"Environmental Science Services Administration",
+"National Environmental Satellite Center",
+"Wallops Island",
+"Fairbanks",
+"Suitland",
+"Commerce Department",
+"ITOS System",
+"RCA Corporation",
+"ITIOS System",
+"TIROS-1",
+"weather satellite series",
+"TIROS I",
+"APT camera",
+"1960",
+"1966",
+"ITOS",
+"Delta booster",
+"ITOS missions",
+"Goddard",
+"ITOS spacecraft",
+"McDonnell Douglas Corp.",
+"Australis",
+"OSCAR-A",
+"Melbourne University",
+"AMSAT",
+"Project OSCAR",
+"OSCAR-5",
+"Department of Defense",
+"OSCAR satellites",
+"Delta N",
+"Thor",
+"Scanning Radiometer",
+"Flat Plate Radiometer",
+"Solar Proton Monitor",
+"Office of Space Science and Applications",
+"Orbit Sixteen stations",
+"equipment module",
+"THE SPACECRAFT",
+"momentum flywheel",
+"QOMAC coil",
+"Dynamics Control Subsystem",
+"MBC coil",
+"pitch control loop",
+"scanning mirror",
+"SA 68-437",
+"REAL-TIME ANTENNA",
+"Tiros-M Weather Measuring Sensors",
+"DSAS",
+"attitude sensors",
+"pitch horizon sensors",
+"roll horizon sensors",
+"command and beacon antenna",
+"four antennas",
+"real-time antennas",
+"solar panels",
+"S-Band antenna",
+"crossed dipole",
+"power subsystem",
+"thermal fence",
+"thermal control subsystem",
+"Command and Data Acquisition",
+"Primary Meteorological Sensors",
+"scanning radiometers",
+"beacon link",
+"ground station",
+"APT camera subsystem",
+"AVCS camera subsystem",
+"CDA stations",
+"command subsystem",
+"transmitter",
+"Scanning Radiometer Subsystem",
+"CDA station",
+"command to ITOS",
+"vidicon",
+"dual SR processor",
+"SR recorders",
+"TOS",
+"Apollo program",
+"Columbia University",
+"ESSA Command and Data Acquisition station",
+"Scanning Radiometer systems",
+"ESSA National Environmental Satellite Center",
+"Nimbus III",
+"ESSA AVCS spacecraft",
+"ITOS series",
+"Rocketdyne Division",
+"North American Rockwell",
+"Castor I",
+"Minneapolis--Honeywell, Inc.",
+"Electro-solids Corp.",
+"Castor-I",
+"Castor-II",
+"Main Engine Cutoff",
+"Second Stage Ignition",
+"Spacecraft Separation",
+"DELTA #75",
+"William W. Jones",
+"Astro-Electronics Division",
+"McDonnell-Douglas Corp.",
+"Teledyne",
+"S-Band transmitters",
+"Beacon transmitters",
+"Gulton",
+"DC-DC converters",
+"Solar cells",
+"Battery cells",
+"NASA-OART",
+"L. C. Rossi",
+"NASA-Wallops",
+"T. Warren",
+"R. W. Dunning",
+"R. W. Magers",
+"NASA-Ames",
+"E. Marshall",
+"APL",
+"T. C. Moore",
+"NASA-GSFC",
+"W. E. McAllum",
+"NASA-MSC",
+"Dr. B. J. Farmer",
+"LTV",
+"C. T. D'Aiutolo",
+"A. Reetz",
+"R. G. Richmond",
+"J. W. Snyder",
+"R. L. Patterson",
+"Dr. J. H. Johnson",
+"NASA Headquarters, Washington, D.C.",
+"John F. Clark",
+"Daniel G. Mazur",
+"Mrs. Marjorie Townsend",
+"Ronald K. Browning",
+"Donald Wrublik",
+"Merrick Shawe",
+"Thomas Ryan",
+"Professor Carlo Buongiorno",
+"Dr. Riccardo Giacconi",
+"Dr. Edwin Kellogg",
+"Dr. Herbert Gursky",
+"Gerald Austin",
+"Harvey Tananbaum",
+"Ugo Ponzi",
+"Gennaro Orsi",
+"Gianfranco Manarini",
+"Giuseppe Li Gotti",
+"Vincenzo Ambrogini",
+"Salvatore Paracchini",
+"Alfio Maggiore",
+"Aldo Marasca",
+"Raffaele Virno Lamberti",
+"Filippo Brunelleschi",
+"Adriano Fantoni",
+"Giuseppe Pinzari",
+"Enrico Remiddi",
+"Enrico Civitella",
+"Tommaso Giacomelli",
+"Antonio Quintilli",
+"John M. DeNoyer",
+"Michael L. Garbacz",
+"I. T. Gillam",
+"Herbert I. Butler",
+"Charles M. Hunter",
+"Robert R. Golden",
+"John J. Over",
+"William Schindler",
+"Kurt H. Debus",
+"Robert H. Gray",
+"W. C. Thacker",
+"Henry R. Van Goey",
+"E. W. Bonnett",
+"Abraham Schnapf",
+"MIT",
+"A. Lyle Broadfoot",
+"Kitt Peak Observatory",
+"H. Taylor Howard",
+"Stanford University",
+"Palmer Dyal",
+"David S. Colburn",
+"Charles Sonett",
+"Douglas E. Jones",
+"Brigham Young University, Provo, Utah",
+"Paul J. Coleman, Jr.",
+"University of California at Los Angeles",
+"Leverett Davis, Jr.",
+"Reimer Lust",
+"Max Planck Institute fur Physik und Astrophysics, Munchen, Germany",
+"Devrie Intriligator",
+"William C. Feldman",
+"Harold R. Collard",
+"Joseph J. O'Gallagher",
+"University of Maryland, College Park",
+"Anthony J. Tuzzolino",
+"James H. Trainor",
+"Bonnard J. Teegarden",
+"University of New Hampshire, Durham",
+"George W. Null",
+"David L. Coffeen",
+"Charles Blenman, Jr.",
+"Charles E. KenKnight",
+"Robert F. Hummer",
+"Adrienne F. Timothy",
+"Angelo Guastaferro",
+"Albert G. Opp",
+"William C. Schneider",
+"Office of Space Tracking and Data Systems",
+"Charles A. Taylor",
+"Clarence A. Syvertson",
+"A. Thomas Young",
+"Dean Chapman",
+"Robert P. Hogan",
+"Henry Asch",
+"John W. Dyer",
+"DOE",
+"Harold Jaffe",
+"TRW",
+"Fairchild-Hiller",
+"University of Wisconsin Madison",
+"EMR Telemetry Division",
+"Edcliff Instrument Division",
+"Electronic Memories Division",
+"Analog Technology Corp.",
+"Teledyne Isotopes",
+"Mound Laboratories",
+"Holex, Inc.",
+"Pressure Systems, Inc.",
+"Chatsworth",
+"Sunnyvale",
+"Pawcatuck",
+"Santa Clara",
+"Mountain View",
+"Palo Alto",
+"Dallas",
+"Woodland Hills",
+"Inglewood",
+"Radiation Center",
+"Radio Frequency Transfer Switch"
+],
+"edges": [
+[
+"Mariner",
+"NASA",
+"is part of",
+"MARINER-1"
+],
+[
+"Mariner",
+"NASA",
+"is part of",
+"MARINER-28"
+],
+[
+"Mariner",
+"Pioneer",
+"is part of",
+"MARINER-6"
+],
+[
+"Mariner",
+"Mariner missions",
+"is part of",
+"MARINER-6"
+],
+[
+"Mariner",
+"Atlas/Centaur rocket system",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner 4",
+"Mariner",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner",
+"Mars",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner",
+"John F. Kennedy Space Center",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner",
+"Australia",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner",
+"Spain",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner",
+"California",
+"is part of",
+"MARINER-9"
+],
+[
+"Mariner",
+"Mariner Program",
+"is part of",
+"MARINER-10"
+],
+[
+"Mariner",
+"Mariner Program",
+"is part of",
+"MARINER-28"
+],
+[
+"Mariner",
+"Apollo Lunar Landing missions",
+"is part of",
+"MARINER-11"
+],
+[
+"Mariner",
+"Pioneer and Mariner missions",
+"is part of",
+"MARINER-11"
+],
+[
+"Mariner",
+"three unmanned lunar projects",
+"is part of",
+"MARINER-11"
+],
+[
+"Mariner",
+"Venus/Mercury 1973 mission",
+"is part of",
+"MARINER-14"
+],
+[
+"Mariner",
+"Venus/Mercury 1973 mission",
+"is part of",
+"MARINER-14"
+],
+[
+"Mariner",
+"Mariner 1962",
+"is part of",
+"MARINER-15"
+],
+[
+"Mariner",
+"Mariner 1965",
+"is part of",
+"MARINER-15"
+],
+[
+"Mariner",
+"Mariner Venus/Mercury 1973",
+"is part of",
+"MARINER-15"
+],
+[
+"Mariner",
+"Mariner Venus/Mercury 1973",
+"is part of",
+"MARINER-31"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-18"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-26"
+],
+[
+"Mariner",
+"Mariner 10",
+"is part of",
+"MARINER-28"
+],
+[
+"Mariner",
+"Mariner mission",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner mission",
+"is part of",
+"MARINER-29"
+],
+[
+"Mariner",
+"Mariner 9",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner Spacecraft",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner takes off",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner 9 discovery",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner encounter",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner goes through",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"Mariner comes sneaking up",
+"is part of",
+"MARINER-20"
+],
+[
+"Mariner",
+"mission",
+"is part of",
+"MARINER-21"
+],
+[
+"Mariner",
+"1973-1974 mission",
+"launches",
+"MARINER-21"
+],
+[
+"Mariner",
+"US",
+"is part of",
+"MARINER-22"
+],
+[
+"Mariner",
+"spacecraft",
+"launches",
+"MARINER-22"
+],
+[
+"Mariner",
+"spacecraft",
+"is part of",
+"MARINER-28"
+],
+[
+"Mariner",
+"US Mariner and USSR Venera programs",
+"is part of",
+"MARINER-22"
+],
+[
+"Mariner",
+"Venus",
+"is part of",
+"MARINER-24"
+],
+[
+"Mariner",
+"Venus",
+"is part of",
+"MARINER-33"
+],
+[
+"Mariner",
+"Mercury",
+"is part of",
+"MARINER-24"
+],
+[
+"Mariner",
+"Mercury",
+"is part of",
+"MARINER-28"
+],
+[
+"Mariner",
+"Mercury",
+"orbits",
+"MARINER-31"
+],
+[
+"Mariner",
+"Mercury",
+"is part of",
+"MARINER-32"
+],
+[
+"Mariner",
+"Mercury",
+"is part of",
+"MARINER-33"
+],
+[
+"Mariner",
+"Earth",
+"is part of",
+"MARINER-24"
+],
+[
+"Mariner",
+"Sun",
+"is part of",
+"MARINER-24"
+],
+[
+"Mariner",
+"Sun",
+"is part of",
+"MARINER-32"
+],
+[
+"Mariner",
+"Mariner 5",
+"is part of",
+"MARINER-26"
+],
+[
+"Mariner",
+"Magnetometer and charged-particle telescope",
+"is part of",
+"MARINER-27"
+],
+[
+"Giuseppe Colombo",
+"Mariner",
+"supplies",
+"MARINER-31"
+],
+[
+"Mariner",
+"Moon",
+"discovered",
+"MARINER-31"
+],
+[
+"Mariner",
+"Lunar and planetary program",
+"is part of",
+"MARINER-32"
+],
+[
+"Mariner",
+"general relativity",
+"is part of",
+"MARINER-32"
+],
+[
+"Bruce C. Murray",
+"Mariner",
+"Team Leader, TV Cameras",
+"MARINER-10"
+],
+[
+"Herbert S. Bridge",
+"Mariner",
+"Team Leader, Plasma Detectors",
+"MARINER-10"
+],
+[
+"Stillman C. Chase",
+"Mariner",
+"Team Leader, Infrared Radiometer",
+"MARINER-10"
+],
+[
+"Norman F. Ness",
+"Mariner",
+"Team Leader, Magnetometers",
+"MARINER-10"
+],
+[
+"John F. Simpson",
+"Mariner",
+"Team Leader, Charged Particle Telescopes",
+"MARINER-10"
+],
+[
+"A. Lyle Broadfoot",
+"Mariner",
+"Team Leader, Ultraviolet Spectrometer",
+"MARINER-10"
+],
+[
+"H. Taylor Howard",
+"Mariner",
+"Team Leader, X–Band and S–Band Radio Science",
+"MARINER-10"
+],
+[
+"Mariner 10",
+"NASA",
+"is part of",
+"MARINER-1"
+],
+[
+"James Webb Space Telescope",
+"NASA",
+"is part of",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"NASA",
+"is part of",
+"MARINER-25"
+],
+[
+"Mariner Project",
+"NASA",
+"is part of",
+"MARINER-4"
+],
+[
+"Mariner Project",
+"NASA",
+"is part of",
+"MARINER-12"
+],
+[
+"NASA",
+"United States",
+"is part of",
+"MARINER-7"
+],
+[
+"NASA",
+"United States",
+"is part of",
+"PIONEER-34"
+],
+[
+"John F. Kennedy Space Center",
+"NASA",
+"is part of",
+"MARINER-12"
+],
+[
+"John F. Kennedy Space Center",
+"NASA",
+"is part of",
+"TIROS-9"
+],
+[
+"John F. Kennedy Space Center",
+"NASA",
+"is part of",
+"TIROS-12"
+],
+[
+"NASA",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"orbits",
+"OFO-1"
+],
+[
+"NASA",
+"Office of Advanced Research and Technology",
+"is part of",
+"OFO-3"
+],
+[
+"NASA",
+"Office of Advanced Research and Technology",
+"is part of",
+"OFO-7"
+],
+[
+"NASA",
+"Advanced Research and Technology",
+"is part of",
+"OFO-3"
+],
+[
+"NASA",
+"OFO",
+"built",
+"OFO-6"
+],
+[
+"NASA",
+"RM",
+"built",
+"OFO-6"
+],
+[
+"NASA Wallops Station",
+"NASA",
+"is part of",
+"OFO-6"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"NASA",
+"is part of",
+"OFO-6"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"NASA",
+"is part of",
+"PIONEER-4"
+],
+[
+"MSC",
+"NASA",
+"is part of",
+"OFO-6"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"NASA",
+"is part of",
+"OFO-6"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"NASA",
+"is part of",
+"SAS-7"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"NASA",
+"is part of",
+"SAS-19"
+],
+[
+"Langley Research Center, Hampton, Va.",
+"NASA",
+"is part of",
+"OFO-6"
+],
+[
+"NASA",
+"Langley Research Center, Hampton, Va.",
+"is part of",
+"OFO-29"
+],
+[
+"Langley Research Center, Hampton, Va.",
+"NASA",
+"is part of",
+"SAS-7"
+],
+[
+"Apollo",
+"NASA",
+"is part of",
+"OFO-16"
+],
+[
+"Apollo",
+"NASA",
+"is part of",
+"OFO-16"
+],
+[
+"STADAN stations",
+"NASA",
+"is part of",
+"OFO-22"
+],
+[
+"NASA",
+"Pioneer 8",
+"is part of",
+"OFO-26"
+],
+[
+"Pioneer 8",
+"NASA",
+"is part of",
+"OFO-26"
+],
+[
+"NASA",
+"Pioneer 9",
+"is part of",
+"OFO-26"
+],
+[
+"Pioneer 9",
+"NASA",
+"is part of",
+"OFO-26"
+],
+[
+"NASA",
+"OFO mission",
+"launches",
+"OFO-29"
+],
+[
+"NASA",
+"Dragon",
+"launches",
+"OFO-30"
+],
+[
+"NASA",
+"Dragon",
+"launches",
+"SAS-17"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-1"
+],
+[
+"NASA",
+"Pioneer",
+"manages",
+"PIONEER-1"
+],
+[
+"Pioneer",
+"NASA",
+"is part of",
+"PIONEER-2"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-9"
+],
+[
+"NASA",
+"Pioneer",
+"manages",
+"PIONEER-9"
+],
+[
+"Pioneer",
+"NASA",
+"is part of",
+"PIONEER-10"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-15"
+],
+[
+"Pioneer",
+"NASA",
+"is part of",
+"PIONEER-24"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-30"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-31"
+],
+[
+"Pioneer",
+"NASA",
+"is part of",
+"PIONEER-32"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-49"
+],
+[
+"NASA",
+"Pioneer",
+"manages",
+"PIONEER-49"
+],
+[
+"Pioneer",
+"NASA",
+"built",
+"PIONEER-61"
+],
+[
+"Nicholas Panagakos",
+"NASA",
+"is part of",
+"PIONEER-4"
+],
+[
+"NASA",
+"Pioneer 11",
+"launches",
+"PIONEER-4"
+],
+[
+"Pioneer 11",
+"NASA",
+"is part of",
+"PIONEER-4"
+],
+[
+"Pioneer 11",
+"NASA",
+"built",
+"PIONEER-7"
+],
+[
+"Pioneer 11",
+"NASA",
+"launches",
+"PIONEER-28"
+],
+[
+"Pioneer 10",
+"NASA",
+"is part of",
+"PIONEER-12"
+],
+[
+"Pioneer 10",
+"NASA",
+"launches",
+"PIONEER-28"
+],
+[
+"Pioneer Saturn",
+"NASA",
+"is part of",
+"PIONEER-12"
+],
+[
+"Pioneer Saturn",
+"NASA",
+"is part of",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"NASA",
+"is part of",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"NASA",
+"built",
+"PIONEER-28"
+],
+[
+"Pioneer Saturn",
+"NASA",
+"is part of",
+"PIONEER-66"
+],
+[
+"Voyager",
+"NASA",
+"launches",
+"PIONEER-28"
+],
+[
+"Goldstone Dry Lake",
+"NASA",
+"is part of",
+"PIONEER-30"
+],
+[
+"NASA",
+"SpaceX",
+"launches",
+"PIONEER-34"
+],
+[
+"David Morrison",
+"NASA",
+"works at",
+"PIONEER-47"
+],
+[
+"Galileo",
+"NASA",
+"is part of",
+"PIONEER-58"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"NASA",
+"is part of",
+"PIONEER-62"
+],
+[
+"X-ray Explorer",
+"NASA",
+"is part of",
+"SAS-4"
+],
+[
+"NASA",
+"X-ray Explorer",
+"launches",
+"SAS-5"
+],
+[
+"NASA",
+"San Marco-I satellite",
+"launches",
+"SAS-5"
+],
+[
+"NASA",
+"San Marco II satellite",
+"launches",
+"SAS-5"
+],
+[
+"NASA",
+"Small Astronomy Satellite program",
+"is part of",
+"SAS-6"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"NASA",
+"is part of",
+"SAS-7"
+],
+[
+"Scout Launch Vehicle",
+"NASA",
+"is part of",
+"SAS-7"
+],
+[
+"NASA",
+"Scout Launch Vehicle",
+"built",
+"SAS-26"
+],
+[
+"Ling-Temco-Vought, Aerospace Corp.",
+"NASA",
+"is part of",
+"SAS-7"
+],
+[
+"Small Astronomy Satellite-A",
+"NASA",
+"is part of",
+"SAS-8"
+],
+[
+"Scout",
+"NASA",
+"is part of",
+"SAS-15"
+],
+[
+"NASA",
+"Scout",
+"launches",
+"SAS-16"
+],
+[
+"NASA",
+"San Marco II",
+"launches",
+"SAS-16"
+],
+[
+"NASA",
+"Europa Clipper",
+"launches",
+"SAS-17"
+],
+[
+"NASA",
+"Psyche",
+"launches",
+"SAS-17"
+],
+[
+"NASA",
+"Orion",
+"launches",
+"SAS-17"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"NASA",
+"is part of",
+"SAS-18"
+],
+[
+"International Tracking Stations",
+"NASA",
+"is part of",
+"SAS-19"
+],
+[
+"NASA",
+"Scout vehicle",
+"built",
+"SAS-26"
+],
+[
+"NASA",
+"Scout vehicle",
+"launches",
+"SAS-26"
+],
+[
+"TIROS-M",
+"NASA",
+"is part of",
+"TIROS-1"
+],
+[
+"NASA",
+"TIROS-M",
+"launches",
+"TIROS-7"
+],
+[
+"Delta Launch Vehicle",
+"NASA",
+"is part of",
+"TIROS-1"
+],
+[
+"Delta Launch Vehicle",
+"NASA",
+"is part of",
+"TIROS-24"
+],
+[
+"NASA",
+"Commerce Department",
+"is part of",
+"TIROS-7"
+],
+[
+"NASA",
+"OSCAR-A",
+"works on",
+"TIROS-10"
+],
+[
+"NASA",
+"RCA Corporation",
+"is part of",
+"TIROS-12"
+],
+[
+"NASA",
+"McDonnell Douglas Corp.",
+"manages",
+"TIROS-12"
+],
+[
+"McDonnell Douglas Corp.",
+"NASA",
+"is part of",
+"TIROS-24"
+],
+[
+"Office of Space Science and Applications",
+"NASA",
+"is part of",
+"TIROS-12"
+],
+[
+"TIROS I",
+"NASA",
+"is part of",
+"TIROS-14"
+],
+[
+"Apollo 11",
+"NASA",
+"is part of",
+"TIROS-21"
+],
+[
+"Neil Armstrong",
+"NASA",
+"works at",
+"TIROS-21"
+],
+[
+"Buzz Aldrin",
+"NASA",
+"works at",
+"TIROS-21"
+],
+[
+"Venus",
+"Solar System",
+"is part of",
+"MARINER-1"
+],
+[
+"Venus",
+"Solar System",
+"is part of",
+"MARINER-6"
+],
+[
+"Venus",
+"Solar System",
+"is part of",
+"MARINER-15"
+],
+[
+"Venus",
+"Solar System",
+"is part of",
+"MARINER-30"
+],
+[
+"Mariner 10",
+"Venus",
+"orbits",
+"MARINER-1"
+],
+[
+"Venus",
+"Earth",
+"is part of",
+"MARINER-5"
+],
+[
+"Venus",
+"Earth",
+"orbits",
+"MARINER-19"
+],
+[
+"Venus",
+"Earth",
+"orbits",
+"MARINER-19"
+],
+[
+"Venus",
+"Earth",
+"orbits",
+"MARINER-19"
+],
+[
+"Mariner 4",
+"Venus",
+"is part of",
+"MARINER-9"
+],
+[
+"Venus",
+"Mercury",
+"is part of",
+"MARINER-14"
+],
+[
+"Venus",
+"Mariner 2",
+"built",
+"MARINER-19"
+],
+[
+"Venus",
+"planet",
+"is part of",
+"MARINER-21"
+],
+[
+"Mercury",
+"Solar System",
+"is part of",
+"MARINER-1"
+],
+[
+"Mercury",
+"Solar System",
+"is part of",
+"MARINER-6"
+],
+[
+"Mercury",
+"Solar System",
+"is part of",
+"MARINER-28"
+],
+[
+"Mercury",
+"Solar System",
+"is part of",
+"MARINER-30"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"MARINER-6"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"MARINER-13"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"MARINER-15"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"PIONEER-5"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"PIONEER-23"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"PIONEER-24"
+],
+[
+"Earth",
+"Solar System",
+"is part of",
+"PIONEER-43"
+],
+[
+"Moon",
+"Solar System",
+"is part of",
+"MARINER-6"
+],
+[
+"Mars",
+"Solar System",
+"is part of",
+"MARINER-15"
+],
+[
+"Sun",
+"Solar System",
+"is part of",
+"MARINER-15"
+],
+[
+"Sun",
+"Solar System",
+"is part of",
+"MARINER-30"
+],
+[
+"Sun",
+"Solar System",
+"is part of",
+"PIONEER-5"
+],
+[
+"Jupiter",
+"Solar System",
+"is part of",
+"PIONEER-5"
+],
+[
+"Jupiter",
+"Solar System",
+"is part of",
+"PIONEER-6"
+],
+[
+"Jupiter",
+"Solar System",
+"is part of",
+"PIONEER-23"
+],
+[
+"Jupiter",
+"Solar System",
+"is part of",
+"PIONEER-42"
+],
+[
+"Jupiter",
+"Solar System",
+"is part of",
+"PIONEER-43"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-5"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-6"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-9"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-24"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-26"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-40"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-43"
+],
+[
+"Saturn",
+"Solar System",
+"is part of",
+"PIONEER-50"
+],
+[
+"Titan",
+"Solar System",
+"is part of",
+"PIONEER-10"
+],
+[
+"Titan",
+"Solar System",
+"is part of",
+"PIONEER-23"
+],
+[
+"heliosphere",
+"Solar System",
+"is part of",
+"PIONEER-29"
+],
+[
+"Mariner 10",
+"Mercury",
+"orbits",
+"MARINER-1"
+],
+[
+"Mercury",
+"Earth",
+"is part of",
+"MARINER-5"
+],
+[
+"Mercury",
+"Mariner Venus/Mercury",
+"is part of",
+"MARINER-8"
+],
+[
+"Mariner 5",
+"Mercury",
+"is part of",
+"MARINER-23"
+],
+[
+"Venera 7",
+"Mercury",
+"is part of",
+"MARINER-23"
+],
+[
+"Carl Sagan",
+"Mercury",
+"is part of",
+"MARINER-23"
+],
+[
+"Mercury",
+"Magnetometer and charged-particle telescope",
+"is part of",
+"MARINER-27"
+],
+[
+"Mercury",
+"Moon",
+"is part of",
+"MARINER-28"
+],
+[
+"Mercury",
+"Mariner mission",
+"is part of",
+"MARINER-29"
+],
+[
+"Apollo",
+"Mercury",
+"launches",
+"OFO-11"
+],
+[
+"Mariner 10",
+"Atlas-Centaur",
+"launches",
+"MARINER-1"
+],
+[
+"Mariner 10",
+"Atlas-Centaur",
+"launches",
+"MARINER-1"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-1"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-2"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-9"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-15"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-30"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-31"
+],
+[
+"Pioneer",
+"Atlas-Centaur",
+"launches",
+"PIONEER-49"
+],
+[
+"Atlas-Centaur",
+"Pioneer",
+"launches",
+"PIONEER-49"
+],
+[
+"Pioneer 11",
+"Atlas-Centaur",
+"launches",
+"PIONEER-7"
+],
+[
+"Voyager 1",
+"Atlas-Centaur",
+"launches",
+"PIONEER-22"
+],
+[
+"Mariner Spacecraft",
+"Launch Vehicle",
+"built",
+"MARINER-2"
+],
+[
+"Launch Vehicle",
+"Mariner Spacecraft",
+"launches",
+"MARINER-2"
+],
+[
+"Mariner Spacecraft",
+"NASA JPL",
+"built",
+"MARINER-2"
+],
+[
+"Mariner Spacecraft",
+"IBM Composer",
+"built",
+"MARINER-2"
+],
+[
+"Mariner Spacecraft",
+"Atlas/Centaur rocket system",
+"is part of",
+"MARINER-8"
+],
+[
+"Mariner Spacecraft",
+"Mariner Project",
+"is part of",
+"MARINER-12"
+],
+[
+"Mission Operations",
+"Mariner Spacecraft",
+"manages",
+"MARINER-12"
+],
+[
+"Fourth Stage",
+"Launch Vehicle",
+"is part of",
+"OFO-24"
+],
+[
+"Radiation Package",
+"Launch Vehicle",
+"is part of",
+"OFO-24"
+],
+[
+"Meteoroid Detector",
+"Launch Vehicle",
+"is part of",
+"OFO-24"
+],
+[
+"Solar Cell Array",
+"Launch Vehicle",
+"is part of",
+"OFO-24"
+],
+[
+"McDonnell Douglas Corp.",
+"Launch Vehicle",
+"built",
+"TIROS-12"
+],
+[
+"NASA JPL",
+"Mariner Venus/Mercury Project Office",
+"works on",
+"MARINER-2"
+],
+[
+"National Aeronautics and Space Administration",
+"NASA JPL",
+"supplies",
+"MARINER-2"
+],
+[
+"NASA Deep Space Network",
+"NASA JPL",
+"is part of",
+"MARINER-4"
+],
+[
+"NASA JPL",
+"NASA Deep Space Network",
+"manages",
+"MARINER-11"
+],
+[
+"NASA Deep Space Network",
+"NASA JPL",
+"is part of",
+"MARINER-12"
+],
+[
+"NASA JPL",
+"Ground Communications System",
+"manages",
+"MARINER-12"
+],
+[
+"NASA JPL",
+"Deep Space Tracking Station",
+"built",
+"MARINER-21"
+],
+[
+"Richard Goldstein",
+"NASA JPL",
+"is part of",
+"MARINER-21"
+],
+[
+"NASA JPL",
+"Pioneer Control",
+"is part of",
+"PIONEER-62"
+],
+[
+"Bruce C. Murray",
+"NASA JPL",
+"works at",
+"PIONEER-77"
+],
+[
+"W. P. Spaulding Tracking and Data Systems Manager",
+"NASA JPL",
+"works at",
+"PIONEER-77"
+],
+[
+"Richard Miller",
+"NASA JPL",
+"works at",
+"PIONEER-77"
+],
+[
+"Robert Ryan Pioneer Project Support Team Manager",
+"NASA JPL",
+"works at",
+"PIONEER-77"
+],
+[
+"William E. Kirhofer",
+"NASA JPL",
+"works at",
+"PIONEER-77"
+],
+[
+"Mariner Venus/Mercury Project Office",
+"National Aeronautics and Space Administration",
+"supplies",
+"MARINER-2"
+],
+[
+"James Webb Space Telescope",
+"National Aeronautics and Space Administration",
+"is part of",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"National Aeronautics and Space Administration",
+"is part of",
+"MARINER-25"
+],
+[
+"OFO",
+"National Aeronautics and Space Administration",
+"is part of",
+"OFO-2"
+],
+[
+"RM",
+"National Aeronautics and Space Administration",
+"is part of",
+"OFO-2"
+],
+[
+"National Aeronautics and Space Administration",
+"Explorer series",
+"manages",
+"SAS-2"
+],
+[
+"National Aeronautics and Space Administration",
+"SAS-A",
+"manages",
+"SAS-2"
+],
+[
+"National Aeronautics and Space Administration",
+"Small Astronomy Satellite-A",
+"launches",
+"SAS-25"
+],
+[
+"National Aeronautics and Space Administration",
+"TIROS-M",
+"built",
+"TIROS-2"
+],
+[
+"IBM Composer",
+"Louise Beard",
+"built",
+"MARINER-2"
+],
+[
+"James Webb Space Telescope",
+"Ariane 5",
+"launches",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"Ariane 5",
+"launches",
+"MARINER-25"
+],
+[
+"James Webb Space Telescope",
+"Sun",
+"orbits",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"Sun",
+"orbits",
+"MARINER-25"
+],
+[
+"James Webb Space Telescope",
+"European Space Agency",
+"is part of",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"European Space Agency",
+"is part of",
+"MARINER-25"
+],
+[
+"James Webb Space Telescope",
+"Canadian Space Agency",
+"is part of",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"Canadian Space Agency",
+"is part of",
+"MARINER-25"
+],
+[
+"James Webb Space Telescope",
+"Earth",
+"orbits",
+"MARINER-3"
+],
+[
+"James Webb Space Telescope",
+"Earth",
+"orbits",
+"MARINER-25"
+],
+[
+"James Webb Space Telescope",
+"Moon",
+"orbits",
+"MARINER-3"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"MARINER-13"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"MARINER-13"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"PIONEER-6"
+],
+[
+"Sun",
+"Earth",
+"orbits",
+"PIONEER-6"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"PIONEER-8"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"PIONEER-23"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"PIONEER-29"
+],
+[
+"Earth",
+"Sun",
+"orbits",
+"PIONEER-68"
+],
+[
+"Comet Kohoutek",
+"Sun",
+"orbits",
+"MARINER-17"
+],
+[
+"Comet Kohoutek",
+"Sun",
+"orbits",
+"MARINER-17"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-1"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-6"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-7"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-8"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-9"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-13"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-25"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-27"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-43"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-49"
+],
+[
+"Saturn",
+"Sun",
+"orbits",
+"PIONEER-50"
+],
+[
+"Jupiter",
+"Sun",
+"orbits",
+"PIONEER-7"
+],
+[
+"Jupiter",
+"Sun",
+"orbits",
+"PIONEER-8"
+],
+[
+"Jupiter",
+"Sun",
+"orbits",
+"PIONEER-23"
+],
+[
+"Jupiter",
+"Sun",
+"orbits",
+"PIONEER-25"
+],
+[
+"Pioneer",
+"Sun",
+"is part of",
+"PIONEER-8"
+],
+[
+"Pioneer",
+"Sun",
+"orbits",
+"PIONEER-13"
+],
+[
+"Pioneer 10",
+"Sun",
+"orbits",
+"PIONEER-12"
+],
+[
+"Pioneer Saturn",
+"Sun",
+"orbits",
+"PIONEER-12"
+],
+[
+"Pioneer 11",
+"Sun",
+"is part of",
+"PIONEER-67"
+],
+[
+"Moon",
+"Earth",
+"is part of",
+"MARINER-5"
+],
+[
+"Earth",
+"Moon",
+"is part of",
+"MARINER-14"
+],
+[
+"Moon",
+"Earth",
+"is part of",
+"MARINER-31"
+],
+[
+"Moon",
+"Earth",
+"orbits",
+"SAS-1"
+],
+[
+"Apollo 11",
+"Earth",
+"orbits",
+"MARINER-7"
+],
+[
+"Earth",
+"Milky Way Galaxy",
+"is part of",
+"MARINER-13"
+],
+[
+"Earth",
+"Milky Way Galaxy",
+"is part of",
+"PIONEER-23"
+],
+[
+"Earth",
+"Milky Way Galaxy",
+"is part of",
+"PIONEER-43"
+],
+[
+"Earth",
+"Local Group",
+"is part of",
+"MARINER-13"
+],
+[
+"Earth",
+"Virgo Supercluster",
+"is part of",
+"MARINER-13"
+],
+[
+"Earth",
+"Laniakea Supercluster",
+"is part of",
+"MARINER-13"
+],
+[
+"Mariner Venus/Mercury",
+"Earth",
+"launches",
+"MARINER-17"
+],
+[
+"Mariner Venus/Mercury",
+"Earth",
+"orbits",
+"MARINER-17"
+],
+[
+"Mariner Venus/Mercury 1973",
+"Earth",
+"is part of",
+"MARINER-32"
+],
+[
+"Dragon",
+"Earth",
+"orbits",
+"OFO-30"
+],
+[
+"Pioneer",
+"Earth",
+"is part of",
+"PIONEER-8"
+],
+[
+"Pioneer",
+"Earth",
+"is part of",
+"PIONEER-13"
+],
+[
+"Pioneer 10",
+"Earth",
+"launches",
+"PIONEER-25"
+],
+[
+"Pioneer 11",
+"Earth",
+"launches",
+"PIONEER-25"
+],
+[
+"Pioneer 11",
+"Earth",
+"is part of",
+"PIONEER-67"
+],
+[
+"Spain",
+"Earth",
+"is part of",
+"PIONEER-30"
+],
+[
+"Australia",
+"Earth",
+"is part of",
+"PIONEER-30"
+],
+[
+"Earth",
+"Jupiter",
+"built",
+"PIONEER-43"
+],
+[
+"telemetry",
+"Earth",
+"supplies",
+"PIONEER-59"
+],
+[
+"X-ray Explorer",
+"Earth",
+"orbits",
+"SAS-5"
+],
+[
+"South Atlantic area",
+"Earth",
+"is part of",
+"SAS-6"
+],
+[
+"Four solar paddles",
+"Earth",
+"orbits",
+"SAS-12"
+],
+[
+"SAS-A",
+"Earth",
+"orbits",
+"SAS-18"
+],
+[
+"Australis OSCAR-A",
+"Earth",
+"orbits",
+"TIROS-3"
+],
+[
+"Environmental Survey Satellites",
+"Earth",
+"orbits",
+"TIROS-3"
+],
+[
+"Environmental Survey Satellites",
+"Earth",
+"orbits",
+"TIROS-3"
+],
+[
+"Nimbus",
+"Earth",
+"orbits",
+"TIROS-4"
+],
+[
+"TIROS I",
+"Earth",
+"orbits",
+"TIROS-8"
+],
+[
+"ESSA 1",
+"Earth",
+"orbits",
+"TIROS-8"
+],
+[
+"OSCAR-5",
+"Earth",
+"orbits",
+"TIROS-10"
+],
+[
+"ITOS",
+"Earth",
+"orbits",
+"TIROS-18"
+],
+[
+"APT",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"Scanning Radiometer",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"Nimbus III",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"ESSA AVCS spacecraft",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"TIROS-M",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"ITOS series",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"Solar Proton Monitor",
+"Earth",
+"orbits",
+"TIROS-23"
+],
+[
+"Apollo 11",
+"Moon",
+"orbits",
+"MARINER-7"
+],
+[
+"Moon",
+"planet",
+"is part of",
+"MARINER-21"
+],
+[
+"Apollo",
+"Moon",
+"orbits",
+"OFO-16"
+],
+[
+"Apollo",
+"Moon",
+"orbits",
+"OFO-16"
+],
+[
+"Apollo 15",
+"Moon",
+"orbits",
+"OFO-17"
+],
+[
+"Tethys",
+"Moon",
+"is part of",
+"PIONEER-45"
+],
+[
+"SAS-A",
+"Moon",
+"orbits",
+"SAS-1"
+],
+[
+"Mariner Venus/Mercury",
+"Mariner Project",
+"is part of",
+"MARINER-8"
+],
+[
+"Deep Space Network stations",
+"Mariner Project",
+"is part of",
+"MARINER-8"
+],
+[
+"Mariner Venus/Mercury 1973",
+"Mariner Project",
+"is part of",
+"MARINER-12"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"Caltech",
+"is part of",
+"MARINER-4"
+],
+[
+"Space Flight Operations Facility",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"is part of",
+"MARINER-4"
+],
+[
+"Pioneer",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"built",
+"PIONEER-52"
+],
+[
+"Pioneer",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"is part of",
+"PIONEER-60"
+],
+[
+"Flux-Gate Magnetometer",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"is part of",
+"PIONEER-52"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"University of Southern California, Los Angeles",
+"is part of",
+"PIONEER-57"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"University of Arizona, Tucson",
+"is part of",
+"PIONEER-57"
+],
+[
+"Occultation Experiment",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"is part of",
+"PIONEER-60"
+],
+[
+"Pasadena",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"is part of",
+"PIONEER-62"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"NASA Deep Space Network",
+"manages",
+"PIONEER-63"
+],
+[
+"Ralph E. Miller",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"is part of",
+"PIONEER-66"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"California Institute of Technology, Pasadena",
+"is part of",
+"PIONEER-66"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"California Institute of Technology, Pasadena",
+"is part of",
+"PIONEER-71"
+],
+[
+"Edward J. Smith",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"Edward J. Smith",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"Arvydas J. Kliore",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"built",
+"PIONEER-75"
+],
+[
+"Arvydas J. Kliore",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Gunnar Lindal",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"built",
+"PIONEER-75"
+],
+[
+"Gunnar Lindal",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Dan L. Cain",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"built",
+"PIONEER-75"
+],
+[
+"Dan L. Cain",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Boris L. Seidel",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"built",
+"PIONEER-75"
+],
+[
+"Boris L. Seidel",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"Department of Energy",
+"is part of",
+"PIONEER-77"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"Helium Vector Magnetometer",
+"supplies",
+"PIONEER-78"
+],
+[
+"John D. Anderson",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-73"
+],
+[
+"George W. Null",
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"works at",
+"PIONEER-73"
+],
+[
+"Jet Propulsion Laboratory, Pasadena, Calif.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Bruce C. Murray",
+"Caltech",
+"works at",
+"MARINER-10"
+],
+[
+"Atlas/Centaur rocket system",
+"General Dynamics Convair Division",
+"is part of",
+"MARINER-4"
+],
+[
+"John F. Kennedy Space Center",
+"Atlas/Centaur rocket system",
+"is part of",
+"MARINER-8"
+],
+[
+"Surveyor Landers",
+"Atlas/Centaur rocket system",
+"is part of",
+"MARINER-8"
+],
+[
+"General Dynamics/Convair Astronautics",
+"Atlas/Centaur rocket system",
+"built",
+"MARINER-8"
+],
+[
+"Mariner Venus/Mercury 1973",
+"Atlas/Centaur rocket system",
+"launches",
+"MARINER-30"
+],
+[
+"Bendix Field Engineering Corp.",
+"General Dynamics Convair Division",
+"is part of",
+"PIONEER-79"
+],
+[
+"Rockwell International Rocketdyne Division",
+"General Dynamics Convair Division",
+"is part of",
+"PIONEER-79"
+],
+[
+"Xerox Data Systems",
+"General Dynamics Convair Division",
+"supplies",
+"PIONEER-79"
+],
+[
+"General Dynamics Convair Division",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"John F. Kennedy Space Center",
+"Mariner Venus/Mercury 1973",
+"launches",
+"MARINER-4"
+],
+[
+"John F. Kennedy Space Center",
+"United States",
+"is part of",
+"SAS-6"
+],
+[
+"John F. Kennedy Space Center",
+"Delta Launch Vehicle",
+"manages",
+"TIROS-24"
+],
+[
+"John F. Kennedy Space Center",
+"Delta Launch Vehicle",
+"launches",
+"TIROS-27"
+],
+[
+"Kurt H. Debus",
+"John F. Kennedy Space Center",
+"works at",
+"TIROS-27"
+],
+[
+"Robert H. Gray",
+"John F. Kennedy Space Center",
+"works at",
+"TIROS-27"
+],
+[
+"W. C. Thacker",
+"John F. Kennedy Space Center",
+"works at",
+"TIROS-27"
+],
+[
+"Henry R. Van Goey",
+"John F. Kennedy Space Center",
+"works at",
+"TIROS-27"
+],
+[
+"Boeing Company",
+"Mariner Venus/Mercury 1973",
+"built",
+"MARINER-4"
+],
+[
+"Kohoutek's Comet",
+"Mariner Venus/Mercury 1973",
+"is part of",
+"MARINER-4"
+],
+[
+"Mariner Venus/Mercury 1973",
+"science",
+"is part of",
+"MARINER-32"
+],
+[
+"Goldstone Dry Lake",
+"NASA Deep Space Network",
+"is part of",
+"MARINER-11"
+],
+[
+"Goldstone Dry Lake",
+"NASA Deep Space Network",
+"is part of",
+"PIONEER-15"
+],
+[
+"Goldstone Dry Lake",
+"NASA Deep Space Network",
+"is part of",
+"PIONEER-62"
+],
+[
+"Woomera",
+"NASA Deep Space Network",
+"is part of",
+"MARINER-11"
+],
+[
+"Tidbinbilla complex",
+"NASA Deep Space Network",
+"is part of",
+"MARINER-11"
+],
+[
+"Spain",
+"NASA Deep Space Network",
+"is part of",
+"MARINER-11"
+],
+[
+"Pioneer",
+"NASA Deep Space Network",
+"launches",
+"PIONEER-61"
+],
+[
+"Pioneer",
+"NASA Deep Space Network",
+"is part of",
+"PIONEER-62"
+],
+[
+"Madrid facilities",
+"NASA Deep Space Network",
+"is part of",
+"PIONEER-62"
+],
+[
+"Canberra",
+"NASA Deep Space Network",
+"is part of",
+"PIONEER-62"
+],
+[
+"NASA Headquarters",
+"NASA Deep Space Network",
+"manages",
+"PIONEER-63"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"NASA Deep Space Network",
+"manages",
+"PIONEER-63"
+],
+[
+"Arvydas J. Kliore",
+"NASA Deep Space Network",
+"built",
+"PIONEER-75"
+],
+[
+"Mariner Jupiter/Saturn 1977",
+"Grand Tour",
+"is part of",
+"MARINER-5"
+],
+[
+"Mariner Jupiter/Saturn 1977",
+"Interplanetary Monitoring Platform",
+"is part of",
+"MARINER-5"
+],
+[
+"Pioneer Jupiter",
+"Grand Tour",
+"is part of",
+"MARINER-5"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-1"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-2"
+],
+[
+"Pioneer",
+"Saturn",
+"is part of",
+"PIONEER-8"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-9"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-10"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-15"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-30"
+],
+[
+"Pioneer",
+"Saturn",
+"is part of",
+"PIONEER-33"
+],
+[
+"Pioneer",
+"Saturn",
+"is part of",
+"PIONEER-48"
+],
+[
+"Pioneer",
+"Saturn",
+"launches",
+"PIONEER-49"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-51"
+],
+[
+"Pioneer",
+"Saturn",
+"launches",
+"PIONEER-52"
+],
+[
+"Pioneer",
+"Saturn",
+"orbits",
+"PIONEER-60"
+],
+[
+"Pioneer",
+"Saturn",
+"built",
+"PIONEER-69"
+],
+[
+"Pioneer",
+"Saturn",
+"built",
+"PIONEER-69"
+],
+[
+"Pioneer",
+"Titan",
+"discovered",
+"PIONEER-1"
+],
+[
+"Pioneer",
+"Titan",
+"is part of",
+"PIONEER-33"
+],
+[
+"Pioneer",
+"Enceladus",
+"discovered",
+"PIONEER-1"
+],
+[
+"Pioneer",
+"Enceladus",
+"is part of",
+"PIONEER-33"
+],
+[
+"Encounter Profile",
+"Pioneer",
+"is part of",
+"PIONEER-2"
+],
+[
+"Magnetic Fields",
+"Pioneer",
+"is part of",
+"PIONEER-2"
+],
+[
+"Interplanetary Solar Wind",
+"Pioneer",
+"is part of",
+"PIONEER-2"
+],
+[
+"Pioneer",
+"Voyager 1",
+"built",
+"PIONEER-5"
+],
+[
+"Pioneer",
+"Voyager 2",
+"built",
+"PIONEER-5"
+],
+[
+"Pioneer",
+"Jupiter",
+"is part of",
+"PIONEER-8"
+],
+[
+"Pioneer",
+"Jupiter",
+"is part of",
+"PIONEER-48"
+],
+[
+"Pioneer",
+"Ames Research Center, Mountain View, Calif.",
+"manages",
+"PIONEER-10"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"Pioneer",
+"manages",
+"PIONEER-10"
+],
+[
+"Pioneer",
+"Voyager",
+"is part of",
+"PIONEER-13"
+],
+[
+"Voyager",
+"Pioneer",
+"is part of",
+"PIONEER-48"
+],
+[
+"Voyager",
+"Pioneer",
+"built",
+"PIONEER-51"
+],
+[
+"Pioneer",
+"Pioneer 11",
+"built",
+"PIONEER-17"
+],
+[
+"Pioneer",
+"Pioneer 11",
+"built",
+"PIONEER-19"
+],
+[
+"Imaging Photopolarimeter",
+"Pioneer",
+"is part of",
+"PIONEER-24"
+],
+[
+"Photopolarimeter",
+"Pioneer",
+"is part of",
+"PIONEER-30"
+],
+[
+"Pioneer",
+"ultraviolet observations",
+"supplies",
+"PIONEER-31"
+],
+[
+"Pioneer",
+"infrared imaging",
+"supplies",
+"PIONEER-31"
+],
+[
+"Pioneer",
+"Pioneer program",
+"is part of",
+"PIONEER-32"
+],
+[
+"Pioneer",
+"Rhea",
+"is part of",
+"PIONEER-33"
+],
+[
+"Pioneer",
+"Saturn Science",
+"is part of",
+"PIONEER-48"
+],
+[
+"Cosmic Ray Telescope",
+"Pioneer",
+"is part of",
+"PIONEER-55"
+],
+[
+"Geiger Tube Telescopes",
+"Pioneer",
+"is part of",
+"PIONEER-55"
+],
+[
+"Pioneer",
+"California Institute of Technology, Pasadena",
+"is part of",
+"PIONEER-60"
+],
+[
+"Pioneer Mission Operations Center",
+"Pioneer",
+"manages",
+"PIONEER-61"
+],
+[
+"Science Analysis Team",
+"Pioneer",
+"discovered",
+"PIONEER-61"
+],
+[
+"Navigation and Maneuvers Team",
+"Pioneer",
+"discovered",
+"PIONEER-61"
+],
+[
+"Pioneer",
+"instruments",
+"supplies",
+"PIONEER-68"
+],
+[
+"Pioneer 10",
+"Pioneer",
+"is part of",
+"PIONEER-68"
+],
+[
+"Pioneer Saturn",
+"United States",
+"is part of",
+"PIONEER-66"
+],
+[
+"Apollo 11",
+"United States",
+"is part of",
+"TIROS-21"
+],
+[
+"Apollo 11",
+"Saturn V",
+"launches",
+"MARINER-7"
+],
+[
+"Apollo 11",
+"Saturn V",
+"launches",
+"TIROS-21"
+],
+[
+"Neil Armstrong",
+"Apollo 11",
+"is part of",
+"MARINER-7"
+],
+[
+"Buzz Aldrin",
+"Apollo 11",
+"is part of",
+"MARINER-7"
+],
+[
+"Michael Collins",
+"Apollo 11",
+"is part of",
+"MARINER-7"
+],
+[
+"Apollo 11",
+"Apollo program",
+"is part of",
+"TIROS-21"
+],
+[
+"Apollo",
+"Saturn V",
+"launches",
+"OFO-16"
+],
+[
+"Saturn V",
+"Apollo",
+"launches",
+"OFO-16"
+],
+[
+"Saturn V",
+"Apollo",
+"launches",
+"OFO-16"
+],
+[
+"Castor I",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Castor II",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Thiokol Chemical Co.",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"McDonnell Douglas Corp.",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Aerojet General Corp.",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Minneapolis--Honeywell, Inc.",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Texas Instruments",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Electro-solids Corp.",
+"Saturn V",
+"is part of",
+"TIROS-25"
+],
+[
+"Neil Armstrong",
+"Columbia University",
+"works at",
+"TIROS-21"
+],
+[
+"Buzz Aldrin",
+"Columbia University",
+"works at",
+"TIROS-21"
+],
+[
+"Mariner Venus/Mercury",
+"Mariner 9",
+"is part of",
+"MARINER-17"
+],
+[
+"Mariner Venus/Mercury",
+"Mariner Program",
+"is part of",
+"MARINER-30"
+],
+[
+"Libertor bombers",
+"General Dynamics/Convair Astronautics",
+"is part of",
+"MARINER-8"
+],
+[
+"Orroral",
+"Australia",
+"is part of",
+"OFO-28"
+],
+[
+"Australia",
+"Oceania",
+"is part of",
+"PIONEER-15"
+],
+[
+"Spain",
+"Europe",
+"is part of",
+"PIONEER-15"
+],
+[
+"Mariner 2",
+"Mariner Program",
+"is part of",
+"MARINER-10"
+],
+[
+"Mariner 5",
+"Mariner Program",
+"is part of",
+"MARINER-10"
+],
+[
+"Mariner 2",
+"Atlas-Agena D",
+"launches",
+"MARINER-19"
+],
+[
+"Mariner 2",
+"Atlas-Agena D",
+"launches",
+"MARINER-19"
+],
+[
+"Mariner 2",
+"Atlas-Agena D",
+"launches",
+"MARINER-19"
+],
+[
+"Mariner 2",
+"Atlas-Agena D",
+"launches",
+"MARINER-19"
+],
+[
+"Venera 7",
+"Mariner 5",
+"is part of",
+"MARINER-23"
+],
+[
+"Mariner 5",
+"Carl Sagan",
+"is part of",
+"MARINER-23"
+],
+[
+"Bruce C. Murray",
+"TV Cameras",
+"leads",
+"MARINER-10"
+],
+[
+"Bruce C. Murray",
+"W. P. Spaulding Tracking and Data Systems Manager",
+"supplies",
+"PIONEER-77"
+],
+[
+"Bruce C. Murray",
+"Pioneer Saturn",
+"Director",
+"PIONEER-77"
+],
+[
+"Herbert S. Bridge",
+"Plasma Detectors",
+"leads",
+"MARINER-10"
+],
+[
+"Herbert S. Bridge",
+"MIT",
+"works at",
+"MARINER-10"
+],
+[
+"Stillman C. Chase",
+"Infrared Radiometer",
+"leads",
+"MARINER-10"
+],
+[
+"Stillman C. Chase",
+"Santa Barbara Research Center",
+"works at",
+"PIONEER-74"
+],
+[
+"Stillman C. Chase",
+"Santa Barbara Research Center",
+"works at",
+"MARINER-10"
+],
+[
+"Stillman C. Chase",
+"Santa Barbara Research Center",
+"works at",
+"PIONEER-73"
+],
+[
+"Stillman C. Chase",
+"Pioneer Saturn",
+"Co-Investigator, Infrared Radiometer",
+"PIONEER-73"
+],
+[
+"Pioneer 10",
+"Infrared Radiometer",
+"manages",
+"PIONEER-53"
+],
+[
+"Infrared Radiometer",
+"California Institute of Technology, Pasadena",
+"is part of",
+"PIONEER-60"
+],
+[
+"Infrared Radiometer",
+"Saturn",
+"orbits",
+"PIONEER-60"
+],
+[
+"Andrew Ingersoll",
+"Infrared Radiometer",
+"built",
+"PIONEER-74"
+],
+[
+"Norman F. Ness",
+"Magnetometers",
+"leads",
+"MARINER-10"
+],
+[
+"Norman F. Ness",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"PIONEER-71"
+],
+[
+"Norman F. Ness",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"MARINER-10"
+],
+[
+"Norman F. Ness",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"PIONEER-71"
+],
+[
+"Norman F. Ness",
+"Pioneer Saturn",
+"Co-Investigator, Flux-Gate Magnetometer",
+"PIONEER-71"
+],
+[
+"John F. Simpson",
+"Charged Particle Telescopes",
+"leads",
+"MARINER-10"
+],
+[
+"John F. Simpson",
+"Cosmic Ray Telescope",
+"built",
+"PIONEER-72"
+],
+[
+"John F. Simpson",
+"University of Chicago",
+"works at",
+"MARINER-10"
+],
+[
+"John F. Simpson",
+"University of Chicago",
+"works at",
+"PIONEER-71"
+],
+[
+"John F. Simpson",
+"Pioneer Saturn",
+"Principal Investigator, Charged Particle Instrument",
+"PIONEER-71"
+],
+[
+"Goldstone Dry Lake",
+"Deep Space Tracking Station",
+"is part of",
+"MARINER-21"
+],
+[
+"Jupiter",
+"Milky Way Galaxy",
+"is part of",
+"PIONEER-23"
+],
+[
+"Jupiter",
+"Milky Way Galaxy",
+"is part of",
+"PIONEER-43"
+],
+[
+"Saturn",
+"Milky Way Galaxy",
+"is part of",
+"PIONEER-43"
+],
+[
+"Vega",
+"angular references",
+"supplies",
+"MARINER-14"
+],
+[
+"Canopus",
+"angular references",
+"supplies",
+"MARINER-14"
+],
+[
+"plasma",
+"Solar wind",
+"is part of",
+"MARINER-15"
+],
+[
+"Halley's Comet",
+"comets",
+"is part of",
+"MARINER-17"
+],
+[
+"Halley's Comet",
+"comets",
+"is part of",
+"MARINER-17"
+],
+[
+"Skylab",
+"satellites",
+"is part of",
+"MARINER-17"
+],
+[
+"ESSA 1",
+"satellites",
+"launches",
+"TIROS-4"
+],
+[
+"JPL's Table Mountain Observatory",
+"US",
+"is part of",
+"MARINER-22"
+],
+[
+"Venera",
+"USSR",
+"is part of",
+"MARINER-22"
+],
+[
+"Venera",
+"spacecraft",
+"launches",
+"MARINER-22"
+],
+[
+"spacecraft",
+"detector packages",
+"is part of",
+"OFO-23"
+],
+[
+"Galileo",
+"spacecraft",
+"launches",
+"PIONEER-6"
+],
+[
+"plasma analyzer",
+"spacecraft",
+"is part of",
+"PIONEER-54"
+],
+[
+"Charged Particle Composition Instrument",
+"spacecraft",
+"is part of",
+"PIONEER-54"
+],
+[
+"spin axis",
+"spacecraft",
+"is part of",
+"PIONEER-59"
+],
+[
+"telescope",
+"spacecraft",
+"is part of",
+"PIONEER-59"
+],
+[
+"Louise Gray Young",
+"JPL's Table Mountain Observatory",
+"works at",
+"MARINER-22"
+],
+[
+"Venera 7",
+"landing capsule",
+"launches",
+"MARINER-22"
+],
+[
+"Venera 7",
+"Carl Sagan",
+"is part of",
+"MARINER-23"
+],
+[
+"Giuseppe Colombo",
+"Instituto de Meccanica Applicata alle Macchine",
+"works at",
+"MARINER-31"
+],
+[
+"Instituto de Meccanica Applicata alle Macchine",
+"Padua",
+"is part of",
+"MARINER-31"
+],
+[
+"METEOROID EXPERIMENT",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"is part of",
+"OFO-1"
+],
+[
+"RADIATION EXPERIMENT",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"is part of",
+"OFO-1"
+],
+[
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"ORBITING FROG OTOLITH SPACECRAFT",
+"orbits",
+"OFO-14"
+],
+[
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"ORBITING FROG OTOLITH SPACECRAFT",
+"is part of",
+"OFO-14"
+],
+[
+"FOEP SUPPORT TRUSS",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"is part of",
+"OFO-14"
+],
+[
+"VIBRATION ISOLATION MOUNT",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"is part of",
+"OFO-14"
+],
+[
+"THERMAL SHROUD",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"is part of",
+"OFO-14"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"built",
+"OFO-15"
+],
+[
+"Johns Hopkins University",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"built",
+"OFO-15"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"supplies",
+"OFO-15"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"manages",
+"OFO-31"
+],
+[
+"Scout",
+"FROG OTOLITH EXPERIMENT PACKAGE",
+"launches",
+"OFO-15"
+],
+[
+"Scout Launch Vehicle",
+"OFO",
+"launches",
+"OFO-1"
+],
+[
+"THE RM SPACECRAFT",
+"Scout Launch Vehicle",
+"launches",
+"OFO-1"
+],
+[
+"Ling-Temco-Vought, Inc.",
+"Scout Launch Vehicle",
+"built",
+"OFO-29"
+],
+[
+"SAS-A",
+"Scout Launch Vehicle",
+"launches",
+"SAS-1"
+],
+[
+"Scout Launch Vehicle",
+"SAS-A",
+"launches",
+"SAS-1"
+],
+[
+"X-ray Explorer",
+"Scout Launch Vehicle",
+"is part of",
+"SAS-3"
+],
+[
+"Langley Research Center, Hampton, Va.",
+"Scout Launch Vehicle",
+"is part of",
+"SAS-23"
+],
+[
+"TRACKING AND DATA ACQUISITION",
+"OFO",
+"manages",
+"OFO-1"
+],
+[
+"OFO MISSION MANAGEMENT",
+"OFO",
+"supplies",
+"OFO-1"
+],
+[
+"OFO",
+"Scout",
+"launches",
+"OFO-2"
+],
+[
+"Scout",
+"OFO",
+"launches",
+"OFO-5"
+],
+[
+"OFO",
+"Scout",
+"is part of",
+"OFO-13"
+],
+[
+"Scout",
+"OFO",
+"launches",
+"OFO-13"
+],
+[
+"OFO",
+"NASA Wallops Station",
+"launches",
+"OFO-2"
+],
+[
+"RM",
+"OFO",
+"launches",
+"OFO-5"
+],
+[
+"OFO",
+"OART research program",
+"is part of",
+"OFO-7"
+],
+[
+"Frog",
+"OFO",
+"is part of",
+"OFO-7"
+],
+[
+"Otolith",
+"OFO",
+"is part of",
+"OFO-7"
+],
+[
+"OFO",
+"frogs",
+"manages",
+"OFO-13"
+],
+[
+"Aerojet General Corp.",
+"OFO",
+"built",
+"OFO-13"
+],
+[
+"W. A. Guild",
+"OFO",
+"Program Manager",
+"OFO-31"
+],
+[
+"L. C. Rossi",
+"OFO",
+"Project Manager",
+"OFO-31"
+],
+[
+"T. Warren",
+"OFO",
+"Project Manager",
+"OFO-31"
+],
+[
+"R. W. Dunning",
+"OFO",
+"Exp. Program Manager",
+"OFO-31"
+],
+[
+"R. W. Magers",
+"OFO",
+"Experiment Coordinator",
+"OFO-31"
+],
+[
+"E. Marshall",
+"OFO",
+"Experiment Coordinator",
+"OFO-31"
+],
+[
+"T. C. Moore",
+"OFO",
+"Tracking & Data Manager",
+"OFO-31"
+],
+[
+"Dr. Torquato Gualtierotti",
+"OFO",
+"Principal Investigator",
+"OFO-31"
+],
+[
+"METEOROID EXPERIMENT",
+"RM",
+"is part of",
+"OFO-5"
+],
+[
+"RADIATION EXPERIMENT",
+"RM",
+"is part of",
+"OFO-5"
+],
+[
+"RM MISSION MANAGEMENT",
+"THE RM SPACECRAFT",
+"supplies",
+"OFO-1"
+],
+[
+"RM",
+"Scout",
+"launches",
+"OFO-2"
+],
+[
+"RM",
+"Scout",
+"built",
+"OFO-5"
+],
+[
+"RM",
+"Scout",
+"is part of",
+"OFO-21"
+],
+[
+"OFO spacecraft",
+"Scout",
+"is part of",
+"OFO-4"
+],
+[
+"RM spacecraft",
+"Scout",
+"is part of",
+"OFO-4"
+],
+[
+"Scout",
+"OV3",
+"launches",
+"OFO-13"
+],
+[
+"SAS-A",
+"Scout",
+"is part of",
+"SAS-15"
+],
+[
+"Ling-Temco-Vought, Aerospace Corp.",
+"Scout",
+"built",
+"SAS-15"
+],
+[
+"San Marco II",
+"Scout",
+"launches",
+"SAS-16"
+],
+[
+"Scout",
+"San Marco launch platform",
+"is part of",
+"SAS-16"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"Scout",
+"launches",
+"SAS-27"
+],
+[
+"San Marco Range",
+"Scout",
+"launches",
+"SAS-27"
+],
+[
+"RM",
+"NASA Wallops Station",
+"launches",
+"OFO-2"
+],
+[
+"RM",
+"STADAN",
+"is part of",
+"OFO-21"
+],
+[
+"Pioneers",
+"RM",
+"built",
+"OFO-27"
+],
+[
+"RM",
+"organizations",
+"built",
+"OFO-27"
+],
+[
+"RM",
+"rockets",
+"launches",
+"OFO-27"
+],
+[
+"RM",
+"moons",
+"orbits",
+"OFO-27"
+],
+[
+"W. A. Guild",
+"RM",
+"Program Manager",
+"OFO-32"
+],
+[
+"W. E. McAllum",
+"RM",
+"Project Manager",
+"OFO-32"
+],
+[
+"W. E. McAllum",
+"RM",
+"Met. Co-investigator",
+"OFO-32"
+],
+[
+"Dr. B. J. Farmer",
+"RM",
+"Project Manager",
+"OFO-32"
+],
+[
+"Dr. B. J. Farmer",
+"RM",
+"Rad. Co-investigator",
+"OFO-32"
+],
+[
+"C. T. D'Aiutolo",
+"RM",
+"Meteoroid Exp. Manager",
+"OFO-32"
+],
+[
+"A. Reetz",
+"RM",
+"Radiation Exp. Manager",
+"OFO-32"
+],
+[
+"T. C. Moore",
+"RM",
+"Tracking & Data Manager",
+"OFO-32"
+],
+[
+"R. G. Richmond",
+"RM",
+"Rad. Co-investigator",
+"OFO-32"
+],
+[
+"J. W. Snyder",
+"RM",
+"Rad. Co-investigator",
+"OFO-32"
+],
+[
+"R. L. Patterson",
+"RM",
+"Met. Co-investigator",
+"OFO-32"
+],
+[
+"Dr. J. H. Johnson",
+"RM",
+"Met. Co-investigator",
+"OFO-32"
+],
+[
+"Office of Advanced Research and Technology",
+"NASA Wallops Station",
+"manages",
+"OFO-4"
+],
+[
+"NASA Wallops Station",
+"OFO spacecraft program",
+"manages",
+"OFO-31"
+],
+[
+"Dr. Torquato Gualtierotti",
+"Ames Research Center, Mountain View, Calif.",
+"is part of",
+"OFO-4"
+],
+[
+"Dr. Torquato Gualtierotti",
+"University of Milan",
+"is part of",
+"OFO-4"
+],
+[
+"Dr. Torquato Gualtierotti",
+"University of Milan",
+"works at",
+"OFO-31"
+],
+[
+"OFO Program",
+"Ames Research Center, Mountain View, Calif.",
+"is part of",
+"OFO-4"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"data-reduction techniques",
+"supplies",
+"OFO-15"
+],
+[
+"Peter Waller",
+"Ames Research Center, Mountain View, Calif.",
+"is part of",
+"PIONEER-4"
+],
+[
+"Iapetus",
+"Ames Research Center, Mountain View, Calif.",
+"discovered",
+"PIONEER-14"
+],
+[
+"Rhea",
+"Ames Research Center, Mountain View, Calif.",
+"discovered",
+"PIONEER-14"
+],
+[
+"Titan",
+"Ames Research Center, Mountain View, Calif.",
+"discovered",
+"PIONEER-14"
+],
+[
+"Saturn",
+"Ames Research Center, Mountain View, Calif.",
+"discovered",
+"PIONEER-14"
+],
+[
+"Magnetometer",
+"Ames Research Center, Mountain View, Calif.",
+"is part of",
+"PIONEER-52"
+],
+[
+"Magnetometer",
+"Ames Research Center, Mountain View, Calif.",
+"is part of",
+"PIONEER-52"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"Pioneer Mission Operations Center",
+"is part of",
+"PIONEER-61"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"Pioneer Control",
+"is part of",
+"PIONEER-62"
+],
+[
+"Ames Research Center, Mountain View, Calif.",
+"NASA Headquarters",
+"is part of",
+"PIONEER-76"
+],
+[
+"Palmer Dyal",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"David S. Colburn",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"John H. Wolfe",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"John H. Wolfe",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Harold R. Collard",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"John D. Mihalov",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"Darrell D. McKibben",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-71"
+],
+[
+"Clarence A. Syvertson",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"A. Thomas Young",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Dean Chapman",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Charles F. Hall",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Robert P. Hogan",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"Henry Asch",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"John W. Dyer",
+"Ames Research Center, Mountain View, Calif.",
+"works at",
+"PIONEER-75"
+],
+[
+"RM spacecraft",
+"Advanced Dosimetry System",
+"built",
+"OFO-25"
+],
+[
+"RM program",
+"NASA Manned Spacecraft Center",
+"is part of",
+"OFO-4"
+],
+[
+"NASA Manned Spacecraft Center",
+"NASA Office of Advanced Research and Technology",
+"is part of",
+"OFO-32"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"Space Tracking and Data Acquisition Network",
+"built",
+"OFO-28"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"NASA Office of Advanced Research and Technology",
+"is part of",
+"OFO-31"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"NASA Office of Advanced Research and Technology",
+"is part of",
+"OFO-32"
+],
+[
+"Saturn",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"orbits",
+"PIONEER-52"
+],
+[
+"plasma analyzer",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"is part of",
+"PIONEER-52"
+],
+[
+"Flux-Gate Magnetometer",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"is part of",
+"PIONEER-52"
+],
+[
+"Cosmic Ray Telescope",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"is part of",
+"PIONEER-55"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"Los Alamos Scientific Laboratory",
+"is part of",
+"PIONEER-72"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"SAS-A",
+"manages",
+"SAS-18"
+],
+[
+"NASA Headquarters",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"is part of",
+"SAS-22"
+],
+[
+"NASA Headquarters",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"manages",
+"TIROS-27"
+],
+[
+"Dr. Nancy Roman",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"SAS-22"
+],
+[
+"James C. Bavely",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"is part of",
+"SAS-22"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"McDonnell Douglas Corp.",
+"manages",
+"TIROS-12"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"Orbit Sixteen stations",
+"manages",
+"TIROS-12"
+],
+[
+"Goddard Space Flight Center, Greenbelt, Md.",
+"Delta Launch Vehicle",
+"manages",
+"TIROS-24"
+],
+[
+"William W. Jones",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"supplies",
+"TIROS-27"
+],
+[
+"William W. Jones",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"John F. Clark",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"Herbert I. Butler",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"Charles M. Hunter",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"Robert R. Golden",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"John J. Over",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"William Schindler",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"TIROS-27"
+],
+[
+"Mario Acuna",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"PIONEER-71"
+],
+[
+"Frank B. McDonald",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"PIONEER-71"
+],
+[
+"James H. Trainor",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"PIONEER-71"
+],
+[
+"Bonnard J. Teegarden",
+"Goddard Space Flight Center, Greenbelt, Md.",
+"works at",
+"PIONEER-71"
+],
+[
+"Langley Research Center, Hampton, Va.",
+"Scout program",
+"manages",
+"OFO-29"
+],
+[
+"Langley Research Center, Hampton, Va.",
+"Scout program",
+"manages",
+"SAS-15"
+],
+[
+"Langley Research Center, Hampton, Va.",
+"Meteoroid Detector",
+"built",
+"PIONEER-56"
+],
+[
+"R. D. English",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"L. R. Foster",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"C. W. Winters",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"D. M. Smith, Jr.",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"W. L. Sullivan",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"R. P. Parks",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"L. R. Tant",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"SAS-23"
+],
+[
+"William H. Kinard",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"PIONEER-73"
+],
+[
+"Robert L. O'Neal",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"PIONEER-73"
+],
+[
+"Jose M. Alvarez",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"PIONEER-73"
+],
+[
+"Donald H. Humes",
+"Langley Research Center, Hampton, Va.",
+"works at",
+"PIONEER-73"
+],
+[
+"Apollo",
+"Columbia",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Luna",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Sputnik",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Vostok",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Gemini",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Soyuz",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Viking",
+"launches",
+"OFO-11"
+],
+[
+"Apollo",
+"Advanced Dosimetry System",
+"built",
+"OFO-25"
+],
+[
+"Gemini",
+"Advanced Dosimetry System",
+"built",
+"OFO-25"
+],
+[
+"Space General",
+"Aerojet General Corp.",
+"is part of",
+"OFO-13"
+],
+[
+"OV3",
+"Aerojet General Corp.",
+"is part of",
+"OFO-13"
+],
+[
+"Aerojet General Corp.",
+"OV3",
+"built",
+"OFO-13"
+],
+[
+"Space General",
+"Aerojet-General Corp.",
+"is part of",
+"OFO-31"
+],
+[
+"T. Warren",
+"Space General",
+"works at",
+"OFO-31"
+],
+[
+"COMMUNICATIONS ANTENNAS",
+"ORBITING FROG OTOLITH SPACECRAFT",
+"is part of",
+"OFO-14"
+],
+[
+"BATTERY PACKS",
+"ORBITING FROG OTOLITH SPACECRAFT",
+"is part of",
+"OFO-14"
+],
+[
+"ELECTRONIC SUBSYSTEM COMPONENTS",
+"ORBITING FROG OTOLITH SPACECRAFT",
+"is part of",
+"OFO-14"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"microelectrodes",
+"built",
+"OFO-15"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"Johns Hopkins University",
+"is part of",
+"OFO-31"
+],
+[
+"Johns Hopkins University",
+"Johns Hopkins University, Applied Physics Laboratory",
+"built",
+"SAS-24"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"Henry Riblet",
+"built",
+"SAS-24"
+],
+[
+"Henry Riblet",
+"Johns Hopkins University, Applied Physics Laboratory",
+"works at",
+"SAS-23"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"Joseph Nagrant",
+"built",
+"SAS-24"
+],
+[
+"Joseph Nagrant",
+"Johns Hopkins University, Applied Physics Laboratory",
+"is part of",
+"SAS-24"
+],
+[
+"Joseph Nagrant",
+"Johns Hopkins University, Applied Physics Laboratory",
+"works at",
+"SAS-23"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"Frederick F. Mobley",
+"built",
+"SAS-24"
+],
+[
+"Frederick F. Mobley",
+"Johns Hopkins University, Applied Physics Laboratory",
+"is part of",
+"SAS-24"
+],
+[
+"Frederick F. Mobley",
+"Johns Hopkins University, Applied Physics Laboratory",
+"works at",
+"SAS-23"
+],
+[
+"Johns Hopkins University, Applied Physics Laboratory",
+"TIROS-M",
+"supplies Solar Proton Monitor for",
+"TIROS-28"
+],
+[
+"Johns Hopkins University",
+"bio-amplifiers",
+"built",
+"OFO-15"
+],
+[
+"Henry Riblet",
+"Johns Hopkins University",
+"is part of",
+"SAS-24"
+],
+[
+"LSS",
+"Apollo 15",
+"orbits",
+"OFO-17"
+],
+[
+"LSS",
+"OFO experiment",
+"is part of",
+"OFO-17"
+],
+[
+"Baralyme",
+"LSS",
+"is part of",
+"OFO-17"
+],
+[
+"OFO experiment",
+"Apollo 15",
+"is part of",
+"OFO-17"
+],
+[
+"silicon rubber",
+"lung",
+"is part of",
+"OFO-17"
+],
+[
+"polyurethane foam",
+"centrifuge",
+"is part of",
+"OFO-17"
+],
+[
+"Quito",
+"STADAN",
+"is part of",
+"SAS-18"
+],
+[
+"STADAN",
+"MITS",
+"is part of",
+"SAS-30"
+],
+[
+"Advanced Dosimetry System",
+"STS-102",
+"is part of",
+"OFO-22"
+],
+[
+"Advanced Dosimetry System",
+"STS-102",
+"is part of",
+"OFO-22"
+],
+[
+"Advanced Dosimetry System",
+"STS-102",
+"is part of",
+"OFO-22"
+],
+[
+"Advanced Dosimetry System",
+"Space Station Freedom",
+"is part of",
+"OFO-22"
+],
+[
+"Advanced Dosimetry System",
+"Space Shuttle Columbia",
+"is part of",
+"OFO-22"
+],
+[
+"Project Mercury",
+"Advanced Dosimetry System",
+"built",
+"OFO-25"
+],
+[
+"polysulfone",
+"thin-film sensors",
+"is part of",
+"OFO-23"
+],
+[
+"gold",
+"thin-film sensors",
+"is part of",
+"OFO-23"
+],
+[
+"aluminum",
+"thin-film sensors",
+"is part of",
+"OFO-23"
+],
+[
+"meteoroid",
+"detector packages",
+"is part of",
+"OFO-23"
+],
+[
+"Radiation Package",
+"RADIATION AND METEOROID SPACECRAFT",
+"is part of",
+"OFO-24"
+],
+[
+"Meteoroid Detector",
+"RADIATION AND METEOROID SPACECRAFT",
+"is part of",
+"OFO-24"
+],
+[
+"Solar Cell Array",
+"RADIATION AND METEOROID SPACECRAFT",
+"is part of",
+"OFO-24"
+],
+[
+"Fourth Stage",
+"RADIATION AND METEOROID SPACECRAFT",
+"is part of",
+"OFO-24"
+],
+[
+"Meteoroid Detector",
+"Dust, Meteoroids and Interplanetary Dust",
+"is part of",
+"PIONEER-56"
+],
+[
+"William H. Kinard",
+"Meteoroid Detector",
+"built",
+"PIONEER-73"
+],
+[
+"Robert L. O'Neal",
+"Meteoroid Detector",
+"built",
+"PIONEER-73"
+],
+[
+"Jose M. Alvarez",
+"Meteoroid Detector",
+"built",
+"PIONEER-73"
+],
+[
+"Donald H. Humes",
+"Meteoroid Detector",
+"built",
+"PIONEER-73"
+],
+[
+"TIROS-M",
+"Solar Cell Array",
+"supplies",
+"TIROS-5"
+],
+[
+"Solar Cell Array",
+"THE SPACECRAFT",
+"is part of",
+"TIROS-13"
+],
+[
+"Solar Cell Array",
+"TIROS I",
+"is part of",
+"TIROS-14"
+],
+[
+"Solar Cell Array",
+"power subsystem",
+"is part of",
+"TIROS-15"
+],
+[
+"Explorer I",
+"Geiger counter",
+"built",
+"OFO-25"
+],
+[
+"Explorer I",
+"sounding rockets",
+"built",
+"OFO-25"
+],
+[
+"Explorer III",
+"Geiger counter",
+"built",
+"OFO-25"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"Geiger counter",
+"built",
+"SAS-9"
+],
+[
+"sounding rocket",
+"Geiger counter",
+"launches",
+"SAS-9"
+],
+[
+"Geiger counter",
+"sounding rocket",
+"launches",
+"SAS-9"
+],
+[
+"Explorer III",
+"sounding rockets",
+"built",
+"OFO-25"
+],
+[
+"sounding rockets",
+"experiment previously flown",
+"launches",
+"SAS-14"
+],
+[
+"OGO-1",
+"Orbiting Geophysical Observatory",
+"is part of",
+"OFO-26"
+],
+[
+"OGO-2",
+"Orbiting Geophysical Observatory",
+"is part of",
+"OFO-26"
+],
+[
+"OGO-3",
+"Orbiting Geophysical Observatory",
+"is part of",
+"OFO-26"
+],
+[
+"Pioneers",
+"rockets",
+"launches",
+"OFO-27"
+],
+[
+"Pioneers",
+"rockets",
+"launches",
+"OFO-27"
+],
+[
+"Pioneers",
+"moons",
+"orbits",
+"OFO-27"
+],
+[
+"Pioneers",
+"organizations",
+"built",
+"OFO-27"
+],
+[
+"Johannesburg",
+"South Africa",
+"is part of",
+"OFO-28"
+],
+[
+"Tananarive",
+"Malagasy Republic",
+"is part of",
+"OFO-28"
+],
+[
+"Santiago",
+"Chile",
+"is part of",
+"OFO-28"
+],
+[
+"Quito",
+"Ecuador",
+"is part of",
+"OFO-28"
+],
+[
+"Quito",
+"Ecuador",
+"is part of",
+"SAS-19"
+],
+[
+"Quito",
+"Ecuador",
+"is part of",
+"SAS-20"
+],
+[
+"X-ray Explorer",
+"Quito",
+"orbits",
+"SAS-20"
+],
+[
+"Quito",
+"Third Orbit",
+"manages",
+"SAS-21"
+],
+[
+"Quito",
+"Third Orbit",
+"is part of",
+"SAS-21"
+],
+[
+"Third Orbit",
+"Quito",
+"leads",
+"SAS-21"
+],
+[
+"Quito",
+"Subsequent Orbits",
+"manages",
+"SAS-21"
+],
+[
+"Quito",
+"Subsequent Orbits",
+"is part of",
+"SAS-21"
+],
+[
+"Fort Myers",
+"Florida",
+"is part of",
+"OFO-28"
+],
+[
+"Kauai",
+"Hawaii",
+"is part of",
+"OFO-28"
+],
+[
+"Ling-Temco-Vought, Inc.",
+"OART Space Vehicles Division",
+"is part of",
+"OFO-32"
+],
+[
+"Algol II",
+"Scout B",
+"is part of",
+"OFO-29"
+],
+[
+"Algol II",
+"Scout B",
+"is part of",
+"SAS-15"
+],
+[
+"Castor II",
+"Scout B",
+"is part of",
+"OFO-29"
+],
+[
+"Castor II",
+"Scout B",
+"is part of",
+"SAS-15"
+],
+[
+"Antares II",
+"Scout B",
+"is part of",
+"OFO-29"
+],
+[
+"Antares II",
+"Scout B",
+"is part of",
+"SAS-15"
+],
+[
+"Altair III",
+"Scout B",
+"is part of",
+"OFO-29"
+],
+[
+"Altair III",
+"Scout B",
+"is part of",
+"SAS-15"
+],
+[
+"Falcon 9",
+"Dragon",
+"launches",
+"OFO-30"
+],
+[
+"SpaceX",
+"Falcon 9",
+"built",
+"OFO-30"
+],
+[
+"Crew Dragon",
+"Dragon",
+"is part of",
+"OFO-30"
+],
+[
+"Falcon Heavy",
+"Dragon",
+"launches",
+"OFO-30"
+],
+[
+"SpaceX",
+"Dragon",
+"launches",
+"SAS-17"
+],
+[
+"SpaceX",
+"Dragon 2",
+"built",
+"OFO-30"
+],
+[
+"SpaceX",
+"Europa Clipper",
+"launches",
+"SAS-17"
+],
+[
+"SpaceX",
+"Psyche",
+"launches",
+"SAS-17"
+],
+[
+"SpaceX",
+"Orion",
+"launches",
+"SAS-17"
+],
+[
+"NASA Office of Advanced Research and Technology",
+"OART Biotechnology and Human Resources Division",
+"is part of",
+"OFO-31"
+],
+[
+"OART Special Programs Office",
+"NASA Office of Advanced Research and Technology",
+"is part of",
+"OFO-31"
+],
+[
+"OART Special Programs Office",
+"NASA Office of Advanced Research and Technology",
+"is part of",
+"OFO-32"
+],
+[
+"NASA Office of Advanced Research and Technology",
+"OART Space Vehicles Division",
+"is part of",
+"OFO-32"
+],
+[
+"W. A. Guild",
+"NASA Office of Advanced Research and Technology",
+"works at",
+"OFO-32"
+],
+[
+"W. A. Guild",
+"NASA-OART",
+"works at",
+"OFO-31"
+],
+[
+"W. A. Guild",
+"NASA-OART",
+"works at",
+"OFO-32"
+],
+[
+"Titan",
+"Saturn",
+"orbits",
+"PIONEER-1"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-2"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-4"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-10"
+],
+[
+"Titan",
+"Saturn",
+"orbits",
+"PIONEER-15"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-21"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-22"
+],
+[
+"Titan",
+"Saturn",
+"orbits",
+"PIONEER-23"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-24"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-26"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Saturn",
+"Titan",
+"is part of",
+"PIONEER-33"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-38"
+],
+[
+"Saturn",
+"Titan",
+"orbits",
+"PIONEER-39"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-40"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-41"
+],
+[
+"Titan",
+"Saturn",
+"is part of",
+"PIONEER-44"
+],
+[
+"Titan",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"Saturn",
+"Titan",
+"orbits",
+"PIONEER-49"
+],
+[
+"Titan",
+"Saturn",
+"orbits",
+"PIONEER-49"
+],
+[
+"Saturn",
+"Titan",
+"built",
+"PIONEER-50"
+],
+[
+"Titan",
+"Saturn",
+"orbits",
+"PIONEER-51"
+],
+[
+"Saturn",
+"Titan",
+"is part of",
+"PIONEER-57"
+],
+[
+"Saturn",
+"Titan",
+"is part of",
+"PIONEER-59"
+],
+[
+"Saturn",
+"Titan",
+"is part of",
+"PIONEER-60"
+],
+[
+"Pioneer 11",
+"Saturn",
+"launches",
+"PIONEER-3"
+],
+[
+"Pioneer 11",
+"Saturn",
+"orbits",
+"PIONEER-3"
+],
+[
+"Pioneer 11",
+"Saturn",
+"orbits",
+"PIONEER-4"
+],
+[
+"Pioneer 11",
+"Saturn",
+"is part of",
+"PIONEER-11"
+],
+[
+"Pioneer 11",
+"Saturn",
+"orbits",
+"PIONEER-19"
+],
+[
+"Pioneer 11",
+"Saturn",
+"launches",
+"PIONEER-25"
+],
+[
+"Pioneer 11",
+"Saturn",
+"orbits",
+"PIONEER-64"
+],
+[
+"Pioneer 11",
+"Saturn",
+"is part of",
+"PIONEER-67"
+],
+[
+"Voyager 2",
+"Saturn",
+"launches",
+"PIONEER-3"
+],
+[
+"Voyager 2",
+"Saturn",
+"is part of",
+"PIONEER-11"
+],
+[
+"Voyager 2",
+"Saturn",
+"orbits",
+"PIONEER-39"
+],
+[
+"Voyager 1",
+"Saturn",
+"orbits",
+"PIONEER-3"
+],
+[
+"Voyager 1",
+"Saturn",
+"orbits",
+"PIONEER-22"
+],
+[
+"Voyager 1",
+"Saturn",
+"orbits",
+"PIONEER-39"
+],
+[
+"Galileo",
+"Saturn",
+"built",
+"PIONEER-6"
+],
+[
+"Jupiter",
+"Saturn",
+"orbits",
+"PIONEER-7"
+],
+[
+"Uranus",
+"Saturn",
+"orbits",
+"PIONEER-7"
+],
+[
+"Ames Center",
+"Saturn",
+"is part of",
+"PIONEER-11"
+],
+[
+"Pioneer Saturn",
+"Saturn",
+"orbits",
+"PIONEER-12"
+],
+[
+"Pioneer Saturn",
+"Saturn",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Saturn",
+"orbits",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"Saturn",
+"supplies",
+"PIONEER-29"
+],
+[
+"Pioneer Saturn",
+"Saturn",
+"orbits",
+"PIONEER-66"
+],
+[
+"Iapetus",
+"Saturn",
+"orbits",
+"PIONEER-15"
+],
+[
+"Iapetus",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Iapetus",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Iapetus",
+"Saturn",
+"orbits",
+"PIONEER-31"
+],
+[
+"Iapetus",
+"Saturn",
+"is part of",
+"PIONEER-41"
+],
+[
+"Iapetus",
+"Saturn",
+"orbits",
+"PIONEER-45"
+],
+[
+"Iapetus",
+"Saturn",
+"is part of",
+"PIONEER-47"
+],
+[
+"Iapetus",
+"Saturn",
+"orbits",
+"PIONEER-51"
+],
+[
+"Phoebe",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Phoebe",
+"Saturn",
+"orbits",
+"PIONEER-31"
+],
+[
+"Phoebe",
+"Saturn",
+"is part of",
+"PIONEER-45"
+],
+[
+"Hyperion",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Hyperion",
+"Saturn",
+"orbits",
+"PIONEER-31"
+],
+[
+"Hyperion",
+"Saturn",
+"orbits",
+"PIONEER-44"
+],
+[
+"Hyperion",
+"Saturn",
+"is part of",
+"PIONEER-45"
+],
+[
+"Hyperion",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"Rhea",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Rhea",
+"Saturn",
+"orbits",
+"PIONEER-21"
+],
+[
+"Rhea",
+"Saturn",
+"is part of",
+"PIONEER-24"
+],
+[
+"Rhea",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Saturn",
+"Rhea",
+"is part of",
+"PIONEER-33"
+],
+[
+"Rhea",
+"Saturn",
+"orbits",
+"PIONEER-44"
+],
+[
+"Rhea",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"Rhea",
+"Saturn",
+"orbits",
+"PIONEER-51"
+],
+[
+"Dione",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Dione",
+"Saturn",
+"orbits",
+"PIONEER-21"
+],
+[
+"Dione",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Dione",
+"Saturn",
+"is part of",
+"PIONEER-32"
+],
+[
+"Dione",
+"Saturn",
+"is part of",
+"PIONEER-44"
+],
+[
+"Dione",
+"Saturn",
+"is part of",
+"PIONEER-45"
+],
+[
+"Dione",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"Tethys",
+"Saturn",
+"is part of",
+"PIONEER-17"
+],
+[
+"Tethys",
+"Saturn",
+"orbits",
+"PIONEER-21"
+],
+[
+"Tethys",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Tethys",
+"Saturn",
+"is part of",
+"PIONEER-32"
+],
+[
+"Tethys",
+"Saturn",
+"orbits",
+"PIONEER-44"
+],
+[
+"Tethys",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"Mimas",
+"Saturn",
+"orbits",
+"PIONEER-21"
+],
+[
+"Mimas",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Mimas",
+"Saturn",
+"is part of",
+"PIONEER-32"
+],
+[
+"Mimas",
+"Saturn",
+"is part of",
+"PIONEER-41"
+],
+[
+"Mimas",
+"Saturn",
+"orbits",
+"PIONEER-44"
+],
+[
+"Mimas",
+"Saturn",
+"is part of",
+"PIONEER-45"
+],
+[
+"Mimas",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"Enceladus",
+"Saturn",
+"orbits",
+"PIONEER-21"
+],
+[
+"Enceladus",
+"Saturn",
+"is part of",
+"PIONEER-27"
+],
+[
+"Saturn",
+"Enceladus",
+"is part of",
+"PIONEER-33"
+],
+[
+"Enceladus",
+"Saturn",
+"is part of",
+"PIONEER-38"
+],
+[
+"Enceladus",
+"Saturn",
+"is part of",
+"PIONEER-44"
+],
+[
+"Enceladus",
+"Saturn",
+"is part of",
+"PIONEER-45"
+],
+[
+"Enceladus",
+"Saturn",
+"orbits",
+"PIONEER-46"
+],
+[
+"E ring",
+"Saturn",
+"orbits",
+"PIONEER-29"
+],
+[
+"Saturn",
+"Cassini",
+"built",
+"PIONEER-38"
+],
+[
+"Cassini",
+"Saturn",
+"orbits",
+"PIONEER-38"
+],
+[
+"Cassini",
+"Saturn",
+"orbits",
+"PIONEER-39"
+],
+[
+"Cassini's Division",
+"Saturn",
+"is part of",
+"PIONEER-41"
+],
+[
+"Saturn",
+"rings",
+"manages",
+"PIONEER-42"
+],
+[
+"Saturn",
+"rings",
+"is part of",
+"PIONEER-59"
+],
+[
+"Janus",
+"Saturn",
+"is part of",
+"PIONEER-44"
+],
+[
+"Janus",
+"Saturn",
+"is part of",
+"PIONEER-46"
+],
+[
+"Voyager",
+"Saturn",
+"is part of",
+"PIONEER-48"
+],
+[
+"Voyager",
+"Saturn",
+"orbits",
+"PIONEER-51"
+],
+[
+"Cosmic Ray Telescope",
+"Saturn",
+"is part of",
+"PIONEER-55"
+],
+[
+"Geiger Tube Telescopes",
+"Saturn",
+"is part of",
+"PIONEER-55"
+],
+[
+"Saturn",
+"Interplanetary Hydrogen",
+"is part of",
+"PIONEER-57"
+],
+[
+"Saturn",
+"Helium",
+"is part of",
+"PIONEER-57"
+],
+[
+"Saturn",
+"Dust",
+"is part of",
+"PIONEER-57"
+],
+[
+"Saturn",
+"clouds",
+"is part of",
+"PIONEER-59"
+],
+[
+"Occultation Experiment",
+"Saturn",
+"orbits",
+"PIONEER-60"
+],
+[
+"Pioneer 11",
+"Titan",
+"orbits",
+"PIONEER-4"
+],
+[
+"Pioneer 11",
+"Titan",
+"orbits",
+"PIONEER-64"
+],
+[
+"Titan",
+"Earth's primordial atmosphere context",
+"is part of",
+"PIONEER-10"
+],
+[
+"Pioneer Saturn",
+"Titan",
+"orbits",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Titan",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Titan",
+"orbits",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"Titan",
+"orbits",
+"PIONEER-66"
+],
+[
+"Titan",
+"Saturn's seventh moon",
+"is part of",
+"PIONEER-19"
+],
+[
+"Voyager 1",
+"Titan",
+"launches",
+"PIONEER-22"
+],
+[
+"Voyager 1",
+"Titan",
+"discovered",
+"PIONEER-22"
+],
+[
+"Voyager 1",
+"Titan",
+"launches",
+"PIONEER-39"
+],
+[
+"Cassini",
+"Titan",
+"orbits",
+"PIONEER-36"
+],
+[
+"Cassini",
+"Titan",
+"discovered",
+"PIONEER-38"
+],
+[
+"Cassini",
+"Titan",
+"launches",
+"PIONEER-39"
+],
+[
+"Gerard Kuiper",
+"Titan",
+"discovered",
+"PIONEER-37"
+],
+[
+"Voyager 2",
+"Titan",
+"launches",
+"PIONEER-39"
+],
+[
+"Rhea",
+"Titan",
+"built",
+"PIONEER-45"
+],
+[
+"Titan",
+"Enceladus",
+"orbits",
+"PIONEER-51"
+],
+[
+"Titan",
+"Hyperion",
+"orbits",
+"PIONEER-51"
+],
+[
+"Pioneer Saturn",
+"Enceladus",
+"orbits",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Enceladus",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Enceladus",
+"orbits",
+"PIONEER-20"
+],
+[
+"Enceladus",
+"Saturn's third moon",
+"is part of",
+"PIONEER-19"
+],
+[
+"Enceladus",
+"Rhea",
+"is part of",
+"PIONEER-33"
+],
+[
+"Cassini",
+"Enceladus",
+"orbits",
+"PIONEER-36"
+],
+[
+"Cassini",
+"Enceladus",
+"discovered",
+"PIONEER-38"
+],
+[
+"Cassini",
+"Enceladus",
+"orbits",
+"PIONEER-39"
+],
+[
+"Pioneer 11",
+"Enceladus",
+"orbits",
+"PIONEER-64"
+],
+[
+"Pioneer 10",
+"Jupiter",
+"launches",
+"PIONEER-3"
+],
+[
+"Pioneer 10",
+"Jupiter",
+"orbits",
+"PIONEER-3"
+],
+[
+"Pioneer 10",
+"Jupiter",
+"supplies",
+"PIONEER-12"
+],
+[
+"Pioneer 10",
+"Jupiter",
+"launches",
+"PIONEER-25"
+],
+[
+"Pioneer 10",
+"Jupiter",
+"launches",
+"PIONEER-25"
+],
+[
+"Pioneer 10",
+"Jupiter",
+"orbits",
+"PIONEER-65"
+],
+[
+"Pioneer 10",
+"Pioneer program",
+"is part of",
+"PIONEER-12"
+],
+[
+"Pioneer 10",
+"Pioneer program",
+"is part of",
+"PIONEER-29"
+],
+[
+"Pioneer 10",
+"Pioneer program",
+"is part of",
+"PIONEER-65"
+],
+[
+"Pioneer 10",
+"TRW Systems",
+"built",
+"PIONEER-14"
+],
+[
+"Pioneer 10",
+"Ultraviolet Photometer",
+"manages",
+"PIONEER-53"
+],
+[
+"Pioneer 10",
+"Titan III E rocket",
+"launches",
+"PIONEER-65"
+],
+[
+"Voyager 1",
+"Jupiter",
+"launches",
+"PIONEER-3"
+],
+[
+"Pioneer 11",
+"Jupiter",
+"discovered",
+"PIONEER-7"
+],
+[
+"Pioneer 11",
+"Jupiter",
+"is part of",
+"PIONEER-11"
+],
+[
+"Pioneer 11",
+"Jupiter",
+"launches",
+"PIONEER-25"
+],
+[
+"Pioneer 11",
+"Jupiter",
+"is part of",
+"PIONEER-67"
+],
+[
+"Ames Center",
+"Jupiter",
+"is part of",
+"PIONEER-11"
+],
+[
+"Voyager",
+"Jupiter",
+"is part of",
+"PIONEER-48"
+],
+[
+"Galileo",
+"Jupiter",
+"orbits",
+"PIONEER-58"
+],
+[
+"Pioneer 11",
+"Pioneer Saturn",
+"is part of",
+"PIONEER-5"
+],
+[
+"Pioneer Saturn",
+"Pioneer 11",
+"launches",
+"PIONEER-64"
+],
+[
+"Pioneer 11",
+"Uranus",
+"discovered",
+"PIONEER-7"
+],
+[
+"Pioneer 11",
+"Ames Center",
+"is part of",
+"PIONEER-11"
+],
+[
+"Pioneer 11",
+"Voyager 2",
+"is part of",
+"PIONEER-11"
+],
+[
+"Pioneer 11",
+"TRW Systems",
+"built",
+"PIONEER-14"
+],
+[
+"Pioneer 11",
+"Rhea",
+"orbits",
+"PIONEER-64"
+],
+[
+"Pioneer 11",
+"Iapetus",
+"orbits",
+"PIONEER-64"
+],
+[
+"Pioneer 11",
+"Dione",
+"orbits",
+"PIONEER-64"
+],
+[
+"Pioneer 11",
+"Tethys",
+"orbits",
+"PIONEER-64"
+],
+[
+"Pioneer 11",
+"Neptune",
+"is part of",
+"PIONEER-67"
+],
+[
+"Pioneer 11",
+"Asteroid Belt",
+"is part of",
+"PIONEER-67"
+],
+[
+"John D. Anderson",
+"Pioneer 11",
+"built",
+"PIONEER-73"
+],
+[
+"Voyager 1",
+"Magnetometer Sensor",
+"manages",
+"PIONEER-53"
+],
+[
+"Voyager 1",
+"Charged Particle Instrument",
+"manages",
+"PIONEER-53"
+],
+[
+"Voyager 1",
+"Geiger Tube Telescope",
+"manages",
+"PIONEER-53"
+],
+[
+"Voyager 2",
+"Uranus",
+"orbits",
+"PIONEER-3"
+],
+[
+"Ames Center",
+"Voyager 2",
+"is part of",
+"PIONEER-11"
+],
+[
+"Voyager 2",
+"Cosmic Ray Telescope",
+"manages",
+"PIONEER-53"
+],
+[
+"Voyager 2",
+"Trapped Radiation Detector",
+"manages",
+"PIONEER-53"
+],
+[
+"Voyager 2",
+"Imaging Photopolarimeter",
+"manages",
+"PIONEER-53"
+],
+[
+"Pioneer Saturn",
+"Pioneer program",
+"is part of",
+"PIONEER-12"
+],
+[
+"Pioneer Saturn",
+"Pioneer program",
+"is part of",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Pioneer program",
+"is part of",
+"PIONEER-66"
+],
+[
+"Pioneer Saturn",
+"Saturn V rocket",
+"launches",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Rhea",
+"orbits",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Rhea",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Rhea",
+"orbits",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"Tethys",
+"orbits",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Tethys",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Tethys",
+"orbits",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"Dione",
+"orbits",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Dione",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Dione",
+"orbits",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"Iapetus",
+"orbits",
+"PIONEER-16"
+],
+[
+"Pioneer Saturn",
+"Iapetus",
+"orbits",
+"PIONEER-18"
+],
+[
+"Pioneer Saturn",
+"Iapetus",
+"orbits",
+"PIONEER-20"
+],
+[
+"Pioneer Saturn",
+"Pioneer-Saturn",
+"is part of",
+"PIONEER-21"
+],
+[
+"Pioneer Saturn",
+"Pioneer-Saturn",
+"is part of",
+"PIONEER-21"
+],
+[
+"Bendix Field Engineering Corp.",
+"Pioneer Saturn",
+"works on",
+"PIONEER-63"
+],
+[
+"Bendix Field Engineering Corp.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Edward J. Smith",
+"Pioneer Saturn",
+"Principal Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"Palmer Dyal",
+"Pioneer Saturn",
+"Co-Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"David S. Colburn",
+"Pioneer Saturn",
+"Co-Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"Charles Sonett",
+"Pioneer Saturn",
+"Co-Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"Douglas E. Jones",
+"Pioneer Saturn",
+"Co-Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"Paul J. Coleman, Jr.",
+"Pioneer Saturn",
+"Co-Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"Leverett Davis, Jr.",
+"Pioneer Saturn",
+"Co-Investigator, Magnetometer",
+"PIONEER-71"
+],
+[
+"Mario Acuna",
+"Pioneer Saturn",
+"Principal Investigator, Flux-Gate Magnetometer",
+"PIONEER-71"
+],
+[
+"John H. Wolfe",
+"Pioneer Saturn",
+"Principal Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"John H. Wolfe",
+"Pioneer Saturn",
+"Pioneer Project Scientist",
+"PIONEER-75"
+],
+[
+"Louis A. Frank",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"Reimer Lust",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"Devrie Intriligator",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"William C. Feldman",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"Harold R. Collard",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"John D. Mihalov",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"Darrell D. McKibben",
+"Pioneer Saturn",
+"Co-Investigator, Plasma Analyzer",
+"PIONEER-71"
+],
+[
+"Joseph J. O'Gallagher",
+"Pioneer Saturn",
+"Co-Investigator, Charged Particle Instrument",
+"PIONEER-71"
+],
+[
+"Anthony J. Tuzzolino",
+"Pioneer Saturn",
+"Co-Investigator, Charged Particle Instrument",
+"PIONEER-71"
+],
+[
+"Frank B. McDonald",
+"Pioneer Saturn",
+"Principal Investigator, Cosmic Ray Telescope",
+"PIONEER-71"
+],
+[
+"James H. Trainor",
+"Pioneer Saturn",
+"Co-Investigator, Cosmic Ray Telescope",
+"PIONEER-71"
+],
+[
+"Bonnard J. Teegarden",
+"Pioneer Saturn",
+"Co-Investigator, Cosmic Ray Telescope",
+"PIONEER-71"
+],
+[
+"William R. Webber",
+"Pioneer Saturn",
+"Co-Investigator, Cosmic Ray Telescope",
+"PIONEER-71"
+],
+[
+"Edmond C. Roelof",
+"Pioneer Saturn",
+"Co-Investigator, Cosmic Ray Telescope",
+"PIONEER-71"
+],
+[
+"James A. Van Allen",
+"Pioneer Saturn",
+"Principal Investigator, Geiger Tube Telescope",
+"PIONEER-73"
+],
+[
+"R. Walker Fillius",
+"Pioneer Saturn",
+"Principal Investigator, Trapped Radiation Detector",
+"PIONEER-73"
+],
+[
+"Carl E. McIlwain",
+"Pioneer Saturn",
+"Co-Investigator, Trapped Radiation Detector",
+"PIONEER-73"
+],
+[
+"William H. Kinard",
+"Pioneer Saturn",
+"Principal Investigator, Meteoroid Detector",
+"PIONEER-73"
+],
+[
+"Robert L. O'Neal",
+"Pioneer Saturn",
+"Co-Investigator, Meteoroid Detector",
+"PIONEER-73"
+],
+[
+"Jose M. Alvarez",
+"Pioneer Saturn",
+"Co-Investigator, Meteoroid Detector",
+"PIONEER-73"
+],
+[
+"Donald H. Humes",
+"Pioneer Saturn",
+"Co-Investigator, Meteoroid Detector",
+"PIONEER-73"
+],
+[
+"John D. Anderson",
+"Pioneer Saturn",
+"Principal Investigator, Pioneer 11 and the Deep Space Network",
+"PIONEER-73"
+],
+[
+"George W. Null",
+"Pioneer Saturn",
+"Co-Investigator, Pioneer 11 and the Deep Space Network",
+"PIONEER-73"
+],
+[
+"Darrell L. Judge",
+"Pioneer Saturn",
+"Principal Investigator, Ultraviolet Photometer",
+"PIONEER-73"
+],
+[
+"Robert W. Carlson",
+"Pioneer Saturn",
+"Co-Investigator, Ultraviolet Photometer",
+"PIONEER-73"
+],
+[
+"Tom Gehrels",
+"Pioneer Saturn",
+"Principal Investigator, Imaging Photopolarimeter",
+"PIONEER-73"
+],
+[
+"Martin Tomasko",
+"Pioneer Saturn",
+"Co-Investigator, Imaging Photopolarimeter",
+"PIONEER-73"
+],
+[
+"David L. Coffeen",
+"Pioneer Saturn",
+"Co-Investigator, Imaging Photopolarimeter",
+"PIONEER-73"
+],
+[
+"Charles Blenman, Jr.",
+"Pioneer Saturn",
+"Co-Investigator, Imaging Photopolarimeter",
+"PIONEER-73"
+],
+[
+"Charles E. KenKnight",
+"Pioneer Saturn",
+"Co-Investigator, Imaging Photopolarimeter",
+"PIONEER-73"
+],
+[
+"Robert F. Hummer",
+"Pioneer Saturn",
+"Co-Investigator, Imaging Photopolarimeter",
+"PIONEER-73"
+],
+[
+"Andrew Ingersoll",
+"Pioneer Saturn",
+"Principal Investigator, Infrared Radiometer",
+"PIONEER-73"
+],
+[
+"Gerry Neugebauer",
+"Pioneer Saturn",
+"Co-Investigator, Infrared Radiometer",
+"PIONEER-73"
+],
+[
+"Laurence M. Trafton",
+"Pioneer Saturn",
+"Co-Investigator, Infrared Radiometer",
+"PIONEER-73"
+],
+[
+"Arvydas J. Kliore",
+"Pioneer Saturn",
+"Principal Investigator",
+"PIONEER-75"
+],
+[
+"Gunnar Lindal",
+"Pioneer Saturn",
+"Co-Investigator",
+"PIONEER-75"
+],
+[
+"Dan L. Cain",
+"Pioneer Saturn",
+"Co-Investigator",
+"PIONEER-75"
+],
+[
+"Boris L. Seidel",
+"Pioneer Saturn",
+"Co-Investigator",
+"PIONEER-75"
+],
+[
+"Thomas A. Mutch",
+"Pioneer Saturn",
+"Associate Administrator for Space Science",
+"PIONEER-75"
+],
+[
+"Andrew J. Stofan",
+"Pioneer Saturn",
+"Deputy Associate Administrator for Space Science",
+"PIONEER-75"
+],
+[
+"Adrienne F. Timothy",
+"Pioneer Saturn",
+"Assistant Associate Administrator for Space Science",
+"PIONEER-75"
+],
+[
+"Angelo Guastaferro",
+"Pioneer Saturn",
+"Director, Planetary Programs",
+"PIONEER-75"
+],
+[
+"Fred D. Kochendorfer",
+"Pioneer Saturn",
+"Pioneer Program Manager",
+"PIONEER-75"
+],
+[
+"Albert G. Opp",
+"Pioneer Saturn",
+"Pioneer Program Scientist",
+"PIONEER-75"
+],
+[
+"William C. Schneider",
+"Pioneer Saturn",
+"Associate Administrator for Space Tracking and Data Systems",
+"PIONEER-75"
+],
+[
+"Charles A. Taylor",
+"Pioneer Saturn",
+"Director, Network Operations",
+"PIONEER-75"
+],
+[
+"Clarence A. Syvertson",
+"Pioneer Saturn",
+"Director",
+"PIONEER-75"
+],
+[
+"A. Thomas Young",
+"Pioneer Saturn",
+"Deputy Director",
+"PIONEER-75"
+],
+[
+"Dean Chapman",
+"Pioneer Saturn",
+"Director of Astronautics",
+"PIONEER-75"
+],
+[
+"Charles F. Hall",
+"Pioneer Saturn",
+"Pioneer Project Manager",
+"PIONEER-75"
+],
+[
+"Robert P. Hogan",
+"Pioneer Saturn",
+"Chief, Flight Operations",
+"PIONEER-75"
+],
+[
+"Henry Asch",
+"Pioneer Saturn",
+"Reliability and Quality Assurance",
+"PIONEER-75"
+],
+[
+"John W. Dyer",
+"Pioneer Saturn",
+"Chief, Mission Analysis",
+"PIONEER-75"
+],
+[
+"W. P. Spaulding Tracking and Data Systems Manager",
+"Pioneer Saturn",
+"Tracking and Data Systems Manager",
+"PIONEER-77"
+],
+[
+"Richard Miller",
+"Pioneer Saturn",
+"Pioneer Tracking and Data Systems Manager",
+"PIONEER-77"
+],
+[
+"Robert Ryan Pioneer Project Support Team Manager",
+"Pioneer Saturn",
+"Pioneer Project Support Team Manager",
+"PIONEER-77"
+],
+[
+"William E. Kirhofer",
+"Pioneer Saturn",
+"Navigation",
+"PIONEER-77"
+],
+[
+"David S. Gabriel",
+"Pioneer Saturn",
+"Director, Advanced Nuclear Systems and Projects Division",
+"PIONEER-77"
+],
+[
+"Glenn A. Newby Associate Director, Space Nuclear Systems Division",
+"Pioneer Saturn",
+"Associate Director, Space Nuclear Systems Division",
+"PIONEER-77"
+],
+[
+"Harold Jaffe",
+"Pioneer Saturn",
+"Manager, Isotope Flight Systems Office",
+"PIONEER-77"
+],
+[
+"Bernard J. O'Brien",
+"Pioneer Saturn",
+"Pioneer Project Manager",
+"PIONEER-77"
+],
+[
+"Thomas F. Groves",
+"Pioneer Saturn",
+"Pioneer Program Manager",
+"PIONEER-77"
+],
+[
+"Pat Barclay Deputy Pioneer Program Manager",
+"Pioneer Saturn",
+"Deputy Pioneer Program Manager",
+"PIONEER-77"
+],
+[
+"EMR Telemetry Division",
+"Pioneer Saturn",
+"supplies Weston Instruments, Inc. for",
+"PIONEER-78"
+],
+[
+"Edcliff Instrument Division",
+"Pioneer Saturn",
+"supplies Systron Donner for",
+"PIONEER-78"
+],
+[
+"Electronic Memories Division",
+"Pioneer Saturn",
+"supplies Electronic Memories and Magnetics Corp. for",
+"PIONEER-78"
+],
+[
+"Time Zero Corp.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"University of Chicago",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"University of Iowa, Iowa City",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"University of California at San Diego",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Analog Technology Corp.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Santa Barbara Research Center",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"General Electric Co.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Teledyne Isotopes",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Mound Laboratories",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Los Alamos Scientific Laboratory",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-78"
+],
+[
+"Thiokol Chemical Co.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"McDonnell Douglas Corp. Astronautics Co.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Rockwell International Rocketdyne Division",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Pratt and Whitney Aircraft Co.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"TRW Systems Group TRW, Inc.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Frequency Electronics, Inc.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"United Detector Technology, Inc.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Holex, Inc.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Allen Design",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Electra Midland Corp. Cermatrik Division",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Bendix Mosaic Fabrication Division",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Pressure Systems, Inc.",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Xerox Data Systems",
+"Pioneer Saturn",
+"supplies for",
+"PIONEER-79"
+],
+[
+"Chatsworth",
+"Pioneer Saturn",
+"supplies Teledyne Microwave for",
+"PIONEER-80"
+],
+[
+"Sunnyvale",
+"Pioneer Saturn",
+"supplies Yardney Electric Corp. for",
+"PIONEER-80"
+],
+[
+"Pawcatuck",
+"Pioneer Saturn",
+"supplies Siliconix, Inc. for",
+"PIONEER-80"
+],
+[
+"Santa Clara",
+"Pioneer Saturn",
+"supplies Amelco Semiconductor for",
+"PIONEER-80"
+],
+[
+"Mountain View",
+"Pioneer Saturn",
+"supplies Wakins-Johnson Co. for",
+"PIONEER-80"
+],
+[
+"Palo Alto",
+"Pioneer Saturn",
+"supplies Texas Instruments for",
+"PIONEER-80"
+],
+[
+"Dallas",
+"Pioneer Saturn",
+"supplies Data Products Corp. for",
+"PIONEER-80"
+],
+[
+"Woodland Hills",
+"Pioneer Saturn",
+"supplies Computer Communications, Inc. for",
+"PIONEER-80"
+],
+[
+"Inglewood",
+"Pioneer Saturn",
+"supplies Honeywell, Inc. for",
+"PIONEER-80"
+],
+[
+"Radiation Center",
+"Pioneer Saturn",
+"supplies Lexington for",
+"PIONEER-80"
+],
+[
+"Radio Frequency Transfer Switch",
+"Pioneer Saturn",
+"supplies Silver-Cadmium Battery Cells for",
+"PIONEER-80"
+],
+[
+"Integrated Circuits",
+"Pioneer Saturn",
+"supplies Traveling Wave Tube Amplifier for",
+"PIONEER-80"
+],
+[
+"Automatic Data Processing Line Printer",
+"Pioneer Saturn",
+"supplies Communication Stations for",
+"PIONEER-80"
+],
+[
+"Galileo",
+"Saturn's rings",
+"discovered",
+"PIONEER-6"
+],
+[
+"Galileo",
+"Titan IV",
+"launches",
+"PIONEER-58"
+],
+[
+"Galileo",
+"Space Telescope Science Institute",
+"is part of",
+"PIONEER-58"
+],
+[
+"Galileo",
+"Europa",
+"orbits",
+"PIONEER-58"
+],
+[
+"Galileo",
+"Io",
+"orbits",
+"PIONEER-58"
+],
+[
+"Galileo",
+"Ganymede",
+"orbits",
+"PIONEER-58"
+],
+[
+"Galileo",
+"Callisto",
+"orbits",
+"PIONEER-58"
+],
+[
+"Galileo Galilei",
+"Saturn's rings",
+"discovered",
+"PIONEER-35"
+],
+[
+"Christian Huygens",
+"Saturn's rings",
+"discovered",
+"PIONEER-35"
+],
+[
+"Fred D. Kochendorfer",
+"Pioneer program",
+"manages",
+"PIONEER-76"
+],
+[
+"Cassini",
+"Iapetus",
+"orbits",
+"PIONEER-36"
+],
+[
+"Rhea",
+"Saturn's sixth moon",
+"is part of",
+"PIONEER-19"
+],
+[
+"Cassini",
+"Rhea",
+"orbits",
+"PIONEER-36"
+],
+[
+"Tethys",
+"Saturn's fourth moon",
+"is part of",
+"PIONEER-19"
+],
+[
+"Cassini",
+"Tethys",
+"orbits",
+"PIONEER-36"
+],
+[
+"Dione",
+"Saturn's fifth moon",
+"is part of",
+"PIONEER-19"
+],
+[
+"Cassini",
+"Dione",
+"orbits",
+"PIONEER-36"
+],
+[
+"Cassini",
+"Hyperion",
+"orbits",
+"PIONEER-36"
+],
+[
+"Mimas",
+"Saturn's second moon",
+"is part of",
+"PIONEER-19"
+],
+[
+"Cassini",
+"Mimas",
+"orbits",
+"PIONEER-36"
+],
+[
+"Imaging Photopolarimeter",
+"University of Arizona, Tucson",
+"is part of",
+"PIONEER-57"
+],
+[
+"Tom Gehrels",
+"Imaging Photopolarimeter",
+"built",
+"PIONEER-74"
+],
+[
+"Pierre Guerin",
+"D ring",
+"discovered",
+"PIONEER-28"
+],
+[
+"interstellar medium",
+"universe",
+"is part of",
+"PIONEER-29"
+],
+[
+"Cassini",
+"Space Shuttle",
+"launches",
+"PIONEER-38"
+],
+[
+"Space Shuttle",
+"Cassini",
+"launches",
+"PIONEER-38"
+],
+[
+"Audouin Dollfus",
+"Janus",
+"discovered",
+"PIONEER-37"
+],
+[
+"Magnetometer",
+"Edward J. Smith",
+"manages",
+"PIONEER-71"
+],
+[
+"Flux-Gate Magnetometer",
+"Magnetometer",
+"is part of",
+"PIONEER-71"
+],
+[
+"plasma analyzer",
+"Magnetometer",
+"is part of",
+"PIONEER-71"
+],
+[
+"Mario Acuna",
+"Flux-Gate Magnetometer",
+"leads",
+"PIONEER-71"
+],
+[
+"University of Chicago",
+"plasma analyzer",
+"built",
+"PIONEER-54"
+],
+[
+"plasma analyzer",
+"Charged Particle Composition Instrument",
+"is part of",
+"PIONEER-54"
+],
+[
+"plasma analyzer",
+"Radiation Belts and Cosmic Rays instrument",
+"is part of",
+"PIONEER-54"
+],
+[
+"plasma analyzer",
+"scientific instruments",
+"is part of",
+"PIONEER-65"
+],
+[
+"John H. Wolfe",
+"plasma analyzer",
+"leads",
+"PIONEER-71"
+],
+[
+"Cosmic Ray Telescope",
+"Galaxy",
+"is part of",
+"PIONEER-55"
+],
+[
+"Cosmic Ray Telescope",
+"scientific instruments",
+"is part of",
+"PIONEER-65"
+],
+[
+"Frank B. McDonald",
+"Cosmic Ray Telescope",
+"built",
+"PIONEER-72"
+],
+[
+"William R. Webber",
+"Cosmic Ray Telescope",
+"built",
+"PIONEER-72"
+],
+[
+"Edmond C. Roelof",
+"Cosmic Ray Telescope",
+"built",
+"PIONEER-72"
+],
+[
+"Louis A. Frank",
+"Charged Particle Instrument",
+"built",
+"PIONEER-72"
+],
+[
+"John D. Mihalov",
+"Charged Particle Instrument",
+"built",
+"PIONEER-72"
+],
+[
+"Darrell D. McKibben",
+"Charged Particle Instrument",
+"built",
+"PIONEER-72"
+],
+[
+"University of Chicago",
+"Charged Particle Instrument",
+"supplies",
+"PIONEER-78"
+],
+[
+"University of California at San Diego",
+"Trapped Radiation Detector",
+"built",
+"PIONEER-56"
+],
+[
+"Trapped Radiation Detector",
+"Dust, Meteoroids and Interplanetary Dust",
+"is part of",
+"PIONEER-56"
+],
+[
+"R. Walker Fillius",
+"Trapped Radiation Detector",
+"built",
+"PIONEER-73"
+],
+[
+"Carl E. McIlwain",
+"Trapped Radiation Detector",
+"built",
+"PIONEER-73"
+],
+[
+"Ultraviolet Photometer",
+"University of Southern California, Los Angeles",
+"is part of",
+"PIONEER-57"
+],
+[
+"Darrell L. Judge",
+"Ultraviolet Photometer",
+"built",
+"PIONEER-74"
+],
+[
+"James A. Van Allen",
+"Geiger Tube Telescope",
+"built",
+"PIONEER-73"
+],
+[
+"University of Iowa, Iowa City",
+"Geiger Tube Telescope",
+"supplies",
+"PIONEER-78"
+],
+[
+"University of Chicago",
+"Charged Particle Composition Instrument",
+"built",
+"PIONEER-54"
+],
+[
+"Charged Particle Composition Instrument",
+"University of Chicago",
+"is part of",
+"PIONEER-54"
+],
+[
+"University of Chicago",
+"Radiation Belts and Cosmic Rays instrument",
+"built",
+"PIONEER-54"
+],
+[
+"Anthony J. Tuzzolino",
+"University of Chicago",
+"works at",
+"PIONEER-71"
+],
+[
+"Geiger Tube Telescopes",
+"University of Iowa, Iowa City",
+"is part of",
+"PIONEER-55"
+],
+[
+"Geiger Tube Telescopes",
+"Saturn's proposed radiation belts",
+"is part of",
+"PIONEER-55"
+],
+[
+"Louis A. Frank",
+"University of Iowa, Iowa City",
+"works at",
+"PIONEER-71"
+],
+[
+"James A. Van Allen",
+"University of Iowa, Iowa City",
+"works at",
+"PIONEER-73"
+],
+[
+"University of California at San Diego",
+"General Electric Co.",
+"is part of",
+"PIONEER-56"
+],
+[
+"R. Walker Fillius",
+"University of California at San Diego",
+"works at",
+"PIONEER-73"
+],
+[
+"Carl E. McIlwain",
+"University of California at San Diego",
+"works at",
+"PIONEER-73"
+],
+[
+"General Electric Co.",
+"Asteroid-Meteoroid Detector",
+"built",
+"PIONEER-56"
+],
+[
+"General Electric Co.",
+"Battery cells",
+"built",
+"TIROS-28"
+],
+[
+"General Electric Co.",
+"TIROS-M",
+"supplies Battery cells for",
+"TIROS-28"
+],
+[
+"Asteroid-Meteoroid Detector",
+"Dust, Meteoroids and Interplanetary Dust",
+"is part of",
+"PIONEER-56"
+],
+[
+"Robert W. Carlson",
+"University of Southern California, Los Angeles",
+"works at",
+"PIONEER-74"
+],
+[
+"Robert W. Carlson",
+"University of Southern California, Los Angeles",
+"works at",
+"PIONEER-73"
+],
+[
+"Devrie Intriligator",
+"University of Southern California, Los Angeles",
+"works at",
+"PIONEER-71"
+],
+[
+"Darrell L. Judge",
+"University of Southern California, Los Angeles",
+"works at",
+"PIONEER-73"
+],
+[
+"Martin Tomasko",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-74"
+],
+[
+"Martin Tomasko",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-73"
+],
+[
+"Charles Sonett",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-71"
+],
+[
+"Tom Gehrels",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-73"
+],
+[
+"David L. Coffeen",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-73"
+],
+[
+"Charles Blenman, Jr.",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-73"
+],
+[
+"Charles E. KenKnight",
+"University of Arizona, Tucson",
+"works at",
+"PIONEER-73"
+],
+[
+"telescope",
+"instrument",
+"is part of",
+"PIONEER-59"
+],
+[
+"photoelectric sensor",
+"instrument",
+"is part of",
+"PIONEER-59"
+],
+[
+"Ralph E. Miller",
+"California Institute of Technology, Pasadena",
+"is part of",
+"PIONEER-66"
+],
+[
+"Gerry Neugebauer",
+"California Institute of Technology, Pasadena",
+"works at",
+"PIONEER-74"
+],
+[
+"Gerry Neugebauer",
+"California Institute of Technology, Pasadena",
+"works at",
+"PIONEER-73"
+],
+[
+"Leverett Davis, Jr.",
+"California Institute of Technology, Pasadena",
+"works at",
+"PIONEER-71"
+],
+[
+"Andrew Ingersoll",
+"California Institute of Technology, Pasadena",
+"works at",
+"PIONEER-73"
+],
+[
+"Instituto Nacional de Tecnica Aerospacial",
+"Madrid facilities",
+"manages",
+"PIONEER-63"
+],
+[
+"S. Ichtiaque Rasool",
+"NASA Headquarters",
+"built",
+"PIONEER-75"
+],
+[
+"NASA Headquarters",
+"Office of Space Science",
+"is part of",
+"PIONEER-76"
+],
+[
+"Leon Dondey",
+"NASA Headquarters",
+"is part of",
+"SAS-22"
+],
+[
+"Gerald M. Truszynski",
+"NASA Headquarters",
+"works at",
+"SAS-22"
+],
+[
+"Dr. John E. Naugle",
+"NASA Headquarters",
+"works at",
+"TIROS-27"
+],
+[
+"Dr. John E. Naugle",
+"NASA Headquarters",
+"works at",
+"TIROS-27"
+],
+[
+"John M. DeNoyer",
+"NASA Headquarters",
+"works at",
+"TIROS-27"
+],
+[
+"Michael L. Garbacz",
+"NASA Headquarters",
+"works at",
+"TIROS-27"
+],
+[
+"Joseph B. Mahon",
+"NASA Headquarters",
+"works at",
+"TIROS-27"
+],
+[
+"I. T. Gillam",
+"NASA Headquarters",
+"works at",
+"TIROS-27"
+],
+[
+"Thomas A. Mutch",
+"NASA Headquarters",
+"works at",
+"PIONEER-75"
+],
+[
+"Andrew J. Stofan",
+"NASA Headquarters",
+"works at",
+"PIONEER-75"
+],
+[
+"Adrienne F. Timothy",
+"NASA Headquarters",
+"works at",
+"PIONEER-75"
+],
+[
+"Angelo Guastaferro",
+"NASA Headquarters",
+"works at",
+"PIONEER-75"
+],
+[
+"Fred D. Kochendorfer",
+"NASA Headquarters",
+"works at",
+"PIONEER-75"
+],
+[
+"Albert G. Opp",
+"NASA Headquarters",
+"works at",
+"PIONEER-75"
+],
+[
+"Bendix Mosaic Fabrication Division",
+"Bendix Field Engineering Corp.",
+"is part of",
+"PIONEER-79"
+],
+[
+"Thomas F. Groves",
+"Bendix Field Engineering Corp.",
+"works at",
+"PIONEER-77"
+],
+[
+"Pat Barclay Deputy Pioneer Program Manager",
+"Bendix Field Engineering Corp.",
+"works at",
+"PIONEER-77"
+],
+[
+"Australian Department of Supply",
+"Canberra station",
+"manages",
+"PIONEER-63"
+],
+[
+"asteroid-meteoroid telescopes",
+"scientific instruments",
+"is part of",
+"PIONEER-65"
+],
+[
+"meteoroid sensors",
+"scientific instruments",
+"is part of",
+"PIONEER-65"
+],
+[
+"magnetometer sensors",
+"scientific instruments",
+"is part of",
+"PIONEER-65"
+],
+[
+"John H. Wolfe",
+"Charles F. Hall",
+"supplies",
+"PIONEER-76"
+],
+[
+"William R. Webber",
+"University of New Hampshire, Durham",
+"works at",
+"PIONEER-71"
+],
+[
+"Edmond C. Roelof",
+"University of New Hampshire, Durham",
+"works at",
+"PIONEER-71"
+],
+[
+"William C. Feldman",
+"Los Alamos Scientific Laboratory",
+"works at",
+"PIONEER-71"
+],
+[
+"Santa Barbara Research Center",
+"scanning radiometers",
+"built",
+"TIROS-28"
+],
+[
+"Robert F. Hummer",
+"Santa Barbara Research Center",
+"works at",
+"PIONEER-73"
+],
+[
+"Santa Barbara Research Center",
+"TIROS-M",
+"supplies Subsidiary of Hughes Aircraft Co. for",
+"TIROS-28"
+],
+[
+"Laurence M. Trafton",
+"University of Texas, Austin",
+"works at",
+"PIONEER-74"
+],
+[
+"Laurence M. Trafton",
+"University of Texas, Austin",
+"works at",
+"PIONEER-73"
+],
+[
+"S. Ichtiaque Rasool",
+"NASA Headquarters, Washington, D.C.",
+"works at",
+"PIONEER-75"
+],
+[
+"Thomas A. Mutch",
+"Andrew J. Stofan",
+"supplies",
+"PIONEER-76"
+],
+[
+"Charles F. Hall",
+"Pioneer Project",
+"manages",
+"PIONEER-76"
+],
+[
+"Richard Miller",
+"Robert Ryan Pioneer Project Support Team Manager",
+"supplies",
+"PIONEER-77"
+],
+[
+"William E. Kirhofer",
+"Navigation",
+"supplies",
+"PIONEER-77"
+],
+[
+"David S. Gabriel",
+"Glenn A. Newby Associate Director, Space Nuclear Systems Division",
+"supplies",
+"PIONEER-77"
+],
+[
+"David S. Gabriel",
+"DOE",
+"works at",
+"PIONEER-77"
+],
+[
+"Glenn A. Newby Associate Director, Space Nuclear Systems Division",
+"DOE",
+"works at",
+"PIONEER-77"
+],
+[
+"Bernard J. O'Brien",
+"Pioneer Project Manager",
+"supplies",
+"PIONEER-77"
+],
+[
+"Bernard J. O'Brien",
+"TRW",
+"works at",
+"PIONEER-77"
+],
+[
+"Thomas F. Groves",
+"Pat Barclay Deputy Pioneer Program Manager",
+"supplies",
+"PIONEER-77"
+],
+[
+"PIONEER SATURN CONTRACTORS",
+"Weston Instruments, Inc.",
+"is part of",
+"PIONEER-78"
+],
+[
+"Weston Instruments, Inc.",
+"Telemetry Decommutation Display Equipment",
+"supplies",
+"PIONEER-78"
+],
+[
+"Systron Donner",
+"Despin Sensor Assembly",
+"supplies",
+"PIONEER-78"
+],
+[
+"Electronic Memories and Magnetics Corp.",
+"Memory Storage Units",
+"supplies",
+"PIONEER-78"
+],
+[
+"Time Zero Corp.",
+"Plasma Analyzer and Magnetometer Electronics",
+"supplies",
+"PIONEER-78"
+],
+[
+"Thiokol Chemical Co.",
+"McDonnell Douglas Corp. Astronautics Co.",
+"supplies",
+"PIONEER-79"
+],
+[
+"Pratt and Whitney Aircraft Co.",
+"TRW Systems Group TRW, Inc.",
+"supplies",
+"PIONEER-79"
+],
+[
+"Frequency Electronics, Inc.",
+"United Detector Technology, Inc.",
+"supplies",
+"PIONEER-79"
+],
+[
+"Allen Design",
+"Electra Midland Corp. Cermatrik Division",
+"supplies",
+"PIONEER-79"
+],
+[
+"Wavecom, Inc.",
+"Diplexer Assemblies",
+"built",
+"PIONEER-80"
+],
+[
+"Teledyne Microwave",
+"Traveling Wave Tube Amplifier",
+"built",
+"PIONEER-80"
+],
+[
+"Yardney Electric Corp.",
+"Silver-Cadmium Battery Cells",
+"built",
+"PIONEER-80"
+],
+[
+"Siliconix, Inc.",
+"Integrated Circuits",
+"built",
+"PIONEER-80"
+],
+[
+"Amelco Semiconductor",
+"Integrated Circuits",
+"built",
+"PIONEER-80"
+],
+[
+"Wakins-Johnson Co.",
+"Integrated Circuits",
+"built",
+"PIONEER-80"
+],
+[
+"Texas Instruments",
+"Integrated Circuits",
+"built",
+"PIONEER-80"
+],
+[
+"Texas Instruments",
+"Solar cells",
+"built",
+"TIROS-28"
+],
+[
+"Texas Instruments",
+"TIROS-M",
+"supplies Solar cells for",
+"TIROS-28"
+],
+[
+"Data Products Corp.",
+"Automatic Data Processing Line Printer",
+"built",
+"PIONEER-80"
+],
+[
+"SAS-A",
+"High Energy Astronomy",
+"is part of",
+"SAS-1"
+],
+[
+"SAS-A",
+"Project, Experiment and Launch Team",
+"is part of",
+"SAS-1"
+],
+[
+"Project, Experiment and Launch Team",
+"SAS-A",
+"manages",
+"SAS-1"
+],
+[
+"SAS-A",
+"Explorer series",
+"is part of",
+"SAS-2"
+],
+[
+"Italian space engineers",
+"SAS-A",
+"launches",
+"SAS-2"
+],
+[
+"SAS-A",
+"San Marco launch site",
+"launches",
+"SAS-18"
+],
+[
+"X-RAY EXPERIMENT",
+"SAS-A",
+"is part of",
+"SAS-18"
+],
+[
+"MITS",
+"SAS-A",
+"is part of",
+"SAS-30"
+],
+[
+"NASA Headquarters, Washington, D.C.",
+"SAS-A",
+"(Program Direction)",
+"SAS-22"
+],
+[
+"Dr. John E. Naugle",
+"SAS-A",
+"Associate Administrator for Space Science & Applications",
+"SAS-22"
+],
+[
+"Jesse L. Mitchell",
+"SAS-A",
+"Director, Physics and Astronomy Programs",
+"SAS-22"
+],
+[
+"John R. Hotlz",
+"SAS-A",
+"Program Manager",
+"SAS-22"
+],
+[
+"Dr. Nancy Roman",
+"SAS-A",
+"Program Scientist",
+"SAS-22"
+],
+[
+"Leon Dondey",
+"SAS-A",
+"Program Engineer",
+"SAS-22"
+],
+[
+"Joseph B. Mahon",
+"SAS-A",
+"Director, Launch Vehicles and Propulsion Programs",
+"SAS-22"
+],
+[
+"Robert W. Manville",
+"SAS-A",
+"Program Manager, Small Vehicles and International Projects",
+"SAS-22"
+],
+[
+"Paul E. Goozh",
+"SAS-A",
+"Scout Program Manager",
+"SAS-22"
+],
+[
+"Gerald M. Truszynski",
+"SAS-A",
+"Associate Administrator for Tracking and Data Acquisition",
+"SAS-22"
+],
+[
+"James C. Bavely",
+"SAS-A",
+"Chief of Network Operations, OTDA",
+"SAS-22"
+],
+[
+"John F. Clark",
+"SAS-A",
+"Director",
+"SAS-22"
+],
+[
+"Daniel G. Mazur",
+"SAS-A",
+"Director of Technology",
+"SAS-22"
+],
+[
+"Mrs. Marjorie Townsend",
+"SAS-A",
+"Project Scientist",
+"SAS-22"
+],
+[
+"Ronald K. Browning",
+"SAS-A",
+"Spacecraft Manager",
+"SAS-22"
+],
+[
+"Donald Wrublik",
+"SAS-A",
+"Project Operations and Experiment Manager",
+"SAS-22"
+],
+[
+"Merrick Shawe",
+"SAS-A",
+"Tracking Scientist",
+"SAS-22"
+],
+[
+"Thomas Ryan",
+"SAS-A",
+"Tracking and Data Systems Manager",
+"SAS-22"
+],
+[
+"R. D. English",
+"SAS-A",
+"Head, Scout Project Office",
+"SAS-23"
+],
+[
+"L. R. Foster",
+"SAS-A",
+"Head, Scout Operations",
+"SAS-23"
+],
+[
+"C. W. Winters",
+"SAS-A",
+"Head, Launch Operations",
+"SAS-23"
+],
+[
+"D. M. Smith, Jr.",
+"SAS-A",
+"Mechanical Systems",
+"SAS-23"
+],
+[
+"W. L. Sullivan",
+"SAS-A",
+"Fluid Systems",
+"SAS-23"
+],
+[
+"R. P. Parks",
+"SAS-A",
+"Electrical Systems",
+"SAS-23"
+],
+[
+"L. R. Tant",
+"SAS-A",
+"Scout Payload Coordinator",
+"SAS-23"
+],
+[
+"Professor Luigi Broglio",
+"SAS-A",
+"Director, Centro Ricerche Aerospaziali",
+"SAS-23"
+],
+[
+"Professor Luigi Broglio",
+"SAS-A",
+"Director CRA",
+"SAS-31"
+],
+[
+"Professor Carlo Buongiorno",
+"SAS-A",
+"Centro Ricerche Aerospaziali",
+"SAS-23"
+],
+[
+"Professor Carlo Buongiorno",
+"SAS-A",
+"Programs Office Manager",
+"SAS-31"
+],
+[
+"Professor Michele Sirinian",
+"SAS-A",
+"San Marco Launch Crew Director",
+"SAS-23"
+],
+[
+"Professor Michele Sirinian",
+"SAS-A",
+"Range Supervisor and Launch Crew Director",
+"SAS-31"
+],
+[
+"Dr. Riccardo Giacconi",
+"SAS-A",
+"Principal Investigator",
+"SAS-23"
+],
+[
+"Dr. Edwin Kellogg",
+"SAS-A",
+"Co-experimenter",
+"SAS-23"
+],
+[
+"Dr. Herbert Gursky",
+"SAS-A",
+"Co-experimenter",
+"SAS-23"
+],
+[
+"Gerald Austin",
+"SAS-A",
+"Program Manager",
+"SAS-23"
+],
+[
+"Harvey Tananbaum",
+"SAS-A",
+"Co-experimenter",
+"SAS-23"
+],
+[
+"Henry Riblet",
+"SAS-A",
+"Project Engineer",
+"SAS-23"
+],
+[
+"Joseph Nagrant",
+"SAS-A",
+"Payload Engineer",
+"SAS-23"
+],
+[
+"Frederick F. Mobley",
+"SAS-A",
+"Project Scientist",
+"SAS-23"
+],
+[
+"Ugo Ponzi",
+"SAS-A",
+"Programs Office",
+"SAS-31"
+],
+[
+"Gennaro Orsi",
+"SAS-A",
+"Range Activity Coordinator",
+"SAS-31"
+],
+[
+"Giuseppe Spampinato",
+"SAS-A",
+"Test Conductor",
+"SAS-31"
+],
+[
+"Gianfranco Manarini",
+"SAS-A",
+"Vehicle Engineer Supervisor",
+"SAS-31"
+],
+[
+"Giuseppe Li Gotti",
+"SAS-A",
+"Range Safety Officer",
+"SAS-31"
+],
+[
+"Vincenzo Ambrogini",
+"SAS-A",
+"Guidance Engineer",
+"SAS-31"
+],
+[
+"Salvatore Paracchini",
+"SAS-A",
+"Meteorology Service",
+"SAS-31"
+],
+[
+"Alfio Maggiore",
+"SAS-A",
+"Instrumentation Engineer",
+"SAS-31"
+],
+[
+"Aldo Marasca",
+"SAS-A",
+"Electric Power Engineer",
+"SAS-31"
+],
+[
+"Raffaele Virno Lamberti",
+"SAS-A",
+"Electric and Pyrotechnic Engineer",
+"SAS-31"
+],
+[
+"Filippo Brunelleschi",
+"SAS-A",
+"Range Coordinator",
+"SAS-31"
+],
+[
+"Adriano Fantoni",
+"SAS-A",
+"Quality Control Engineer",
+"SAS-31"
+],
+[
+"Giuseppe Pinzari",
+"SAS-A",
+"Platforms Mechanical Services Engineer",
+"SAS-31"
+],
+[
+"Enrico Remiddi",
+"SAS-A",
+"TV Supervisor",
+"SAS-31"
+],
+[
+"Lamberto Celletti",
+"SAS-A",
+"Chief Engineer",
+"SAS-31"
+],
+[
+"Enrico Civitella",
+"SAS-A",
+"Internal Communications System",
+"SAS-31"
+],
+[
+"Com. Wolfango Mandini",
+"SAS-A",
+"Consultant",
+"SAS-31"
+],
+[
+"Giorgio Ravelli",
+"SAS-A",
+"Chief, Electric Laboratory and Tracking Laboratory",
+"SAS-31"
+],
+[
+"Antonio Quintilli",
+"SAS-A",
+"Station Head",
+"SAS-31"
+],
+[
+"High Energy Astronomy",
+"SAS-A Mission Objectives",
+"is part of",
+"SAS-1"
+],
+[
+"Small Astronomy Satellite-A",
+"Explorer series",
+"is part of",
+"SAS-2"
+],
+[
+"X-ray Explorer",
+"Explorer series",
+"is part of",
+"SAS-2"
+],
+[
+"Small Astronomy Satellite-A",
+"Delta rocket",
+"launches",
+"SAS-8"
+],
+[
+"Small Astronomy Satellite-A",
+"control section",
+"supplies",
+"SAS-12"
+],
+[
+"Small Astronomy Satellite-A",
+"X-RAY EXPERIMENT",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"STAR SENSOR",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"SUN SENSOR",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"COMMAND ANTENNA",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"TELEMETRY ANTENNA",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"SPACECRAFT CONTROL SECTION",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"SHUTTER ACTIVATOR",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"WINDOW",
+"is part of",
+"SAS-13"
+],
+[
+"Small Astronomy Satellite-A",
+"San Marco Equatorial launch platform",
+"launches",
+"SAS-25"
+],
+[
+"X-ray Explorer",
+"East African time",
+"is part of",
+"SAS-3"
+],
+[
+"X-ray Explorer",
+"EST",
+"is part of",
+"SAS-3"
+],
+[
+"satellite",
+"X-ray Explorer",
+"is part of",
+"SAS-4"
+],
+[
+"U.S.",
+"X-ray Explorer",
+"launches",
+"SAS-5"
+],
+[
+"Italy",
+"X-ray Explorer",
+"launches",
+"SAS-5"
+],
+[
+"X-ray Explorer",
+"Small Astronomy Satellite program",
+"is part of",
+"SAS-6"
+],
+[
+"X-ray Explorer",
+"Small Astronomy Satellite program",
+"is part of",
+"SAS-10"
+],
+[
+"Scout rocket",
+"X-ray Explorer",
+"launches",
+"SAS-6"
+],
+[
+"X-ray Explorer",
+"International tracking and data acquisition support",
+"is part of",
+"SAS-20"
+],
+[
+"X-ray Explorer",
+"Sun shades",
+"is part of",
+"SAS-20"
+],
+[
+"X-ray Explorer",
+"STAR SENSOR",
+"is part of",
+"SAS-20"
+],
+[
+"X-ray Explorer",
+"X-ray equipment",
+"is part of",
+"SAS-20"
+],
+[
+"APT camera subsystem",
+"satellite",
+"is part of",
+"TIROS-17"
+],
+[
+"AVCS camera subsystem",
+"satellite",
+"is part of",
+"TIROS-17"
+],
+[
+"CDA stations",
+"satellite",
+"supplies",
+"TIROS-17"
+],
+[
+"command subsystem",
+"satellite",
+"is part of",
+"TIROS-17"
+],
+[
+"sounding rocket",
+"rocket experiment",
+"is part of",
+"SAS-4"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"sounding rocket",
+"launches",
+"SAS-9"
+],
+[
+"sounding rocket",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"launches",
+"SAS-9"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"sounding rocket",
+"built",
+"SAS-9"
+],
+[
+"sounding rocket",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"launches",
+"SAS-9"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"San Marco II satellite",
+"built",
+"SAS-26"
+],
+[
+"San Marco Range",
+"San Marco II satellite",
+"launches",
+"SAS-26"
+],
+[
+"Universita degli Studi di Roma",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"manages",
+"SAS-5"
+],
+[
+"Universita degli Studi di Roma",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"is part of",
+"SAS-29"
+],
+[
+"Universita degli Studi di Roma",
+"CRA Headquarters",
+"built",
+"SAS-31"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"San Marco Range",
+"built",
+"SAS-26"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"San Marco Range",
+"built",
+"SAS-29"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"San Marco Range",
+"built",
+"SAS-29"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"MITS",
+"built",
+"SAS-26"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"MITS",
+"supplies",
+"SAS-30"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"Scout launch complex",
+"built",
+"SAS-26"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"Ground Support Equipment",
+"built",
+"SAS-27"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"San Marco II",
+"built",
+"SAS-29"
+],
+[
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"ELDO STV",
+"built",
+"SAS-29"
+],
+[
+"Kenyan Government",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"leads",
+"SAS-29"
+],
+[
+"Italian government",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"leads",
+"SAS-29"
+],
+[
+"San Marco Range Base Camp",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"is part of",
+"SAS-30"
+],
+[
+"Professor Luigi Broglio",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Professor Carlo Buongiorno",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Ugo Ponzi",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Gennaro Orsi",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Professor Michele Sirinian",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Giuseppe Spampinato",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Gianfranco Manarini",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Giuseppe Li Gotti",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Vincenzo Ambrogini",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Salvatore Paracchini",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Alfio Maggiore",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Aldo Marasca",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Raffaele Virno Lamberti",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Filippo Brunelleschi",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Adriano Fantoni",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Giuseppe Pinzari",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Enrico Remiddi",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Lamberto Celletti",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Enrico Civitella",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Com. Wolfango Mandini",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Mr. Salvatore Romano",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Tommaso Giacomelli",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Giorgio Ravelli",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"Antonio Quintilli",
+"CENTRO RICERCHE AEROSPAZIALI, UNIVERSITA DEGLI STUDI DI ROMA",
+"works at",
+"SAS-31"
+],
+[
+"San Marco platform",
+"Italy",
+"is part of",
+"SAS-6"
+],
+[
+"La Spezia",
+"Italy",
+"is part of",
+"SAS-27"
+],
+[
+"Small Astronomy Satellite program",
+"NASA's Office of Space Science and Applications",
+"is part of",
+"SAS-6"
+],
+[
+"SAS program",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"is part of",
+"SAS-7"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"X-ray astronomy instrument",
+"built",
+"SAS-14"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"experiment package",
+"built",
+"SAS-14"
+],
+[
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"Cambridge, Mass.",
+"is part of",
+"SAS-14"
+],
+[
+"Dr. Riccardo Giacconi",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"works at",
+"SAS-23"
+],
+[
+"Dr. Edwin Kellogg",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"works at",
+"SAS-23"
+],
+[
+"Dr. Herbert Gursky",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"works at",
+"SAS-23"
+],
+[
+"Gerald Austin",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"works at",
+"SAS-23"
+],
+[
+"Harvey Tananbaum",
+"American Science & Engineering Co., Inc., Cambridge, Mass.",
+"works at",
+"SAS-23"
+],
+[
+"Virgo A",
+"M87",
+"is part of",
+"SAS-10"
+],
+[
+"aluminum shell",
+"control section",
+"is part of",
+"SAS-12"
+],
+[
+"internal wheel",
+"attitude control system",
+"is part of",
+"SAS-12"
+],
+[
+"electromagnet",
+"attitude control system",
+"is part of",
+"SAS-12"
+],
+[
+"manned spacecraft",
+"X-ray astronomy instrument",
+"is part of",
+"SAS-14"
+],
+[
+"X-ray detector",
+"experiment half",
+"is part of",
+"SAS-14"
+],
+[
+"mechanical collimator",
+"experiment half",
+"is part of",
+"SAS-14"
+],
+[
+"processing electronics",
+"experiment half",
+"is part of",
+"SAS-14"
+],
+[
+"University of Rome, Aerospace Research Center",
+"Italian government",
+"is part of",
+"SAS-16"
+],
+[
+"Professor Luigi Broglio",
+"University of Rome, Aerospace Research Center",
+"works at",
+"SAS-23"
+],
+[
+"Professor Carlo Buongiorno",
+"University of Rome, Aerospace Research Center",
+"works at",
+"SAS-23"
+],
+[
+"Professor Michele Sirinian",
+"University of Rome, Aerospace Research Center",
+"works at",
+"SAS-23"
+],
+[
+"San Marco launch platform",
+"Ascension Island",
+"is part of",
+"SAS-19"
+],
+[
+"Santa Rita",
+"San Marco Launch complex",
+"is part of",
+"SAS-16"
+],
+[
+"San Marco Launch complex",
+"Santa Rita",
+"is part of",
+"SAS-28"
+],
+[
+"Nuovo Pignone",
+"Santa Rita",
+"built",
+"SAS-16"
+],
+[
+"ENI",
+"Santa Rita",
+"supplies",
+"SAS-27"
+],
+[
+"Santa Rita",
+"Scout C",
+"launches",
+"SAS-28"
+],
+[
+"Santa Rita",
+"Algol III",
+"launches",
+"SAS-28"
+],
+[
+"San Marco Launch complex",
+"San Marco Range",
+"is part of",
+"SAS-28"
+],
+[
+"NASA Communications System",
+"NASCOM",
+"is part of",
+"SAS-18"
+],
+[
+"CNES",
+"Brazzaville",
+"manages",
+"SAS-18"
+],
+[
+"Kourou",
+"French Guiana",
+"is part of",
+"SAS-19"
+],
+[
+"Brassaville",
+"The Congo",
+"is part of",
+"SAS-19"
+],
+[
+"Kenya",
+"Africa",
+"is part of",
+"SAS-19"
+],
+[
+"Mombasa",
+"Kenya",
+"is part of",
+"SAS-27"
+],
+[
+"Formosa Bay",
+"Kenya",
+"is part of",
+"SAS-27"
+],
+[
+"Ngomeni",
+"Kenya",
+"is part of",
+"SAS-27"
+],
+[
+"International tracking and data acquisition support",
+"ground stations",
+"is part of",
+"SAS-20"
+],
+[
+"Third Orbit",
+"Subsequent Orbits",
+"is part of",
+"SAS-21"
+],
+[
+"Third Orbit",
+"Subsequent Orbits",
+"leads",
+"SAS-21"
+],
+[
+"Subsequent Orbits",
+"Third Orbit",
+"is part of",
+"SAS-21"
+],
+[
+"Dr. John E. Naugle",
+"Jesse L. Mitchell",
+"supplies",
+"SAS-22"
+],
+[
+"Dr. John E. Naugle",
+"TIROS-M",
+"Associate Administrator for Space Science and Applications",
+"TIROS-27"
+],
+[
+"John R. Hotlz",
+"Joseph B. Mahon",
+"manages",
+"SAS-22"
+],
+[
+"Joseph B. Mahon",
+"TIROS-M",
+"Director, Launch Vehicle and Propulsion Programs",
+"TIROS-27"
+],
+[
+"Robert W. Manville",
+"Paul E. Goozh",
+"manages",
+"SAS-22"
+],
+[
+"R. D. English",
+"Scout Project Office",
+"supplies",
+"SAS-23"
+],
+[
+"L. R. Foster",
+"Scout Operations",
+"supplies",
+"SAS-23"
+],
+[
+"C. W. Winters",
+"Launch Operations",
+"supplies",
+"SAS-23"
+],
+[
+"D. M. Smith, Jr.",
+"Mechanical Systems",
+"supplies",
+"SAS-23"
+],
+[
+"W. L. Sullivan",
+"Fluid Systems",
+"supplies",
+"SAS-23"
+],
+[
+"R. P. Parks",
+"Electrical Systems",
+"supplies",
+"SAS-23"
+],
+[
+"L. R. Tant",
+"Scout Payload Coordinator",
+"supplies",
+"SAS-23"
+],
+[
+"San Marco Range",
+"Scout C",
+"launches",
+"SAS-28"
+],
+[
+"San Marco Range",
+"Algol III",
+"launches",
+"SAS-28"
+],
+[
+"San Marco Range",
+"Professor Michele Sirinian",
+"built",
+"SAS-31"
+],
+[
+"Giuseppe Spampinato",
+"San Marco Range",
+"built",
+"SAS-31"
+],
+[
+"Minitrack",
+"MITS",
+"is part of",
+"SAS-30"
+],
+[
+"Scout C",
+"scientific satellites",
+"launches",
+"SAS-28"
+],
+[
+"Algol III",
+"scientific satellites",
+"launches",
+"SAS-28"
+],
+[
+"CRA Headquarters",
+"Professor Luigi Broglio",
+"built",
+"SAS-31"
+],
+[
+"Communication Systems",
+"Lamberto Celletti",
+"built",
+"SAS-31"
+],
+[
+"Marine Operations",
+"Com. Wolfango Mandini",
+"built",
+"SAS-31"
+],
+[
+"Logistics and Ground Operations",
+"Mr. Salvatore Romano",
+"built",
+"SAS-31"
+],
+[
+"MITS Station",
+"Giorgio Ravelli",
+"built",
+"SAS-31"
+],
+[
+"TIROS-M",
+"Delta Launch Vehicle",
+"is part of",
+"TIROS-1"
+],
+[
+"Delta Launch Vehicle",
+"TIROS-M",
+"launches",
+"TIROS-1"
+],
+[
+"TIROS-M",
+"Delta Launch Vehicle",
+"orbits",
+"TIROS-24"
+],
+[
+"Delta Launch Vehicle",
+"TIROS-M",
+"discovered",
+"TIROS-26"
+],
+[
+"TIROS-M",
+"Delta Launch Vehicle",
+"built",
+"TIROS-27"
+],
+[
+"Delta Launch Vehicle",
+"TIROS-M",
+"launches",
+"TIROS-27"
+],
+[
+"TIROS-M",
+"ESSA 1",
+"is part of",
+"TIROS-1"
+],
+[
+"Delta-N",
+"TIROS-M",
+"launches",
+"TIROS-2"
+],
+[
+"TIROS-M",
+"APT stations",
+"supplies",
+"TIROS-5"
+],
+[
+"TIROS-M",
+"AVCS cameras",
+"supplies",
+"TIROS-5"
+],
+[
+"TIROS-M",
+"infrared radiometers",
+"supplies",
+"TIROS-5"
+],
+[
+"TIROS-M",
+"APT cameras",
+"supplies",
+"TIROS-5"
+],
+[
+"TIROS-M",
+"ESSA satellites",
+"supplies",
+"TIROS-5"
+],
+[
+"TIROS-M",
+"TOS satellites",
+"supplies",
+"TIROS-5"
+],
+[
+"APT",
+"TIROS-M",
+"is part of",
+"TIROS-6"
+],
+[
+"AVCS",
+"TIROS-M",
+"is part of",
+"TIROS-6"
+],
+[
+"radiometer",
+"TIROS-M",
+"is part of",
+"TIROS-6"
+],
+[
+"TIROS-M",
+"ITOS System",
+"is part of",
+"TIROS-7"
+],
+[
+"TIROS-M",
+"ITOS",
+"is part of",
+"TIROS-9"
+],
+[
+"TIROS-M",
+"ITOS",
+"is part of",
+"TIROS-16"
+],
+[
+"TIROS-M",
+"ITOS",
+"built",
+"TIROS-22"
+],
+[
+"Solar Proton Monitor",
+"TIROS-M",
+"is part of",
+"TIROS-22"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies",
+"TIROS-27"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Astro-Electronics Division for",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Spacecraft Cameras for",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Realtime transmitters for",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Dynamics Systems including momentum wheel (Pitch control subsystem) for",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Command and Control for",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Spacecraft integration and test and launch support for",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"TIROS-M",
+"supplies Beacon transmitters for",
+"TIROS-28"
+],
+[
+"John M. DeNoyer",
+"TIROS-M",
+"Director, Earth Observations Programs",
+"TIROS-27"
+],
+[
+"Michael L. Garbacz",
+"TIROS-M",
+"Program Manager, Operational Meteorological Satellites",
+"TIROS-27"
+],
+[
+"I. T. Gillam",
+"TIROS-M",
+"Delta Program Manager",
+"TIROS-27"
+],
+[
+"John F. Clark",
+"TIROS-M",
+"Director",
+"TIROS-27"
+],
+[
+"Herbert I. Butler",
+"TIROS-M",
+"Chief, Operational Satellites Office",
+"TIROS-27"
+],
+[
+"William W. Jones",
+"TIROS-M",
+"TOS (TIROS-M) Project Manager",
+"TIROS-27"
+],
+[
+"Charles M. Hunter",
+"TIROS-M",
+"TOS (TIROS-M) Spacecraft Manager",
+"TIROS-27"
+],
+[
+"Robert R. Golden",
+"TIROS-M",
+"Head, Flight Operations",
+"TIROS-27"
+],
+[
+"John J. Over",
+"TIROS-M",
+"Head, Technical Staff",
+"TIROS-27"
+],
+[
+"William Schindler",
+"TIROS-M",
+"Delta Project Manager",
+"TIROS-27"
+],
+[
+"Kurt H. Debus",
+"TIROS-M",
+"Director",
+"TIROS-27"
+],
+[
+"Robert H. Gray",
+"TIROS-M",
+"Assistant Director for Unmanned Launch Operations",
+"TIROS-27"
+],
+[
+"W. C. Thacker",
+"TIROS-M",
+"Delta Operations Manager, WTR",
+"TIROS-27"
+],
+[
+"Henry R. Van Goey",
+"TIROS-M",
+"Chief, KSC Unmanned Launch Operations, WTR",
+"TIROS-27"
+],
+[
+"E. W. Bonnett",
+"TIROS-M",
+"Delta Project Manager",
+"TIROS-27"
+],
+[
+"Abraham Schnapf",
+"TIROS-M",
+"TIROS/ESSA Project Manager",
+"TIROS-27"
+],
+[
+"McDonnell-Douglas Corp.",
+"TIROS-M",
+"supplies Delta Launch Vehicle for",
+"TIROS-28"
+],
+[
+"Teledyne",
+"TIROS-M",
+"supplies Scanning Radiometers for",
+"TIROS-28"
+],
+[
+"Teledyne",
+"TIROS-M",
+"supplies S-Band transmitters for",
+"TIROS-28"
+],
+[
+"Teledyne",
+"TIROS-M",
+"supplies Subcarrier oscillators for",
+"TIROS-28"
+],
+[
+"Teledyne",
+"TIROS-M",
+"supplies Telemetry commutators for",
+"TIROS-28"
+],
+[
+"Gulton",
+"TIROS-M",
+"supplies DC-DC converters for",
+"TIROS-28"
+],
+[
+"Fairchild-Hiller",
+"TIROS-M",
+"supplies Integrated Circuits for",
+"TIROS-28"
+],
+[
+"University of Wisconsin Madison",
+"TIROS-M",
+"supplies Flat Plate Radiometer (FPR) for",
+"TIROS-28"
+],
+[
+"Delta Launch Vehicle",
+"ESSA 1",
+"is part of",
+"TIROS-1"
+],
+[
+"Delta Launch Vehicle",
+"Australis OSCAR-A",
+"launches",
+"TIROS-3"
+],
+[
+"Delta Launch Vehicle",
+"Australis OSCAR-A",
+"launches",
+"TIROS-3"
+],
+[
+"Thor",
+"Delta Launch Vehicle",
+"is part of",
+"TIROS-24"
+],
+[
+"McDonnell Douglas Corp.",
+"Delta Launch Vehicle",
+"supplies",
+"TIROS-27"
+],
+[
+"McDonnell-Douglas Corp.",
+"Delta Launch Vehicle",
+"built",
+"TIROS-28"
+],
+[
+"ESSA 1",
+"Commerce Department",
+"is part of",
+"TIROS-7"
+],
+[
+"APT camera",
+"ESSA 1",
+"is part of",
+"TIROS-8"
+],
+[
+"ESSA 1",
+"1966",
+"launches",
+"TIROS-8"
+],
+[
+"National Environmental Satellite Center",
+"ESSA 1",
+"is part of",
+"TIROS-23"
+],
+[
+"Western Test Range",
+"Delta-N",
+"built",
+"TIROS-2"
+],
+[
+"Western Test Range",
+"Delta N",
+"is part of",
+"TIROS-11"
+],
+[
+"Australis OSCAR-A",
+"Delta second stage",
+"is part of",
+"TIROS-3"
+],
+[
+"Australis OSCAR-A",
+"amateur radio operators",
+"is part of",
+"TIROS-3"
+],
+[
+"APT",
+"Nimbus",
+"is part of",
+"TIROS-4"
+],
+[
+"Stabilite",
+"Nimbus",
+"is part of",
+"TIROS-4"
+],
+[
+"APT",
+"APT stations",
+"supplies",
+"TIROS-22"
+],
+[
+"APT cameras",
+"TIROS I",
+"is part of",
+"TIROS-14"
+],
+[
+"AVCS",
+"Scanning Radiometer",
+"is part of",
+"TIROS-11"
+],
+[
+"Delta N",
+"AVCS",
+"launches",
+"TIROS-11"
+],
+[
+"ITOS",
+"AVCS",
+"supplies",
+"TIROS-16"
+],
+[
+"Command and Data Acquisition",
+"AVCS",
+"supplies",
+"TIROS-16"
+],
+[
+"AVCS",
+"Primary Meteorological Sensors",
+"is part of",
+"TIROS-16"
+],
+[
+"AVCS",
+"ESSA Command and Data Acquisition station",
+"supplies",
+"TIROS-22"
+],
+[
+"Environmental Science Services Administration",
+"National Environmental Satellite Center",
+"manages",
+"TIROS-6"
+],
+[
+"Wallops Island",
+"Environmental Science Services Administration",
+"is part of",
+"TIROS-6"
+],
+[
+"Fairbanks",
+"Environmental Science Services Administration",
+"is part of",
+"TIROS-6"
+],
+[
+"Environmental Science Services Administration",
+"Commerce Department",
+"is part of",
+"TIROS-7"
+],
+[
+"ITOS",
+"Environmental Science Services Administration",
+"is part of",
+"TIROS-22"
+],
+[
+"Scanning Radiometer systems",
+"Environmental Science Services Administration",
+"supplies",
+"TIROS-22"
+],
+[
+"ESSA National Environmental Satellite Center",
+"Environmental Science Services Administration",
+"is part of",
+"TIROS-22"
+],
+[
+"Suitland",
+"National Environmental Satellite Center",
+"is part of",
+"TIROS-6"
+],
+[
+"RCA Corporation",
+"ITIOS System",
+"is part of",
+"TIROS-7"
+],
+[
+"RCA Corporation",
+"ITOS spacecraft",
+"built",
+"TIROS-9"
+],
+[
+"RCA Corporation",
+"Orbit Sixteen stations",
+"built",
+"TIROS-12"
+],
+[
+"RCA Corporation",
+"Astro-Electronics Division",
+"built",
+"TIROS-28"
+],
+[
+"RCA Corporation",
+"Beacon transmitters",
+"built",
+"TIROS-28"
+],
+[
+"Abraham Schnapf",
+"RCA Corporation",
+"works at",
+"TIROS-27"
+],
+[
+"TIROS-1",
+"weather satellite series",
+"is part of",
+"TIROS-7"
+],
+[
+"APT camera",
+"TIROS I",
+"is part of",
+"TIROS-8"
+],
+[
+"TIROS I",
+"1960",
+"launches",
+"TIROS-8"
+],
+[
+"TIROS I",
+"SA 68-437",
+"launches",
+"TIROS-14"
+],
+[
+"REAL-TIME ANTENNA",
+"TIROS I",
+"is part of",
+"TIROS-14"
+],
+[
+"momentum flywheel",
+"TIROS I",
+"is part of",
+"TIROS-14"
+],
+[
+"Tiros-M Weather Measuring Sensors",
+"TIROS I",
+"is part of",
+"TIROS-14"
+],
+[
+"Flat Plate Radiometer",
+"TIROS I",
+"is part of",
+"TIROS-14"
+],
+[
+"APT camera",
+"ITOS",
+"is part of",
+"TIROS-18"
+],
+[
+"vidicon",
+"APT camera",
+"is part of",
+"TIROS-18"
+],
+[
+"Scanning Radiometer Subsystem",
+"ITOS",
+"is part of",
+"TIROS-18"
+],
+[
+"ITOS",
+"TOS",
+"is part of",
+"TIROS-19"
+],
+[
+"ITOS",
+"TOS",
+"is part of",
+"TIROS-19"
+],
+[
+"ITOS",
+"TOS",
+"is part of",
+"TIROS-19"
+],
+[
+"Solar Proton Monitor",
+"ITOS",
+"is part of",
+"TIROS-19"
+],
+[
+"Solar Proton Monitor",
+"ITOS",
+"is part of",
+"TIROS-19"
+],
+[
+"Solar Proton Monitor",
+"ITOS",
+"is part of",
+"TIROS-19"
+],
+[
+"Flat Plate Radiometer",
+"ITOS",
+"is part of",
+"TIROS-19"
+],
+[
+"Flat Plate Radiometer",
+"ITOS",
+"is part of",
+"TIROS-19"
+],
+[
+"Flat Plate Radiometer",
+"ITOS",
+"is part of",
+"TIROS-22"
+],
+[
+"Delta booster",
+"ITOS missions",
+"is part of",
+"TIROS-9"
+],
+[
+"Goddard",
+"Delta booster",
+"manages",
+"TIROS-9"
+],
+[
+"McDonnell Douglas Corp.",
+"Delta booster",
+"is part of",
+"TIROS-9"
+],
+[
+"E. W. Bonnett",
+"McDonnell Douglas Corp.",
+"works at",
+"TIROS-27"
+],
+[
+"Australis",
+"OSCAR-A",
+"orbits",
+"TIROS-10"
+],
+[
+"Australis",
+"OSCAR-A",
+"is part of",
+"TIROS-10"
+],
+[
+"Melbourne University",
+"Australis",
+"built",
+"TIROS-10"
+],
+[
+"AMSAT",
+"OSCAR-A",
+"launches",
+"TIROS-10"
+],
+[
+"Project OSCAR",
+"OSCAR-5",
+"launches",
+"TIROS-10"
+],
+[
+"Department of Defense",
+"OSCAR satellites",
+"launches",
+"TIROS-10"
+],
+[
+"Delta N",
+"Thor",
+"launches",
+"TIROS-11"
+],
+[
+"Thor",
+"Scanning Radiometer",
+"launches",
+"TIROS-11"
+],
+[
+"Scanning Radiometer",
+"Scanning Radiometer Subsystem",
+"is part of",
+"TIROS-18"
+],
+[
+"Flat Plate Radiometer",
+"Solar Proton Monitor",
+"is part of",
+"TIROS-11"
+],
+[
+"Flat Plate Radiometer",
+"Tiros-M Weather Measuring Sensors",
+"is part of",
+"TIROS-16"
+],
+[
+"Solar Proton Monitor",
+"Tiros-M Weather Measuring Sensors",
+"is part of",
+"TIROS-16"
+],
+[
+"equipment module",
+"THE SPACECRAFT",
+"is part of",
+"TIROS-13"
+],
+[
+"momentum flywheel",
+"THE SPACECRAFT",
+"is part of",
+"TIROS-13"
+],
+[
+"momentum flywheel",
+"scanning mirror",
+"is part of",
+"TIROS-15"
+],
+[
+"QOMAC coil",
+"Dynamics Control Subsystem",
+"is part of",
+"TIROS-13"
+],
+[
+"MBC coil",
+"Dynamics Control Subsystem",
+"is part of",
+"TIROS-13"
+],
+[
+"pitch control loop",
+"Dynamics Control Subsystem",
+"is part of",
+"TIROS-13"
+],
+[
+"scanning mirror",
+"pitch control loop",
+"is part of",
+"TIROS-13"
+],
+[
+"scanning radiometers",
+"Tiros-M Weather Measuring Sensors",
+"is part of",
+"TIROS-16"
+],
+[
+"DSAS",
+"attitude sensors",
+"is part of",
+"TIROS-15"
+],
+[
+"pitch horizon sensors",
+"roll horizon sensors",
+"works on",
+"TIROS-15"
+],
+[
+"command and beacon antenna",
+"four antennas",
+"is part of",
+"TIROS-15"
+],
+[
+"real-time antennas",
+"solar panels",
+"works on",
+"TIROS-15"
+],
+[
+"S-Band antenna",
+"crossed dipole",
+"is part of",
+"TIROS-15"
+],
+[
+"thermal fence",
+"thermal control subsystem",
+"is part of",
+"TIROS-15"
+],
+[
+"beacon link",
+"ground station",
+"supplies",
+"TIROS-16"
+],
+[
+"transmitter",
+"APT camera subsystem",
+"is part of",
+"TIROS-17"
+],
+[
+"dual SR processor",
+"Scanning Radiometer Subsystem",
+"is part of",
+"TIROS-18"
+],
+[
+"SR recorders",
+"Scanning Radiometer Subsystem",
+"is part of",
+"TIROS-18"
+],
+[
+"CDA station",
+"command to ITOS",
+"supplies",
+"TIROS-18"
+],
+[
+"Rocketdyne Division",
+"North American Rockwell",
+"is part of",
+"TIROS-24"
+],
+[
+"Castor-I",
+"Castor-II",
+"launches",
+"TIROS-26"
+],
+[
+"Main Engine Cutoff",
+"Second Stage Ignition",
+"leads",
+"TIROS-26"
+],
+[
+"Spacecraft Separation",
+"DELTA #75",
+"is part of",
+"TIROS-26"
+],
+[
+"Teledyne",
+"S-Band transmitters",
+"built",
+"TIROS-28"
+],
+[
+"Gulton",
+"DC-DC converters",
+"built",
+"TIROS-28"
+],
+[
+"R. W. Dunning",
+"NASA-OART",
+"works at",
+"OFO-31"
+],
+[
+"C. T. D'Aiutolo",
+"NASA-OART",
+"works at",
+"OFO-32"
+],
+[
+"A. Reetz",
+"NASA-OART",
+"works at",
+"OFO-32"
+],
+[
+"L. C. Rossi",
+"NASA-Wallops",
+"works at",
+"OFO-31"
+],
+[
+"R. W. Magers",
+"NASA-Ames",
+"works at",
+"OFO-31"
+],
+[
+"E. Marshall",
+"APL",
+"works at",
+"OFO-31"
+],
+[
+"T. C. Moore",
+"NASA-GSFC",
+"works at",
+"OFO-31"
+],
+[
+"T. C. Moore",
+"NASA-GSFC",
+"works at",
+"OFO-32"
+],
+[
+"W. E. McAllum",
+"NASA-MSC",
+"works at",
+"OFO-32"
+],
+[
+"W. E. McAllum",
+"NASA-MSC",
+"works at",
+"OFO-32"
+],
+[
+"R. G. Richmond",
+"NASA-MSC",
+"works at",
+"OFO-32"
+],
+[
+"J. W. Snyder",
+"NASA-MSC",
+"works at",
+"OFO-32"
+],
+[
+"R. L. Patterson",
+"NASA-MSC",
+"works at",
+"OFO-32"
+],
+[
+"Dr. B. J. Farmer",
+"LTV",
+"works at",
+"OFO-32"
+],
+[
+"Dr. B. J. Farmer",
+"LTV",
+"works at",
+"OFO-32"
+],
+[
+"Dr. J. H. Johnson",
+"LTV",
+"works at",
+"OFO-32"
+],
+[
+"A. Lyle Broadfoot",
+"Kitt Peak Observatory",
+"works at",
+"MARINER-10"
+],
+[
+"H. Taylor Howard",
+"Stanford University",
+"works at",
+"MARINER-10"
+],
+[
+"Douglas E. Jones",
+"Brigham Young University, Provo, Utah",
+"works at",
+"PIONEER-71"
+],
+[
+"Paul J. Coleman, Jr.",
+"University of California at Los Angeles",
+"works at",
+"PIONEER-71"
+],
+[
+"Reimer Lust",
+"Max Planck Institute fur Physik und Astrophysics, Munchen, Germany",
+"works at",
+"PIONEER-71"
+],
+[
+"Joseph J. O'Gallagher",
+"University of Maryland, College Park",
+"works at",
+"PIONEER-71"
+],
+[
+"William C. Schneider",
+"Office of Space Tracking and Data Systems",
+"works at",
+"PIONEER-75"
+],
+[
+"Charles A. Taylor",
+"Office of Space Tracking and Data Systems",
+"works at",
+"PIONEER-75"
+],
+[
+"Harold Jaffe",
+"DOE",
+"works at",
+"PIONEER-77"
+]
+]
+}
